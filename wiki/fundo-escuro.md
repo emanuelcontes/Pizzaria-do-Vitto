@@ -26,3 +26,6 @@ Se um relatório de vendas precisasse seguir o modelo escuro de uma rede de pizz
 - [[uso-estrategico-da-cor]]
 - [[contraste]]
 - [[estetica]]
+
+## Referenciado por
+- [[uso-estrategico-da-cor]]

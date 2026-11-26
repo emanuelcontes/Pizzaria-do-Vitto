@@ -22,3 +22,12 @@ Para um relatório de vendas de pizzaria, as notas podem ser: "contexto: decisã
 - [[grande-ideia]]
 - [[historia-de-3-minutos]]
 - [[logica-horizontal-e-vertical]]
+
+## Referenciado por
+- [[estrutura-de-tres-atos]]
+- [[grande-ideia]]
+- [[historia-de-3-minutos]]
+- [[logica-horizontal-e-vertical]]
+- [[quem-o-que-e-como]]
+- [[storyboard-inverso]]
+- [[titulos-de-acao]]

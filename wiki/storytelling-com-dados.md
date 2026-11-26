@@ -27,3 +27,10 @@ Um analista mostra ao dono de uma pizzaria uma tabela com as vendas de todos os 
 ## Conceitos relacionados
 - [[analise-exploratoria-e-explanatoria]]
 - [[iterar-e-pedir-opiniao]]
+
+## Referenciado por
+- [[analise-exploratoria-e-explanatoria]]
+- [[estrutura-de-tres-atos]]
+- [[forma-segue-funcao]]
+- [[iterar-e-pedir-opiniao]]
+- [[processo-completo]]

@@ -23,3 +23,10 @@ Os títulos de uma apresentação sobre uma pizzaria, lidos em sequência: "Em r
 - [[storyboard]]
 - [[fluxo-da-narrativa]]
 - [[poder-da-repeticao]]
+
+## Referenciado por
+- [[fluxo-da-narrativa]]
+- [[poder-da-repeticao]]
+- [[storyboard]]
+- [[storyboard-inverso]]
+- [[titulos-de-acao]]

@@ -1,0 +1,60 @@
+/* Página da wiki: busca ao lado (embaixo no celular) e a página de conceito no centro. */
+.wiki-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 32px;
+  margin-top: 24px;
+  align-items: start;
+}
+.wiki-side {
+  position: sticky;
+  top: 16px;
+}
+.wiki-label { display: block; font-weight: 600; margin-bottom: 6px; }
+#wiki-search {
+  width: 100%;
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+#wiki-results { max-height: 60vh; overflow-y: auto; }
+#wiki-results ul { list-style: none; padding: 0; margin: 8px 0; }
+#wiki-results li { margin-bottom: 10px; line-height: 1.35; }
+
+.wiki-page {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 8px 28px 24px;
+  min-width: 0;
+  outline: none;
+  overflow-wrap: anywhere;
+}
+.wiki-page h1 { margin-top: 16px; }
+.wiki-page h2 { margin-top: 28px; }
+.wiki-page blockquote {
+  margin: 12px 0;
+  padding: 8px 14px;
+  border-left: 4px solid var(--context);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.wiki-page .backlinks-title {
+  font-size: 1rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.wiki-page .backlinks-title + ul { columns: 2; font-size: 0.95rem; }
+.wiki-back { margin: 12px 0 0; font-size: 0.9rem; }
+.broken { color: var(--warn); text-decoration: underline dotted; }
+details.note summary { cursor: pointer; }
+
+@media (max-width: 760px) {
+  .wiki-layout { grid-template-columns: 1fr; gap: 16px; }
+  .wiki-side { position: static; }
+  .wiki-page { padding: 4px 16px 16px; }
+  .wiki-page .backlinks-title + ul { columns: 1; }
+}

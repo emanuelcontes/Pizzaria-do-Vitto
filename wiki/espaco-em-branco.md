@@ -25,3 +25,8 @@ Num slide de conclusão sobre uma pizzaria, em vez de encher a tela com tabelas,
 - [[alinhamento]]
 - [[saturacao]]
 - [[estetica]]
+
+## Referenciado por
+- [[alinhamento]]
+- [[estetica]]
+- [[saturacao]]

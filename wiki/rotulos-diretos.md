@@ -26,3 +26,12 @@ Num gráfico de barras com os pedidos por hora do dia, só as quatro horas de pi
 - [[saturacao]]
 - [[eixo-y-secundario]]
 - [[grafico-de-linhas]]
+
+## Referenciado por
+- [[barras-horizontais]]
+- [[como-vemos-e-memoria]]
+- [[eixo-y-secundario]]
+- [[grafico-de-barras]]
+- [[grafico-de-linhas]]
+- [[principios-da-gestalt]]
+- [[saturacao]]

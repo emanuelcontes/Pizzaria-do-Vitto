@@ -23,3 +23,10 @@ Um relatório de vendas começa com um resumo da conclusão, desenvolve cada per
 - [[estrutura-de-tres-atos]]
 - [[logica-horizontal-e-vertical]]
 - [[historia-de-3-minutos]]
+
+## Referenciado por
+- [[como-vemos-e-memoria]]
+- [[estrutura-de-tres-atos]]
+- [[grande-ideia]]
+- [[historia-de-3-minutos]]
+- [[logica-horizontal-e-vertical]]

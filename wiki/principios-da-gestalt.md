@@ -25,3 +25,11 @@ Num gráfico de previsão de vendas, um fundo cinza bem claro na área dos meses
 - [[saturacao]]
 - [[rotulos-diretos]]
 - [[previsao-em-graficos]]
+
+## Referenciado por
+- [[espaco-em-branco]]
+- [[previsao-em-graficos]]
+- [[rotulos-diretos]]
+- [[saturacao]]
+- [[supercategorias]]
+- [[tabelas]]

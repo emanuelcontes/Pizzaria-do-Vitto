@@ -26,3 +26,14 @@ A evolução mensal do faturamento de uma pizzaria por dia com registro: uma lin
 - [[escolha-do-visual]]
 - [[grafico-de-inclinacao]]
 - [[saturacao]]
+
+## Referenciado por
+- [[eixo-y-secundario]]
+- [[escolha-do-visual]]
+- [[grafico-de-inclinacao]]
+- [[grafico-espaguete]]
+- [[linha-de-base-zero]]
+- [[pequenos-multiplos]]
+- [[previsao-em-graficos]]
+- [[rotulos-diretos]]
+- [[sparklines]]

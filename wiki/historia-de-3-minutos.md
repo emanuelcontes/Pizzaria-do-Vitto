@@ -21,3 +21,9 @@ Ser breve é mais difícil do que ser longo. Quem consegue contar a história em
 - [[quem-o-que-e-como]]
 - [[chamada-para-acao]]
 - [[poder-da-repeticao]]
+
+## Referenciado por
+- [[grande-ideia]]
+- [[poder-da-repeticao]]
+- [[quem-o-que-e-como]]
+- [[storyboard]]

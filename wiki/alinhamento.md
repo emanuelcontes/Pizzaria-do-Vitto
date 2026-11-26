@@ -24,3 +24,10 @@ Num gráfico de vendas por mês, os nomes dos meses abreviados na horizontal (ja
 - [[espaco-em-branco]]
 - [[estetica]]
 - [[saturacao]]
+
+## Referenciado por
+- [[barras-horizontais]]
+- [[espaco-em-branco]]
+- [[estetica]]
+- [[posicao-na-pagina]]
+- [[saturacao]]

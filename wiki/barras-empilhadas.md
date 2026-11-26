@@ -26,3 +26,13 @@ Para cada mês, uma barra de 100% mostrando a fatia de cada tamanho de pizza (P,
 - [[grafico-de-barras]]
 - [[graficos-de-pizza-e-rosca]]
 - [[ordenacao-logica]]
+
+## Referenciado por
+- [[barras-horizontais]]
+- [[escala-likert]]
+- [[escolha-do-visual]]
+- [[grafico-de-barras]]
+- [[grafico-de-cascata]]
+- [[grafico-de-inclinacao]]
+- [[graficos-de-pizza-e-rosca]]
+- [[ordenacao-logica]]

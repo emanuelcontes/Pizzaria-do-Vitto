@@ -25,3 +25,10 @@ Os dias da semana ficam de domingo a sábado, mesmo que outro dia tenha mais ped
 - [[barras-horizontais]]
 - [[atributos-pre-atentivos]]
 - [[barras-empilhadas]]
+
+## Referenciado por
+- [[barras-empilhadas]]
+- [[barras-horizontais]]
+- [[escolha-do-visual]]
+- [[grafico-de-barras]]
+- [[supercategorias]]

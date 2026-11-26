@@ -27,3 +27,14 @@ Para mostrar a participação de cada tamanho de pizza (P, M, G e GG) nas vendas
 - [[escolha-do-visual]]
 - [[etica-na-visualizacao]]
 - [[rotulos-diretos]]
+
+## Referenciado por
+- [[barras-empilhadas]]
+- [[barras-horizontais]]
+- [[escolha-do-visual]]
+- [[grafico-de-area]]
+- [[grafico-de-cascata]]
+- [[grafico-de-inclinacao]]
+- [[graficos-de-pizza-e-rosca]]
+- [[linha-de-base-zero]]
+- [[texto-simples]]

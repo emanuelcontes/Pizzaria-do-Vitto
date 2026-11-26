@@ -28,3 +28,12 @@ Para mostrar a participação de cada categoria de pizza no faturamento, quatro 
 - [[escolha-do-visual]]
 - [[grafico-de-area]]
 - [[atributos-pre-atentivos]]
+
+## Referenciado por
+- [[barras-empilhadas]]
+- [[escala-likert]]
+- [[escolha-do-visual]]
+- [[grafico-de-area]]
+- [[grafico-de-inclinacao]]
+- [[graficos-3d]]
+- [[texto-simples]]

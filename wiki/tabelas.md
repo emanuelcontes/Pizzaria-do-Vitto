@@ -23,3 +23,10 @@ Num relatório de vendas, a lista completa dos 32 sabores (quantidade, faturamen
 - [[escolha-do-visual]]
 - [[principios-da-gestalt]]
 - [[saturacao]]
+
+## Referenciado por
+- [[escolha-do-visual]]
+- [[mapa-de-calor]]
+- [[sparklines]]
+- [[supercategorias]]
+- [[texto-simples]]

@@ -24,3 +24,9 @@ Num gráfico de barras com a média de pedidos por dia da semana, todas as barra
 - [[grafico-de-barras]]
 - [[grafico-de-linhas]]
 - [[etica-na-visualizacao]]
+
+## Referenciado por
+- [[escolha-do-visual]]
+- [[etica-na-visualizacao]]
+- [[grafico-de-barras]]
+- [[grafico-de-linhas]]

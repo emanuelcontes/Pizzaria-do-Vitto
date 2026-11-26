@@ -23,3 +23,13 @@ Num relatório de pizzaria, um mês aparece com faturamento muito baixo porque s
 - [[quem-o-que-e-como]]
 - [[graficos-3d]]
 - [[chamada-para-acao]]
+
+## Referenciado por
+- [[chamada-para-acao]]
+- [[conflito-e-tensao]]
+- [[grafico-de-barras]]
+- [[grafico-de-dispersao]]
+- [[graficos-3d]]
+- [[linha-de-base-zero]]
+- [[previsao-em-graficos]]
+- [[quem-o-que-e-como]]

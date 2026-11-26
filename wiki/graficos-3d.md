@@ -21,3 +21,10 @@ Um gráfico de barras em 3D com as vendas por tamanho de pizza pode fazer o leit
 - [[graficos-de-pizza-e-rosca]]
 - [[saturacao]]
 - [[etica-na-visualizacao]]
+
+## Referenciado por
+- [[escolha-do-visual]]
+- [[etica-na-visualizacao]]
+- [[grafico-de-area]]
+- [[graficos-de-pizza-e-rosca]]
+- [[relacao-dados-tinta]]

@@ -23,3 +23,12 @@ Num ranking de sabores, todas as barras ficam em cinza, menos as dos líderes, e
 - [[atributos-pre-atentivos]]
 - [[hierarquia-visual]]
 - [[saturacao]]
+
+## Referenciado por
+- [[atributos-pre-atentivos]]
+- [[barras-horizontais]]
+- [[fundo-escuro]]
+- [[hierarquia-visual]]
+- [[relacao-dados-tinta]]
+- [[saturacao]]
+- [[uso-estrategico-da-cor]]

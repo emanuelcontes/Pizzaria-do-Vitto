@@ -22,3 +22,8 @@ Num gráfico de variação de vendas por sabor, os aumentos ficam em azul e as q
 - [[uso-estrategico-da-cor]]
 - [[acessibilidade]]
 - [[atributos-pre-atentivos]]
+
+## Referenciado por
+- [[acessibilidade]]
+- [[grafico-de-cascata]]
+- [[uso-estrategico-da-cor]]

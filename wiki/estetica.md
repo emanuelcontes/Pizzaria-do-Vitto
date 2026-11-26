@@ -26,3 +26,12 @@ Um site com o relatório de vendas de uma pizzaria usa uma única fonte, fundo c
 - [[forma-segue-funcao]]
 - [[aceitacao-do-publico]]
 - [[affordances]]
+
+## Referenciado por
+- [[aceitacao-do-publico]]
+- [[alinhamento]]
+- [[espaco-em-branco]]
+- [[forma-segue-funcao]]
+- [[fundo-escuro]]
+- [[iterar-e-pedir-opiniao]]
+- [[tom-da-comunicacao]]

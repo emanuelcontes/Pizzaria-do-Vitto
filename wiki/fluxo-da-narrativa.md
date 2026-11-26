@@ -30,3 +30,11 @@ Um relatório escrito para o dono de uma pizzaria começa com um resumo da concl
 - [[estrutura-de-tres-atos]]
 - [[mecanismo-de-comunicacao]]
 - [[logica-horizontal-e-vertical]]
+
+## Referenciado por
+- [[animacao-em-apresentacoes]]
+- [[chamada-para-acao]]
+- [[estrutura-de-tres-atos]]
+- [[logica-horizontal-e-vertical]]
+- [[mecanismo-de-comunicacao]]
+- [[publico]]

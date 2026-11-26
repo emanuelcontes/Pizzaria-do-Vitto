@@ -24,3 +24,13 @@ Em vez de "Vendas por dia da semana", o título do gráfico é "Por dia com regi
 - [[acessibilidade]]
 - [[chamada-para-acao]]
 - [[posicao-na-pagina]]
+
+## Referenciado por
+- [[acessibilidade]]
+- [[chamada-para-acao]]
+- [[logica-horizontal-e-vertical]]
+- [[posicao-na-pagina]]
+- [[processo-completo]]
+- [[slidemento]]
+- [[storyboard]]
+- [[storyboard-inverso]]

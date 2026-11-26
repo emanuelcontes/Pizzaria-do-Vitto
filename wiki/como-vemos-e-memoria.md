@@ -23,3 +23,9 @@ Num gráfico de vendas com quatro categorias de pizza, quatro cores ainda cabem 
 - [[carga-cognitiva]]
 - [[atributos-pre-atentivos]]
 - [[hierarquia-visual]]
+
+## Referenciado por
+- [[atributos-pre-atentivos]]
+- [[carga-cognitiva]]
+- [[poder-da-repeticao]]
+- [[rotulos-diretos]]

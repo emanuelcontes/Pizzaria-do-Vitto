@@ -27,3 +27,7 @@ O gráfico de previsão de uma pizzaria mostra o faturamento por dia com registr
 - [[grafico-de-linhas]]
 - [[etica-na-visualizacao]]
 - [[hierarquia-visual]]
+
+## Referenciado por
+- [[grafico-de-linhas]]
+- [[principios-da-gestalt]]

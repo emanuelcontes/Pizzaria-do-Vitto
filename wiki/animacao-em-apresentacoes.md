@@ -28,3 +28,7 @@ Numa apresentação sobre a evolução mensal das vendas de uma pizzaria, primei
 - [[mecanismo-de-comunicacao]]
 - [[fluxo-da-narrativa]]
 - [[atributos-pre-atentivos]]
+
+## Referenciado por
+- [[mecanismo-de-comunicacao]]
+- [[slidemento]]

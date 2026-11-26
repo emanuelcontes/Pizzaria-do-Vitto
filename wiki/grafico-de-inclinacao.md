@@ -22,3 +22,8 @@ Comparar a participação de cada categoria de pizza (Clássica, Especial, Frang
 - [[grafico-de-linhas]]
 - [[graficos-de-pizza-e-rosca]]
 - [[atributos-pre-atentivos]]
+
+## Referenciado por
+- [[escolha-do-visual]]
+- [[grafico-de-linhas]]
+- [[graficos-de-pizza-e-rosca]]

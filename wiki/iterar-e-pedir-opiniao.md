@@ -26,3 +26,8 @@ Os gráficos do relatório de uma pizzaria passaram por várias versões: barras
 - [[storytelling-com-dados]]
 - [[estetica]]
 - [[processo-completo]]
+
+## Referenciado por
+- [[estetica]]
+- [[nova-perspectiva]]
+- [[storytelling-com-dados]]

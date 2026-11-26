@@ -27,3 +27,11 @@ Se a função de um gráfico é ajudar o dono de uma pizzaria a montar a escala 
 - [[escolha-do-visual]]
 - [[storytelling-com-dados]]
 - [[hierarquia-visual]]
+
+## Referenciado por
+- [[acessibilidade]]
+- [[affordances]]
+- [[escolha-do-visual]]
+- [[estetica]]
+- [[processo-completo]]
+- [[storytelling-com-dados]]

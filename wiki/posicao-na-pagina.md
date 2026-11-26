@@ -24,3 +24,11 @@ Num slide sobre horários de pico de uma pizzaria, o título com a conclusão ("
 - [[atributos-pre-atentivos]]
 - [[titulos-de-acao]]
 - [[hierarquia-visual]]
+
+## Referenciado por
+- [[alinhamento]]
+- [[atributos-pre-atentivos]]
+- [[hierarquia-visual]]
+- [[nova-perspectiva]]
+- [[ordenacao-logica]]
+- [[titulos-de-acao]]

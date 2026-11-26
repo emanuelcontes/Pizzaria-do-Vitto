@@ -25,3 +25,14 @@ No caso de uma pizzaria, poderia ser assim. Quem: o dono. O quê: decidir o card
 - [[analise-exploratoria-e-explanatoria]]
 - [[storyboard]]
 - [[etica-na-visualizacao]]
+
+## Referenciado por
+- [[analise-exploratoria-e-explanatoria]]
+- [[chamada-para-acao]]
+- [[etica-na-visualizacao]]
+- [[historia-de-3-minutos]]
+- [[mecanismo-de-comunicacao]]
+- [[processo-completo]]
+- [[publico]]
+- [[storytelling-com-dados]]
+- [[tom-da-comunicacao]]

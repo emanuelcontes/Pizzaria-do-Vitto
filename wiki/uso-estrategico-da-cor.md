@@ -29,3 +29,14 @@ Em todos os gráficos de um relatório de vendas, o azul marca sempre o ponto pr
 - [[atributos-pre-atentivos]]
 - [[mapa-de-calor]]
 - [[mecanismo-de-comunicacao]]
+
+## Referenciado por
+- [[atributos-pre-atentivos]]
+- [[contraste]]
+- [[daltonismo]]
+- [[escala-likert]]
+- [[estetica]]
+- [[fundo-escuro]]
+- [[mapa-de-calor]]
+- [[mecanismo-de-comunicacao]]
+- [[tom-da-comunicacao]]

@@ -22,3 +22,8 @@ Os mesmos dados de vendas de uma pizzaria podem interessar ao dono (que decide o
 - [[quem-o-que-e-como]]
 - [[chamada-para-acao]]
 - [[aceitacao-do-publico]]
+
+## Referenciado por
+- [[aceitacao-do-publico]]
+- [[quem-o-que-e-como]]
+- [[slidemento]]

@@ -22,3 +22,8 @@ Num slide sobre o resultado de uma pizzaria no período, em vez de um gráfico, 
 - [[escolha-do-visual]]
 - [[atributos-pre-atentivos]]
 - [[graficos-de-pizza-e-rosca]]
+
+## Referenciado por
+- [[escolha-do-visual]]
+- [[graficos-de-pizza-e-rosca]]
+- [[tabelas]]

@@ -22,3 +22,6 @@ Numa pizzaria, cada ponto pode ser um mês: no eixo horizontal, quantos dias tiv
 - [[escolha-do-visual]]
 - [[hierarquia-visual]]
 - [[etica-na-visualizacao]]
+
+## Referenciado por
+- [[escolha-do-visual]]

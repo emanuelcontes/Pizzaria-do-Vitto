@@ -26,3 +26,12 @@ Para apresentar as vendas de uma pizzaria ao dono numa reunião, bastam poucos s
 - [[quem-o-que-e-como]]
 - [[animacao-em-apresentacoes]]
 - [[tom-da-comunicacao]]
+
+## Referenciado por
+- [[animacao-em-apresentacoes]]
+- [[fluxo-da-narrativa]]
+- [[fundo-escuro]]
+- [[quem-o-que-e-como]]
+- [[slidemento]]
+- [[tom-da-comunicacao]]
+- [[uso-estrategico-da-cor]]

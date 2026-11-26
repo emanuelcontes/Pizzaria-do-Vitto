@@ -25,3 +25,11 @@ Para uma pizzaria: "As vendas são estáveis e concentradas em dois horários; p
 - [[historia-de-3-minutos]]
 - [[chamada-para-acao]]
 - [[storyboard]]
+
+## Referenciado por
+- [[analise-exploratoria-e-explanatoria]]
+- [[chamada-para-acao]]
+- [[historia-de-3-minutos]]
+- [[poder-da-repeticao]]
+- [[quem-o-que-e-como]]
+- [[storyboard]]

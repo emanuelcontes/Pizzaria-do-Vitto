@@ -22,3 +22,14 @@ Em vez de terminar um relatório de vendas com "esses são os números do ano", 
 - [[quem-o-que-e-como]]
 - [[grande-ideia]]
 - [[estrutura-de-tres-atos]]
+
+## Referenciado por
+- [[conflito-e-tensao]]
+- [[estrutura-de-tres-atos]]
+- [[etica-na-visualizacao]]
+- [[grande-ideia]]
+- [[historia-de-3-minutos]]
+- [[publico]]
+- [[quem-o-que-e-como]]
+- [[titulos-de-acao]]
+- [[tom-da-comunicacao]]

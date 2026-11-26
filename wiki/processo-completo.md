@@ -26,3 +26,8 @@ Este trabalho seguiu o mesmo caminho para as vendas de uma pizzaria: definiu o p
 - [[storytelling-com-dados]]
 - [[conflito-e-tensao]]
 - [[titulos-de-acao]]
+
+## Referenciado por
+- [[conflito-e-tensao]]
+- [[iterar-e-pedir-opiniao]]
+- [[storytelling-com-dados]]

@@ -24,3 +24,9 @@ Num relatório para o dono de uma pizzaria, termos como "mediana", "série tempo
 - [[forma-segue-funcao]]
 - [[daltonismo]]
 - [[carga-cognitiva]]
+
+## Referenciado por
+- [[carga-cognitiva]]
+- [[daltonismo]]
+- [[forma-segue-funcao]]
+- [[titulos-de-acao]]

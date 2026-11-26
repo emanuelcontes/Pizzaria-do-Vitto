@@ -25,3 +25,7 @@ Para mostrar o faturamento mensal de uma pizzaria e o número de dias com regist
 - [[escolha-do-visual]]
 - [[rotulos-diretos]]
 - [[grafico-de-linhas]]
+
+## Referenciado por
+- [[escolha-do-visual]]
+- [[rotulos-diretos]]

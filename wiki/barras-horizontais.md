@@ -22,3 +22,9 @@ Um ranking dos sabores de pizza mais vendidos: o nome de cada sabor à esquerda,
 - [[grafico-de-barras]]
 - [[barras-empilhadas]]
 - [[contraste]]
+
+## Referenciado por
+- [[escala-likert]]
+- [[escolha-do-visual]]
+- [[grafico-de-barras]]
+- [[ordenacao-logica]]

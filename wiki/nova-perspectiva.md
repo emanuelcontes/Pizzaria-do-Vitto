@@ -20,3 +20,11 @@ Neste trabalho, um segundo agente de IA, no papel de "gerente cético", leu o re
 - [[posicao-na-pagina]]
 - [[storyboard-inverso]]
 - [[aceitacao-do-publico]]
+
+## Referenciado por
+- [[aceitacao-do-publico]]
+- [[escolha-do-visual]]
+- [[fluxo-da-narrativa]]
+- [[iterar-e-pedir-opiniao]]
+- [[publico]]
+- [[storyboard-inverso]]

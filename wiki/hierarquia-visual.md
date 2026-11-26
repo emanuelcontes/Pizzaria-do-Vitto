@@ -22,3 +22,14 @@ Num slide de previsão de vendas: o título com a conclusão, em tamanho maior; 
 - [[affordances]]
 - [[contraste]]
 - [[posicao-na-pagina]]
+
+## Referenciado por
+- [[affordances]]
+- [[atributos-pre-atentivos]]
+- [[como-vemos-e-memoria]]
+- [[contraste]]
+- [[forma-segue-funcao]]
+- [[grafico-de-dispersao]]
+- [[posicao-na-pagina]]
+- [[previsao-em-graficos]]
+- [[supercategorias]]

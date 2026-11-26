@@ -24,3 +24,7 @@ Para explicar a diferença de faturamento entre dois meses de uma pizzaria, a ca
 - [[grafico-de-barras]]
 - [[barras-empilhadas]]
 - [[escolha-do-visual]]
+
+## Referenciado por
+- [[escolha-do-visual]]
+- [[grafico-de-barras]]

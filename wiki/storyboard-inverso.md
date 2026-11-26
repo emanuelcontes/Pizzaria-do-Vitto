@@ -19,3 +19,8 @@ Ao terminar um relatório de vendas, o autor anota a mensagem de cada seção: "
 - [[storyboard]]
 - [[nova-perspectiva]]
 - [[titulos-de-acao]]
+
+## Referenciado por
+- [[logica-horizontal-e-vertical]]
+- [[nova-perspectiva]]
+- [[storyboard]]

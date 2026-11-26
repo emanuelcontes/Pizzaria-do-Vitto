@@ -24,3 +24,10 @@ Num gráfico de faturamento mensal, a média ganha uma linha fina e cinza, os me
 - [[forma-segue-funcao]]
 - [[saturacao]]
 - [[supercategorias]]
+
+## Referenciado por
+- [[estetica]]
+- [[forma-segue-funcao]]
+- [[hierarquia-visual]]
+- [[saturacao]]
+- [[supercategorias]]

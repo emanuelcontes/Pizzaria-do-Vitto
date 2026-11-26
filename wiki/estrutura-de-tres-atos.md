@@ -25,3 +25,12 @@ Um relatório de pizzaria pode começar com "o dono vai decidir o cardápio e a 
 - [[fluxo-da-narrativa]]
 - [[poder-da-repeticao]]
 - [[storytelling-com-dados]]
+
+## Referenciado por
+- [[chamada-para-acao]]
+- [[conflito-e-tensao]]
+- [[fluxo-da-narrativa]]
+- [[poder-da-repeticao]]
+- [[processo-completo]]
+- [[storyboard]]
+- [[storytelling-com-dados]]

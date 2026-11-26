@@ -24,3 +24,10 @@ Um gráfico com 32 sabores, cada um de uma cor, e uma legenda separada obriga o 
 - [[saturacao]]
 - [[relacao-dados-tinta]]
 - [[como-vemos-e-memoria]]
+
+## Referenciado por
+- [[acessibilidade]]
+- [[como-vemos-e-memoria]]
+- [[relacao-dados-tinta]]
+- [[saturacao]]
+- [[supercategorias]]

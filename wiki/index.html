@@ -4,7 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wiki de estudos | Pizzaria do Vitto</title>
+  <meta name="description" content="Wiki com os conceitos do livro Storytelling com Dados, em palavras próprias, com busca e links entre as páginas.">
   <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/wiki.css">
 </head>
 <body>
   <header class="site-header">
@@ -23,11 +25,38 @@
     </div>
   </header>
   <main class="wrap">
-    <h1>Wiki de estudos</h1>
-    <p class="muted">Esta seção está em construção.</p>
+    <h1>Wiki de estudos: Storytelling com Dados</h1>
+    <p class="lead">Os conceitos do livro de Cole Nussbaumer Knaflic em <span id="wiki-count">várias</span> páginas curtas,
+    escritas em palavras próprias e ligadas entre si. Cada página diz de qual capítulo vem e termina com a lista das
+    páginas que a citam ("Referenciado por").</p>
+
+    <details class="note">
+      <summary><strong>Como esta wiki foi feita e o que é o servidor MCP</strong></summary>
+      <p>A wiki foi criada com IA a partir do livro fornecido pelo professor, seguindo cinco prompts: criar as páginas,
+      criar um servidor MCP, consultar a wiki por ele, fazer uma auditoria dos links e acrescentar ferramentas de escrita.</p>
+      <p>MCP (Model Context Protocol) é um padrão que permite a um assistente de IA usar ferramentas externas. O servidor
+      MCP desta wiki deixa a IA ler o índice, abrir páginas, pesquisar, acrescentar notas e criar conceitos. Ele roda só
+      no computador de quem fez o trabalho, e não na internet. Por isso, aqui o site mostra as mesmas páginas como
+      páginas estáticas: dá para ler, navegar e pesquisar, mas não para editar.</p>
+      <p class="small">O livro tem direitos autorais e não está no site nem no repositório. Notas marcadas "fora do livro"
+      foram acrescentadas depois, com exemplos do mundo real.</p>
+    </details>
+
+    <div class="wiki-layout">
+      <aside class="wiki-side">
+        <label for="wiki-search" class="wiki-label">Pesquisar na wiki</label>
+        <input id="wiki-search" type="search" placeholder="Ex.: cor, pizza, título" autocomplete="off">
+        <div id="wiki-results" aria-live="polite"></div>
+        <p class="small"><a href="#indice">Índice e trilha de estudo</a></p>
+      </aside>
+      <article id="wiki-view" class="wiki-page" tabindex="-1">
+        <p class="muted">Carregando a wiki...</p>
+      </article>
+    </div>
   </main>
   <footer class="site-footer">
     <div class="wrap">Trabalho acadêmico sobre uso de IA. Dados fictícios fornecidos pelo professor.</div>
   </footer>
+  <script src="wiki.js"></script>
 </body>
 </html>

@@ -24,3 +24,8 @@ Uma grade com os dias da semana nas linhas e as horas do dia nas colunas, mostra
 - [[tabelas]]
 - [[uso-estrategico-da-cor]]
 - [[atributos-pre-atentivos]]
+
+## Referenciado por
+- [[escolha-do-visual]]
+- [[tabelas]]
+- [[uso-estrategico-da-cor]]

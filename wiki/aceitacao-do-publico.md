@@ -27,3 +27,9 @@ Um gerente acostumado a ver as vendas numa grande tabela pode estranhar um dashb
 - [[publico]]
 - [[nova-perspectiva]]
 - [[estetica]]
+
+## Referenciado por
+- [[estetica]]
+- [[forma-segue-funcao]]
+- [[nova-perspectiva]]
+- [[publico]]

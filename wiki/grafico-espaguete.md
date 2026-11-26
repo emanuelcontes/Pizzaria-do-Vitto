@@ -26,3 +26,8 @@ Mostrar a evolução mensal dos 32 sabores de pizza numa única figura seria um 
 - [[grafico-de-linhas]]
 - [[atributos-pre-atentivos]]
 - [[saturacao]]
+
+## Referenciado por
+- [[grafico-de-linhas]]
+- [[pequenos-multiplos]]
+- [[sparklines]]

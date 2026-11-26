@@ -24,3 +24,7 @@ No capítulo 8, a tensão está na queda de preços quando novos concorrentes en
 - [[estrutura-de-tres-atos]]
 - [[chamada-para-acao]]
 - [[processo-completo]]
+
+## Referenciado por
+- [[estrutura-de-tres-atos]]
+- [[processo-completo]]

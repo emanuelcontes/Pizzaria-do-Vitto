@@ -28,3 +28,17 @@ Para mostrar quantas pizzas cada sabor vendeu, um gráfico de barras horizontais
 - [[forma-segue-funcao]]
 - [[ordenacao-logica]]
 - [[linha-de-base-zero]]
+
+## Referenciado por
+- [[eixo-y-secundario]]
+- [[forma-segue-funcao]]
+- [[grafico-de-area]]
+- [[grafico-de-barras]]
+- [[grafico-de-cascata]]
+- [[grafico-de-dispersao]]
+- [[grafico-de-linhas]]
+- [[graficos-de-pizza-e-rosca]]
+- [[processo-completo]]
+- [[storytelling-com-dados]]
+- [[tabelas]]
+- [[texto-simples]]

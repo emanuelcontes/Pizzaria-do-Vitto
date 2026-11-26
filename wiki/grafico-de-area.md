@@ -22,3 +22,7 @@ Para comparar o faturamento total de uma pizzaria com o faturamento de um único
 - [[escolha-do-visual]]
 - [[graficos-de-pizza-e-rosca]]
 - [[grafico-de-barras]]
+
+## Referenciado por
+- [[escolha-do-visual]]
+- [[graficos-de-pizza-e-rosca]]

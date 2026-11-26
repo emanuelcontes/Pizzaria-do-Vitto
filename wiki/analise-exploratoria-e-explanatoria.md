@@ -21,3 +21,9 @@ Ao analisar as vendas de uma pizzaria, o analista olha dezenas de tabelas: por s
 - [[quem-o-que-e-como]]
 - [[storytelling-com-dados]]
 - [[saturacao]]
+
+## Referenciado por
+- [[atributos-pre-atentivos]]
+- [[quem-o-que-e-como]]
+- [[saturacao]]
+- [[storytelling-com-dados]]
