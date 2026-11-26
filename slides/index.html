@@ -4,30 +4,214 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Slides | Pizzaria do Vitto</title>
+  <meta name="description" content="Versão em slides do relatório estatístico da Pizzaria do Vitto.">
   <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/slides.css">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="../index.html">Pizzaria do Vitto</a>
-      <nav aria-label="Menu principal">
-        <ul class="menu">
-          <li><a href="../index.html">Início</a></li>
-          <li><a href="../report/index.html">Relatório</a></li>
-          <li><a href="../slides/index.html" aria-current="page">Slides</a></li>
-          <li><a href="../dashboard/index.html">Dashboard</a></li>
-          <li><a href="../wiki/index.html">Wiki</a></li>
-          <li><a href="../index.html#guia">Guia do projeto</a></li>
-        </ul>
-      </nav>
+      <nav aria-label="Menu principal"><ul class="menu"><li><a href="../index.html">Início</a></li><li><a href="../report/index.html">Relatório</a></li><li><a href="../slides/index.html" aria-current="page">Slides</a></li><li><a href="../dashboard/index.html">Dashboard</a></li><li><a href="../wiki/index.html">Wiki</a></li><li><a href="../index.html#guia">Guia do projeto</a></li></ul></nav>
     </div>
   </header>
   <main class="wrap">
-    <h1>Slides</h1>
-    <p class="muted">Esta seção está em construção.</p>
+    <div class="no-print deck-intro">
+      <h1>Slides</h1>
+      <p class="muted">Versão resumida do <a href="../report/index.html">relatório</a>, com 16 slides e os
+      mesmos números. Para apresentar, use o botão abaixo e as setas do teclado; Esc sai da tela cheia.</p>
+      <p><button class="btn" id="present" type="button">Apresentar em tela cheia</button>
+      <a class="btn secondary" href="slides_pizzaria_vitto.pdf" download>Baixar os slides em PDF</a></p>
+    </div>
+    <div class="deck" id="deck">
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Apresentação</p>
+        <h2>Vendas da Pizzaria do Vitto: o que os dados mostram para o cardápio e a escala</h2>
+        <div class="slide-body"><p class="lead-slide">Análise das vendas registradas de 01/01/2025 a 03/08/2026</p><p class="muted-slide">Versão resumida do relatório estatístico. Dados fictícios fornecidos pelo professor.</p></div>
+        
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">A conclusão primeiro</p>
+        <h2>Em resumo: vendas estáveis, picos na hora do dia e 6 sabores na liderança em quantidade</h2>
+        <div class="slide-body"><ul>
+                <li>Cerca de <strong>60 pedidos</strong> e
+                <strong>R$ 11.422,63</strong> por dia com registro.</li>
+                <li>Picos às <strong>12h e 13h</strong> e às <strong>17h e 18h</strong>, em todos os dias da
+                semana.</li>
+                <li>Especial da Casa lidera em quantidade e Frango Tailandesa em faturamento.</li>
+                <li>Previsão para ago/2026 a jan/2027: em torno de <strong>R$ 11.391,95</strong>
+                por dia com registro, nível parecido com o atual.</li>
+              </ul></div>
+        
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Cuidados com os dados</p>
+        <h2>Só 358 dos 580 dias do período têm vendas registradas</h2>
+        <div class="slide-body"><div class="bigs"><div class="big"><span class="big-value">358 de 580</span><span class="big-label">dias com registro</span></div><div class="big"><span class="big-value">2</span><span class="big-label">dias registrados em ago/2026</span></div><div class="big"><span class="big-value">48.620</span><span class="big-label">linhas (itens), não pedidos</span></div></div><p>Por isso, as comparações usam a <strong>média por dia com registro</strong>. Agosto/2026 fica
+              fora das comparações e da previsão.</p></div>
+        <p class="slide-note">Uma linha sem quantidade foi contada como 1 pizza: 49.574 pizzas com o ajuste e 49.573 sem a linha (valor de referência do professor).</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Visão geral</p>
+        <h2>Os números do período</h2>
+        <div class="slide-body"><div class="bigs"><div class="big"><span class="big-value">R$ 4.089.300,25</span><span class="big-label">faturamento</span></div><div class="big"><span class="big-value">21.350</span><span class="big-label">pedidos</span></div><div class="big"><span class="big-value">R$ 191,54</span><span class="big-label">ticket médio por pedido</span></div><div class="big"><span class="big-value">49.574</span><span class="big-label">pizzas vendidas</span></div></div></div>
+        <p class="slide-note">Ticket mediano: R$ 162,50. Período: 01/01/2025 a 03/08/2026.</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Cardápio</p>
+        <h2>Em quantidade, 6 sabores lideram quase empatados; em faturamento, a ordem muda</h2>
+        <div class="slide-body"><img class="chart" src="../report/charts/flavors_top10.svg" alt="Os 10 sabores mais vendidos, em pizzas e faturamento"></div>
+        <p class="slide-note">Mais vendida em quantidade: Especial da Casa (2.453). Maior faturamento: Frango Tailandesa (R$ 217.171,25).</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Cardápio</p>
+        <h2>Em quantidade e faturamento, o último é o Brie Carre, que só existe no tamanho P</h2>
+        <div class="slide-body"><div class="bigs"><div class="big"><span class="big-value">490</span><span class="big-label">pizzas de Brie Carre (só P)</span></div><div class="big"><span class="big-value">934 a 997</span><span class="big-label">pizzas por sabor nos 9 de menor venda</span></div></div><p>Entre os sabores vendidos em P, M e G, 9 vendem pouco em quantidade: Mediterrânea, Calabresa, Suprema de Espinafre, Soppressata, Espinafre com Pesto, Frango com Pesto, Vegetais Italianos, Frango ao Molho Branco e Jardim Verde.</p></div>
+        <p class="slide-note">O seguinte, Pepperoni com Champignon e Pimentão, vende 1.359. Vender pouco não quer dizer dar prejuízo: o arquivo não tem custos.</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Cardápio</p>
+        <h2>O tamanho G tem 38% das pizzas e 46% do faturamento</h2>
+        <div class="slide-body"><img class="chart" src="../report/charts/sizes.svg" alt="Participação de cada tamanho"></div>
+        <p class="slide-note">O GG só existe para a Grega.</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Escala</p>
+        <h2>Na média por dia com registro, os dias da semana se parecem</h2>
+        <div class="slide-body"><img class="chart" src="../report/charts/weekday.svg" alt="Pedidos por dia da semana: total e média por dia com registro"></div>
+        <p class="slide-note">O total engana: há 57 segundas registradas e 48 sábados. Na média, a diferença é de 5,7%.</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Escala</p>
+        <h2>Dois picos por dia: 12h e 13h, 17h e 18h</h2>
+        <div class="slide-body"><img class="chart" src="../report/charts/hourly.svg" alt="Pedidos por hora do dia"></div>
+        <p class="slide-note">Essas quatro horas concentram 45,5% dos pedidos.</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Escala</p>
+        <h2>O padrão de horário se repete em todos os dias da semana</h2>
+        <div class="slide-body"><img class="chart" src="../report/charts/weekday_hour.svg" alt="Mapa de calor: pedidos por dia da semana e hora"></div>
+        <p class="slide-note">Nos dados, a diferença entre horas é maior que a diferença entre dias da semana.</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Sazonalidade</p>
+        <h2>Por dia com registro, o faturamento variou pouco de um mês para outro</h2>
+        <div class="slide-body"><img class="chart" src="../report/charts/monthly.svg" alt="Faturamento mensal, por dia com registro e dias com registro"></div>
+        <p class="slide-note">Média de R$ 11.430,10 por dia com registro. Agosto/2026 está incompleto (só os dias 01 e 03).</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Ticket e pedidos</p>
+        <h2>67% dos pedidos têm 1 ou 2 pizzas</h2>
+        <div class="slide-body"><img class="chart" src="../report/charts/composition.svg" alt="Pizzas por pedido e valor dos pedidos"></div>
+        <p class="slide-note">Ticket médio R$ 191,54, acima da mediana de R$ 162,50: a média sente os pedidos de valor alto. Pedidos com 5 pizzas ou mais são 3,6% dos pedidos e 14,2% do faturamento.</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Previsão</p>
+        <h2>Previsão: nível parecido com o atual, em torno de R$ 11.391,95 por dia com registro</h2>
+        <div class="slide-body"><img class="chart" src="../report/charts/forecast.svg" alt="Previsão do faturamento por dia com registro"></div>
+        <p class="slide-note">Margem de mais ou menos R$ 739,68 por dia (o valor deve cair nessa faixa em 8 de cada 10 meses); as diferenças entre os meses previstos são menores que ela. Modelo: combinação: média + mesmo mês do ano anterior; erro no teste de abr a jul/2026: 5,1%.</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Para decidir</p>
+        <h2>O que considerar na decisão, e o limite de cada ponto</h2>
+        <div class="slide-body"><ul>
+                <li><strong>Manter os líderes do cardápio.</strong> <span class="limit">Sem custos no arquivo, não
+                se sabe qual sabor dá mais lucro.</span></li>
+                <li><strong>Revisar com cuidado os sabores de menor venda em quantidade.</strong> <span class="limit">
+                Vender pouco não é o mesmo que dar prejuízo.</span></li>
+                <li><strong>Reforçar a equipe às 12h e 13h e às 17h e 18h.</strong> <span class="limit">O arquivo não
+                informa a escala atual nem a capacidade de atendimento.</span></li>
+                <li><strong>Planejar com a média por dia e a faixa da previsão.</strong> <span class="limit">A
+                previsão supõe que o padrão atual continua.</span></li>
+              </ul></div>
+        
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Limitações</p>
+        <h2>O que os dados não permitem concluir</h2>
+        <div class="slide-body"><ul>
+                <li>Se nos 222 dias sem registro a pizzaria estava
+                fechada.</li>
+                <li>Por que as vendas variam: não há clima, promoções, feriados nem dados de clientes.</li>
+                <li>Lucro: não há custos.</li>
+                <li>Um padrão que se repete todo ano: há só um ano e meio de dados.</li>
+              </ul></div>
+        <p class="slide-note">Suposições e limitações completas estão no relatório.</p>
+      </div>
+    </section>
+    <section class="slide">
+      <div class="slide-inner">
+        <p class="kicker">Nota sobre o uso de IA</p>
+        <h2>Como este trabalho foi feito</h2>
+        <div class="slide-body"><p>Feito com o <strong>Claude Code</strong> (Anthropic), modelo Claude Opus 5.5. A IA escreveu os
+              programas que leem os dados, calculam os resultados e desenham os gráficos; todo número vem desses
+              programas, não da memória do modelo. Um segundo agente de IA, no papel de "gerente cético", revisou
+              o relatório. Antes da publicação, o aluno confere os números de controle, os gráficos, as suposições e
+              as limitações.</p>
+              <p>Relatório completo, dashboard e guia do projeto: no site do trabalho.</p></div>
+        
+      </div>
+    </section>
+    </div>
   </main>
-  <footer class="site-footer">
+  <footer class="site-footer no-print">
     <div class="wrap">Trabalho acadêmico sobre uso de IA. Dados fictícios fornecidos pelo professor.</div>
   </footer>
+  <script>
+  (function () {
+    var deck = document.getElementById("deck");
+    var slides = deck.querySelectorAll(".slide");
+    var current = 0;
+    function show(i) {
+      current = Math.max(0, Math.min(slides.length - 1, i));
+      slides.forEach(function (s, k) { s.classList.toggle("active", k === current); });
+    }
+    document.getElementById("present").addEventListener("click", function () {
+      deck.classList.add("presenting");
+      show(0);
+      if (deck.requestFullscreen) deck.requestFullscreen();
+    });
+    document.addEventListener("fullscreenchange", function () {
+      if (!document.fullscreenElement) deck.classList.remove("presenting");
+    });
+    document.addEventListener("keydown", function (e) {
+      if (!deck.classList.contains("presenting")) return;
+      if (e.key === "ArrowRight" || e.key === "PageDown" || e.key === " ") { e.preventDefault(); show(current + 1); }
+      if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); show(current - 1); }
+    });
+    deck.addEventListener("click", function (e) {
+      if (deck.classList.contains("presenting")) show(current + (e.clientX > window.innerWidth / 3 ? 1 : -1));
+    });
+  })();
+  </script>
 </body>
 </html>

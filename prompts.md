@@ -39,3 +39,8 @@ Instrução seguida (do `CLAUDE.md`, Etapa 3), em resumo:
 
 **Prompt enviado ao subagente "gerente cético"** (trechos principais; o texto completo pedia a leitura do relatório, dos JSON de `outputs/`, do CLAUDE.md e dos princípios):
 > Você é um "gerente cético" revisando um relatório estatístico de uma pizzaria fictícia (trabalho acadêmico). Seu papel é SÓ LISTAR problemas. NÃO edite, crie ou corrija nenhum arquivo. [...] Liste: 1. Afirmações sem evidência nos dados [...] 2. Conclusões de causa disfarçadas [...] 3. Itens do "pronto quando" da Etapa 3 e das "Perguntas de negócio" não cumpridos [...] 4. Opcional: desvios claros dos princípios de docs/design_principles.md. [...] Seja rigoroso mas justo: não aponte como problema algo que está correto e sustentado pelos JSON.
+
+## Etapa 4: Slides
+
+Instrução seguida (do `CLAUDE.md`, Etapa 4):
+> Versão resumida do relatório, usando os mesmos números de `outputs/` e os princípios de `docs/design_principles.md` (o livro trata especialmente de apresentações: um recado por slide, pouco texto, foco no que importa). Página no site com os slides e arquivo para baixar.

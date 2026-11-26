@@ -1,0 +1,50 @@
+/* Slides 16:9. O tamanho do texto acompanha a largura do slide (unidade cqw). */
+.deck { display: flex; flex-direction: column; gap: 20px; }
+.slide {
+  container-type: inline-size;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.slide-inner {
+  height: 100%;
+  padding: 4cqw 5cqw 3cqw;
+  display: flex;
+  flex-direction: column;
+  font-size: 2.1cqw;
+  line-height: 1.4;
+}
+.slide h2 { font-size: 3.3cqw; line-height: 1.2; margin: 0 0 2cqw; color: var(--text); }
+.kicker { color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+  font-size: 1.5cqw; margin: 0 0 0.8cqw; }
+.slide-body { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; }
+.slide-body ul { margin: 0; padding-left: 1.2em; }
+.slide-body li { margin-bottom: 1.4cqw; }
+.slide-body p { margin: 0 0 1.2cqw; }
+.chart { flex: 1; min-height: 0; width: 100%; object-fit: contain; }
+.slide-note { font-size: 1.6cqw; color: var(--muted); margin: 1.2cqw 0 0; }
+.lead-slide { font-size: 2.6cqw; color: var(--muted); }
+.muted-slide { color: var(--muted); }
+.limit { display: block; color: var(--muted); font-size: 1.7cqw; }
+.bigs { display: flex; flex-wrap: wrap; gap: 3cqw; margin-bottom: 2cqw; }
+.big { display: flex; flex-direction: column; }
+.big-value { font-size: 4.6cqw; font-weight: 700; color: var(--accent); white-space: nowrap; }
+.big-label { color: var(--muted); font-size: 1.7cqw; }
+.deck-intro { margin-bottom: 20px; }
+
+/* Modo apresentação: um slide por vez, em tela cheia. */
+.deck.presenting { background: #000; justify-content: center; gap: 0; }
+.deck.presenting .slide { display: none; border: 0; border-radius: 0; max-height: 100vh; width: min(100vw, 177.78vh); margin: 0 auto; }
+.deck.presenting .slide.active { display: block; }
+
+@page { size: 254mm 142.875mm; margin: 0; }
+@media print {
+  body { background: #fff; }
+  .site-header, .site-footer, .no-print { display: none; }
+  main.wrap { padding: 0; max-width: none; }
+  .deck { gap: 0; }
+  .slide { border: 0; border-radius: 0; break-after: page; height: 142.875mm; width: 254mm; aspect-ratio: auto; }
+}
