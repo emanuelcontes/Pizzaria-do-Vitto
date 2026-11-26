@@ -108,3 +108,9 @@ Sem prompt novo do aluno: a preparação seguiu o texto da Etapa 7 do `CLAUDE.md
 > Está muito explicito no trabalho que foi feito com IA, visualmente, o site fica feio. Essa não é a proposta. O professor já sabe que foi feito com IA, não precisamos reafirmar isso no site
 
 > Não quero que você deixe "discreto", quero que você tire qualquer citação que foi feita com IA
+
+## Correção dos slides
+
+> Precisa corrigir esse slide. Verifique se há outros com algum erro.
+
+(com uma captura do gráfico "Valor do pedido em R$", em que o rótulo da mediana era cortado pela linha da média)

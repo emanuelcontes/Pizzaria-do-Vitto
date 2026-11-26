@@ -183,13 +183,50 @@ def heatmap_chart(a):
         for j in range(data.shape[1]):
             v = data[i, j]
             ax.text(j, i, num(v, 1), ha="center", va="center", fontsize=7.5,
-                    color="white" if v > data.max() * 0.55 else MUTED)
+                    color="white" if v > data.max() * 0.6 else TEXT)
     for side in ax.spines.values():
         side.set_visible(False)
     ax.tick_params(length=0)
     fig.text(0.0, -0.04, "Média de pedidos por dia com registro, em cada dia da semana e hora. Quanto mais escuro, "
              "mais pedidos.", fontsize=8, color=MUTED)
     save(fig, "weekday_hour")
+
+
+def draw_revenue_per_day(ax, a, mean_label_x, fontsize=8):
+    """Linha do faturamento por dia com registro nos meses completos, com a média e o mês mínimo e máximo."""
+    complete = [m for m in a["monthly"] if not m["incomplete"]]
+    xc = np.arange(len(complete))
+    per_day = [m["revenue_per_day"] for m in complete]
+    ax.plot(xc, per_day, color=ACCENT, linewidth=2)
+    mean = a["highlights"]["monthly_revenue_per_day_mean"]
+    ax.axhline(mean, color=CONTEXT, linewidth=0.8, linestyle=(0, (3, 3)))
+    ax.text(mean_label_x, mean, f"média:\nR$ {num(mean / 1000, 1)} mil", fontsize=fontsize, color=MUTED,
+            va="center")
+    for key in ("monthly_revenue_per_day_min", "monthly_revenue_per_day_max"):
+        point = a["highlights"][key]
+        i = [m["label"] for m in complete].index(point["month"])
+        ax.plot(xc[i], per_day[i], "o", color=ACCENT, markersize=4)
+        is_max = key.endswith("max")
+        ax.text(xc[i] + (0 if is_max else 0.3), per_day[i] + (90 if is_max else 0),
+                f"R$ {num(per_day[i] / 1000, 1)} mil", ha="center" if is_max else "left",
+                va="bottom" if is_max else "center", fontsize=fontsize, color=ACCENT, fontweight="bold")
+    ax.set_ylim(9000, 13000)
+    ax.set_title("Faturamento por dia com registro (agosto/2026 fora)")
+    ax.set_yticks([9000, 11000, 13000], ["R$ 9 mil", "R$ 11 mil", "R$ 13 mil"])
+    ax.tick_params(length=0)
+    ax.text(xc[-1], 9150, "O eixo começa em R$ 9 mil para mostrar a variação.", fontsize=fontsize - 0.5,
+            color=MUTED, ha="right")
+    return complete
+
+
+def revenue_per_day_chart(a):
+    """Versão para os slides: só a linha por dia com registro, o recado do slide, em tamanho legível."""
+    fig, ax = plt.subplots(figsize=(8, 3.4))
+    complete = draw_revenue_per_day(ax, a, len(a["monthly"]) - 0.6, fontsize=9)
+    ax.set_xticks(range(len(complete)), [m["label"].replace("/20", "\n") for m in complete], fontsize=8.5)
+    ax.set_xlim(-0.5, len(complete) + 1.2)
+    ax.spines["bottom"].set_color(CONTEXT)
+    save(fig, "revenue_per_day")
 
 
 def monthly_chart(a):
@@ -210,28 +247,8 @@ def monthly_chart(a):
     clean(top)
     top.set_yticks([])
 
-    complete = [m for m in months if not m["incomplete"]]
-    xc = x[: len(complete)]
-    per_day = [m["revenue_per_day"] for m in complete]
-    mid.plot(xc, per_day, color=ACCENT, linewidth=2)
-    mean = a["highlights"]["monthly_revenue_per_day_mean"]
-    mid.axhline(mean, color=CONTEXT, linewidth=0.8, linestyle=(0, (3, 3)))
-    mid.text(x[-1] + 0.6, mean, f"média:\nR$ {num(mean / 1000, 1)} mil", fontsize=8, color=MUTED, va="center")
-    for key in ("monthly_revenue_per_day_min", "monthly_revenue_per_day_max"):
-        point = a["highlights"][key]
-        i = [m["label"] for m in complete].index(point["month"])
-        mid.plot(xc[i], per_day[i], "o", color=ACCENT, markersize=4)
-        is_max = key.endswith("max")
-        mid.text(xc[i] + (0 if is_max else 0.3), per_day[i] + (90 if is_max else 0),
-                 f"R$ {num(per_day[i] / 1000, 1)} mil", ha="center" if is_max else "left",
-                 va="bottom" if is_max else "center", fontsize=8, color=ACCENT, fontweight="bold")
-    mid.set_ylim(9000, 13000)
-    mid.set_title("Faturamento por dia com registro (agosto/2026 fora)")
-    mid.set_yticks([9000, 11000, 13000], ["R$ 9 mil", "R$ 11 mil", "R$ 13 mil"])
-    mid.tick_params(length=0)
+    draw_revenue_per_day(mid, a, x[-1] + 0.6)
     mid.spines["bottom"].set_visible(False)
-    mid.text(xc[-1], 9150, "O eixo começa em R$ 9 mil para mostrar a variação.", fontsize=7.5, color=MUTED,
-             ha="right")
 
     days = [m["days_with_records"] for m in months]
     bottom.bar(x, days, color=[WARN if inc else CONTEXT for inc in incomplete], width=0.7)
@@ -262,20 +279,26 @@ def composition_chart(a):
     left.set_yticks([])
     left.spines["bottom"].set_color(CONTEXT)
 
+    # Eixo em reais de verdade: cada faixa de R$ 50 fica no seu lugar, e as linhas da mediana e da média ficam
+    # exatamente no valor delas. A última faixa (acima de R$ 500) fica separada, à direita.
     bins = comp["ticket_bins"]
-    right.bar(range(len(bins)), [b["share"] for b in bins], color=CONTEXT, width=0.85)
-    right.set_xticks(range(len(bins)), [b["range"].replace(" a ", "\na ").replace("acima de ", "acima\nde ")
-                                        .replace("até ", "até\n") for b in bins], fontsize=7.5)
+    shares = [b["share"] for b in bins]
+    centers = [25 + 50 * i for i in range(len(bins) - 1)] + [565]
+    right.bar(centers, shares, color=CONTEXT, width=44)
+    right.set_xticks([0, 100, 200, 300, 400, 500, 565], ["0", "100", "200", "300", "400", "500", "acima\nde 500"],
+                     fontsize=8)
+    right.set_xlim(-10, 595)
     right.set_title("Valor do pedido em R$ (% dos pedidos)")
     clean(right, keep_x=True)
     right.set_yticks([])
-    top_value = max(b["share"] for b in bins)
-    for value, text, dy in ((s["ticket_median"], "mediana", 1.17), (s["ticket_mean"], "média", 1.02)):
-        pos = value / 50 - 0.5  # cada faixa tem R$ 50; a barra i fica centrada em i
-        right.axvline(pos, color=ACCENT, linewidth=1.2)
-        right.text(pos + 0.1, top_value * dy, f"{text}: R$ {num(value, 2)}", color=ACCENT, fontsize=8.5,
-                   fontweight="bold")
-    right.set_ylim(0, top_value * 1.3)
+    right.spines["bottom"].set_color(CONTEXT)
+    top_value = max(shares)
+    label_y = top_value * 1.22
+    for value, text, side in ((s["ticket_median"], "mediana", "right"), (s["ticket_mean"], "média", "left")):
+        right.vlines(value, 0, label_y * 1.12, color=ACCENT, linewidth=1.2)
+        right.text(value + (-6 if side == "right" else 6), label_y, f"{text}\nR$ {num(value, 2)}", ha=side,
+                   color=ACCENT, fontsize=8.5, fontweight="bold")
+    right.set_ylim(0, top_value * 1.5)
     save(fig, "composition")
 
 
@@ -344,6 +367,7 @@ def main():
     hourly_chart(a)
     heatmap_chart(a)
     monthly_chart(a)
+    revenue_per_day_chart(a)
     composition_chart(a)
     forecast_chart(f)
     validation_chart(f)

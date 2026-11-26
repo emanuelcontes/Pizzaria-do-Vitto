@@ -19,6 +19,8 @@ def pct(value, decimals=1):
 
 
 def slide(title, body, kicker="", note=""):
+    # "R$" e o número nunca ficam separados em duas linhas.
+    title, note = title.replace("R$ ", "R$&nbsp;"), note.replace("R$ ", "R$&nbsp;")
     kicker_html = f'<p class="kicker">{kicker}</p>' if kicker else ""
     note_html = f'<p class="slide-note">{note}</p>' if note else ""
     return f"""
@@ -104,7 +106,8 @@ def build_html(a, f):
         slide("Na média por dia com registro, os dias da semana se parecem",
               chart("weekday", "Pedidos por dia da semana: total e média por dia com registro"), kicker="Escala",
               note=f"O total engana: há {wd['Segunda']['days_with_records']} segundas registradas e "
-                   f"{wd['Sábado']['days_with_records']} sábados. Na média, a diferença é de "
+                   f"{wd['Sábado']['days_with_records']} sábados. Na média por dia, a maior diferença "
+                   f"({h['weekday_highest'].lower()} contra {h['weekday_lowest'].lower()}) é de "
                    f"{pct(h['weekday_spread_pct'])}."),
         slide("Dois picos por dia: 12h e 13h, 17h e 18h",
               chart("hourly", "Pedidos por hora do dia"), kicker="Escala",
@@ -113,10 +116,11 @@ def build_html(a, f):
               chart("weekday_hour", "Mapa de calor: pedidos por dia da semana e hora"), kicker="Escala",
               note="Nos dados, a diferença entre horas é maior que a diferença entre dias da semana."),
         slide("Por dia com registro, o faturamento variou pouco de um mês para outro",
-              chart("monthly", "Faturamento mensal, por dia com registro e dias com registro"),
+              chart("revenue_per_day", "Faturamento por dia com registro em cada mês completo"),
               kicker="Sazonalidade",
-              note=f"Média de {brl(h['monthly_revenue_per_day_mean'])} por dia com registro. Agosto/2026 está "
-                   f"incompleto (só os dias 01 e 03)."),
+              note=f"Média dos {len(a['monthly']) - 1} meses completos: {brl(h['monthly_revenue_per_day_mean'])} "
+                   f"por dia com registro. Agosto/2026 fica fora: só tem os dias 01 e 03. Totais mensais e dias "
+                   f"com registro de cada mês estão no relatório."),
         slide(f"{pct(h['up_to_two_pizzas_share'], 0)} dos pedidos têm 1 ou 2 pizzas",
               chart("composition", "Pizzas por pedido e valor dos pedidos"), kicker="Ticket e pedidos",
               note=f"Ticket médio {brl(s['ticket_mean'])}, acima da mediana de {brl(s['ticket_median'])}: a média "
@@ -127,7 +131,7 @@ def build_html(a, f):
               chart("forecast", "Previsão do faturamento por dia com registro"), kicker="Previsão",
               note=f"Margem de mais ou menos {brl(band80)} por dia (o valor deve cair nessa faixa em 8 de cada 10 "
                    f"meses); as diferenças entre os meses previstos são menores que ela. Modelo: "
-                   f"{chosen['label'].lower()}; erro no teste de abr a jul/2026: {pct(chosen['mape'])}."),
+                   f"{chosen['label'].lower().replace(': ', ' de ').replace(' + ', ' e ')}; erro no teste de abr a jul/2026: {pct(chosen['mape'])}."),
         slide("O que considerar na decisão, e o limite de cada ponto",
               """<ul>
                 <li><strong>Manter os líderes do cardápio.</strong> <span class="limit">Sem custos no arquivo, não
