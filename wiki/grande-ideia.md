@@ -26,6 +26,17 @@ Para uma pizzaria: "As vendas são estáveis e concentradas em dois horários; p
 - [[chamada-para-acao]]
 - [[storyboard]]
 
+## Notas e exemplos adicionados
+
+### O lide do jornalismo
+*Exemplo prático, fora do livro. Adicionado em 26/11/2026.*
+
+No jornalismo, a notícia costuma começar pelo **lide**: o primeiro parágrafo, que responde logo às perguntas principais (o quê, quem, quando, onde, como e por quê). O resto do texto traz os detalhes em ordem decrescente de importância, no formato chamado de pirâmide invertida. Quem lê só o título e o lide já sai sabendo o essencial.
+
+É a mesma lógica da Grande Ideia: decidir antes qual é a mensagem principal e colocá-la no começo, em vez de deixar o público descobrir no fim. A diferença é que a Grande Ideia vai além do fato: ela também diz o ponto de vista de quem comunica e o que está em jogo.
+
+Lição para relatórios: escreva o "lide" do seu relatório, uma ou duas frases no topo com a conclusão e a recomendação, e use o resto das páginas para sustentar essas frases. Veja [[historia-de-3-minutos]] e [[poder-da-repeticao]].
+
 ## Referenciado por
 - [[analise-exploratoria-e-explanatoria]]
 - [[chamada-para-acao]]

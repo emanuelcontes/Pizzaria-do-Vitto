@@ -27,6 +27,17 @@ Num gráfico de pedidos por hora, as barras das quatro horas de pico ficam em az
 - [[contraste]]
 - [[como-vemos-e-memoria]]
 
+## Notas e exemplos adicionados
+
+### As luzes de aviso no painel do carro
+*Exemplo prático, fora do livro. Adicionado em 26/11/2026.*
+
+O painel de um carro tem vários ícones que ficam apagados quase o tempo todo. Quando aparece um problema (por exemplo, pouco combustível ou o cinto sem afivelar), um único ícone acende, em geral em amarelo ou vermelho. O motorista percebe a mudança com o canto do olho, sem precisar ler nada nem tirar a atenção da estrada.
+
+O painel usa dois atributos pré-atentivos ao mesmo tempo: a **intensidade** (aceso contra apagado) e a **cor** (amarelo ou vermelho contra o resto neutro). E segue a regra do livro de usar poucos destaques: se todos os ícones ficassem acesos o tempo todo, nenhum chamaria a atenção.
+
+Lição para gráficos: deixe quase tudo em segundo plano e "acenda" só o ponto que exige ação. Veja [[uso-estrategico-da-cor]] e [[contraste]].
+
 ## Referenciado por
 - [[analise-exploratoria-e-explanatoria]]
 - [[animacao-em-apresentacoes]]

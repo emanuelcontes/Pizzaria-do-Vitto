@@ -32,6 +32,17 @@ Um gráfico de vendas mensais feito com as opções padrão de uma planilha cost
 - [[analise-exploratoria-e-explanatoria]]
 - [[affordances]]
 
+## Notas e exemplos adicionados
+
+### O mapa esquemático do metrô de Londres
+*Exemplo prático, fora do livro. Adicionado em 26/11/2026.*
+
+O mapa do metrô de Londres, criado pelo desenhista técnico Harry Beck, é um exemplo clássico de retirar o que não ajuda. Ele abandonou a geografia real: as linhas viram traços retos, só na horizontal, na vertical ou na diagonal, e as estações ficam a distâncias parecidas umas das outras, mesmo quando, na cidade, estão muito longe ou muito perto.
+
+O que saiu: ruas, curvas reais dos trilhos e a escala de distância. O que ficou: a ordem das estações, as conexões entre as linhas e uma cor para cada linha. É exatamente o que o passageiro precisa para decidir onde embarcar e onde trocar de linha. Muitos mapas de metrô no mundo seguem essa mesma lógica.
+
+Lição para gráficos: antes de mostrar um detalhe, pergunte se ele ajuda o público a decidir alguma coisa. Se não ajuda, é saturação. Veja [[relacao-dados-tinta]] e [[principios-da-gestalt]] (a cor de cada linha agrupa as estações pela similaridade).
+
 ## Referenciado por
 - [[affordances]]
 - [[alinhamento]]
