@@ -1,0 +1,12 @@
+# Livros com direitos autorais: nunca vão para o GitHub
+source_books/
+
+# Segredos e configuração local da Vercel
+.env
+.env.*
+.vercel
+
+# Arquivos temporários
+__pycache__/
+*.pyc
+node_modules/

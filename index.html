@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pizzaria do Vitto: análise de dados com IA</title>
+  <meta name="description" content="Trabalho acadêmico: relatório, slides, dashboard com previsão e chat, e uma wiki de estudos, feitos com apoio de IA.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Pizzaria do Vitto</a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="report/index.html">Relatório</a></li>
+          <li><a href="slides/index.html">Slides</a></li>
+          <li><a href="dashboard/index.html">Dashboard</a></li>
+          <li><a href="wiki/index.html">Wiki</a></li>
+          <li><a href="index.html#guia">Guia do projeto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Pizzaria do Vitto: análise de dados com IA</h1>
+    <p class="lead">
+      O dono da Pizzaria do Vitto vai decidir o cardápio e a escala da equipe do próximo ano.
+      Este trabalho analisa as vendas registradas de 01/01/2025 a 03/08/2026 para apoiar essas
+      decisões. O trabalho foi feito com uma ferramenta de inteligência artificial, e cada número
+      vem de um programa executado sobre o arquivo de dados.
+    </p>
+    <p class="small muted">A Pizzaria do Vitto é fictícia. Os dados foram fornecidos pelo professor e não contêm informação pessoal de clientes.</p>
+
+    <h2>Entregas</h2>
+    <div class="cards">
+      <section class="card">
+        <h3>Relatório estatístico</h3>
+        <p>As respostas às perguntas sobre cardápio, escala, sazonalidade, ticket médio e previsão. Cada resposta tem gráfico, leitura e número.</p>
+        <a class="more" href="report/index.html">Abrir o relatório</a>
+      </section>
+      <section class="card">
+        <h3>Slides</h3>
+        <p>A versão resumida do relatório para apresentar, com um recado por slide.</p>
+        <a class="more" href="slides/index.html">Abrir os slides</a>
+      </section>
+      <section class="card">
+        <h3>Dashboard</h3>
+        <p>Os gráficos interativos com filtros, a previsão dos próximos meses e um chat para perguntar sobre os dados.</p>
+        <a class="more" href="dashboard/index.html">Abrir o dashboard</a>
+      </section>
+      <section class="card">
+        <h3>Wiki de estudos</h3>
+        <p>Os conceitos do livro "Storytelling com Dados" em páginas curtas e ligadas entre si, com busca.</p>
+        <a class="more" href="wiki/index.html">Abrir a wiki</a>
+      </section>
+    </div>
+
+    <h2 id="guia">Guia do projeto</h2>
+    <p>Um PDF didático que explica o trabalho do começo ao fim: o que foi feito, por que e como, os prompts usados, os problemas encontrados nos dados e como refazer tudo.</p>
+    <p class="muted">O guia será publicado aqui ao final do trabalho.</p>
+
+    <h2>Duas versões do site</h2>
+    <p>O mesmo site está publicado em dois lugares:</p>
+    <ul>
+      <li><strong>Versão demonstrativa (GitHub Pages):</strong> tem tudo. O chat funciona em modo demonstração, com perguntas e respostas de exemplo já calculadas.</li>
+      <li><strong>Versão final (Vercel):</strong> é o mesmo site, mas o chat consulta uma IA de verdade. A chave secreta da IA fica guardada no servidor e não aparece no site.</li>
+    </ul>
+
+    <h2 id="uso-de-ia">Nota sobre o uso de IA</h2>
+    <div class="note">
+      <p><strong>Ferramenta usada:</strong> Claude Code, um assistente de IA da Anthropic, com o modelo Claude Opus 5.5.</p>
+      <p><strong>O que a IA fez:</strong> escreveu os programas que leem e conferem os dados, calculou os resultados, desenhou os gráficos, redigiu o relatório, os slides, o dashboard e a wiki, e montou o guia do projeto. Todo número publicado vem de código executado sobre o arquivo de dados, e não da memória do modelo.</p>
+      <p><strong>O que o aluno conferiu:</strong> as instruções do trabalho e as decisões registradas no diário, os números de controle do professor contra a conferência automática, a leitura de cada gráfico e cada versão salva (commit) antes da publicação.</p>
+      <p class="small">Os prompts usados estão em <code>prompts.md</code>, e o diário de trabalho está em <code>docs/work_log.md</code>, no repositório do projeto.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Trabalho acadêmico sobre uso de IA. Dados fictícios fornecidos pelo professor.</div>
+  </footer>
+</body>
+</html>
