@@ -1,0 +1,46 @@
+[
+ {
+  "q": "Qual é a pizza mais vendida?",
+  "a": "Depende da medida. Em quantidade, a Especial da Casa, com 2.453 pizzas. Em faturamento, a Frango Tailandesa, com R$ 217.171,25. Em quantidade, 6 sabores estão quase empatados na liderança, de 2.370 a 2.453 pizzas."
+ },
+ {
+  "q": "Qual foi o faturamento total?",
+  "a": "R$ 4.089.300,25 de 01/01/2025 a 03/08/2026, em 21.350 pedidos. Atenção: só 358 dos 580 dias do período têm vendas registradas."
+ },
+ {
+  "q": "Qual é o ticket médio?",
+  "a": "O ticket médio por pedido é R$ 191,54 (faturamento dividido por 21.350 pedidos). A mediana é R$ 162,50: metade dos pedidos fica abaixo desse valor."
+ },
+ {
+  "q": "Qual é o dia da semana com mais movimento?",
+  "a": "No total, a segunda (3.473 pedidos), mas há mais segundas registradas (57) do que sábados (48). Na média por dia com registro, a quarta fica ligeiramente à frente (61,2 pedidos) e o sábado é o menor (57,9). A diferença é pequena: 5,7%."
+ },
+ {
+  "q": "Quais são os horários de pico?",
+  "a": "12h e 13h (23,3% dos pedidos) e 17h e 18h (22,2%). Essas quatro horas são as mais movimentadas em todos os dias da semana."
+ },
+ {
+  "q": "Quanto a pizzaria vendeu em julho de 2026?",
+  "a": "R$ 186.143,00 em 975 pedidos, com 18 dias com registro. Por dia com registro: R$ 10.341,28, o menor valor por dia entre os meses completos. O arquivo não traz informações que expliquem essa variação."
+ },
+ {
+  "q": "Por que as vendas caíram em agosto de 2026?",
+  "a": "Não é possível dizer que caíram: agosto/2026 está incompleto. O arquivo só tem os dias 01 e 03 (R$ 21.269,00, 105 pedidos). Por isso esse mês não é comparado com os outros."
+ },
+ {
+  "q": "Qual a previsão para os próximos meses?",
+  "a": "Para ago/2026 a jan/2027, a previsão é de um nível parecido com o atual: em torno de R$ 11.391,95 por dia com registro, com margem de mais ou menos R$ 739,68 (o valor deve cair nessa faixa em 8 de cada 10 meses). A previsão supõe que o padrão atual continua."
+ },
+ {
+  "q": "Quais sabores vendem pouco?",
+  "a": "Em quantidade, o último é o Brie Carre (490 pizzas), que só existe no tamanho P. Entre os sabores vendidos em P, M e G, 9 vendem de 934 a 997 pizzas cada: Mediterrânea, Calabresa, Suprema de Espinafre, Soppressata, Espinafre com Pesto, Frango com Pesto, Vegetais Italianos, Frango ao Molho Branco, Jardim Verde. Vender pouco não quer dizer dar prejuízo: o arquivo não tem custos."
+ },
+ {
+  "q": "Qual tamanho vende mais?",
+  "a": "O G, em quantidade (38,2% das pizzas) e em faturamento (45,9%). O GG só existe para a Grega e tem 1,2% das pizzas."
+ },
+ {
+  "q": "Qual é o lucro da pizzaria?",
+  "a": "Não tenho esse dado. O arquivo traz vendas (quantidades e preços), mas não traz custos de ingredientes, de pessoal ou de entrega, então não é possível calcular o lucro."
+ }
+]

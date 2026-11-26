@@ -1,0 +1,12 @@
+{
+  "name": "pizzaria-vitto-site",
+  "private": true,
+  "type": "module",
+  "description": "Site estático com uma função de servidor (api/chat.js) para a versão na Vercel.",
+  "scripts": {
+    "test:chat": "node scripts/test_chat_api.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

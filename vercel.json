@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api/chat.js": {
+      "includeFiles": "outputs/chat_context.json",
+      "maxDuration": 30
+    }
+  }
+}

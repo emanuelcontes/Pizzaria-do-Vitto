@@ -4,7 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dashboard | Pizzaria do Vitto</title>
+  <meta name="description" content="Dashboard interativo das vendas da Pizzaria do Vitto, com previsão e chat com IA.">
   <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/dashboard.css">
 </head>
 <body>
   <header class="site-header">
@@ -22,12 +24,110 @@
       </nav>
     </div>
   </header>
+
   <main class="wrap">
     <h1>Dashboard</h1>
-    <p class="muted">Esta seção está em construção.</p>
+    <p class="lead">Explore as vendas com filtros, veja a previsão dos próximos meses e pergunte sobre os dados no chat.
+    Os números vêm das mesmas tabelas calculadas que alimentam o relatório e os slides.</p>
+    <p id="load-error" class="warning hidden">Não foi possível carregar os dados. Abra o site por um endereço de
+    internet ou por um servidor local (por exemplo, <code>python -m http.server</code>), e não clicando direto no arquivo.</p>
+
+    <section aria-labelledby="explorar">
+      <h2 id="explorar">Explorar as vendas</h2>
+      <div class="filters">
+        <label>De <select id="f-start"></select></label>
+        <label>Até <select id="f-end"></select></label>
+        <label>Categoria <select id="f-cat"></select></label>
+        <label>Tamanho <select id="f-size"></select></label>
+        <label>Medida
+          <select id="f-metric">
+            <option value="r">Faturamento (R$)</option>
+            <option value="o">Pedidos</option>
+            <option value="p">Pizzas</option>
+          </select>
+        </label>
+      </div>
+      <p id="aug-warning" class="warning hidden"><strong>Agosto/2026 está no período escolhido e está incompleto:</strong>
+      só tem os dias 01 e 03. Ele entra nos totais, mas não deve ser comparado com os outros meses.</p>
+      <div class="kpis" id="kpis"></div>
+      <p class="small muted" id="kpi-note"></p>
+
+      <div class="panels">
+        <div class="panel">
+          <h3 id="t-month"></h3>
+          <p class="sub" id="s-month"></p>
+          <div class="chart" id="c-month"></div>
+        </div>
+        <div class="panel">
+          <h3 id="t-weekday"></h3>
+          <p class="sub">Média por dia com registro. Entre parênteses, quantos dias daquele dia da semana há no período.</p>
+          <div class="chart" id="c-weekday"></div>
+        </div>
+        <div class="panel">
+          <h3 id="t-hour"></h3>
+          <p class="sub">Média por dia com registro, pela hora em que o pedido foi registrado.</p>
+          <div class="chart" id="c-hour"></div>
+        </div>
+        <div class="panel">
+          <h3 id="t-flavor"></h3>
+          <p class="sub" id="s-flavor"></p>
+          <div class="chart" id="c-flavor-top"></div>
+          <p class="sub" style="margin-top:10px">Os 5 que menos vendem</p>
+          <div class="chart" id="c-flavor-bottom"></div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="previsao">
+      <h2 id="previsao">Previsão dos próximos meses</h2>
+      <p><span class="segmented" role="group" aria-label="Medida da previsão">
+        <button type="button" data-fc="revenue_per_day" aria-pressed="true">Faturamento por dia</button>
+        <button type="button" data-fc="orders_per_day" aria-pressed="false">Pedidos por dia</button>
+      </span></p>
+      <div class="panel">
+        <h3 id="t-forecast"></h3>
+        <p class="sub">Linha cheia: real. Tracejado: previsão. Faixa escura: 80% de chance; faixa clara: 95%.</p>
+        <div class="chart" id="c-forecast"></div>
+      </div>
+      <h3>Como a previsão funciona, em linguagem simples</h3>
+      <ul>
+        <li><strong>O que é previsto:</strong> a média por dia com registro, mês a mês. Não se prevê o total do mês
+        porque cada mês tem um número diferente de dias com vendas no arquivo (<span id="fc-days"></span>), e os
+        dias sem registro não foram preenchidos com zero. Agosto/2026, incompleto, ficou fora.</li>
+        <li><strong>Série temporal:</strong> uma sequência de valores ao longo do tempo (aqui, um por mês). O modelo
+        olha os meses passados para estimar os próximos.</li>
+        <li id="fc-model"></li>
+        <li id="fc-test"></li>
+        <li id="fc-band"></li>
+      </ul>
+      <div class="table-scroll"><table id="fc-table"></table></div>
+    </section>
+
+    <section aria-labelledby="chat">
+      <h2 id="chat">Pergunte sobre os dados</h2>
+      <div class="chat-box">
+        <div id="chat-demo-note" class="note hidden"></div>
+        <div id="chat-live-note" class="small muted hidden">As respostas vêm de uma IA (Google Gemini) que recebe só as
+        tabelas resumidas deste trabalho. Ela pode errar: confira os números no relatório. No plano gratuito, o Google
+        pode usar as mensagens para melhorar os produtos dele, então não escreva dados pessoais.</div>
+        <p class="sub" style="margin-top:10px">Perguntas de exemplo (respostas já calculadas):</p>
+        <div class="examples" id="chat-examples"></div>
+        <div class="chat-log" id="chat-log" aria-live="polite"></div>
+        <form class="chat-form hidden" id="chat-form">
+          <textarea id="chat-input" maxlength="500" placeholder="Escreva sua pergunta sobre as vendas da pizzaria"
+            aria-label="Sua pergunta"></textarea>
+          <button class="btn" type="submit" id="chat-send">Enviar</button>
+          <span class="counter" id="chat-counter">0/500</span>
+        </form>
+      </div>
+    </section>
   </main>
+
   <footer class="site-footer">
     <div class="wrap">Trabalho acadêmico sobre uso de IA. Dados fictícios fornecidos pelo professor.</div>
   </footer>
+  <script src="../assets/site_config.js"></script>
+  <script src="dashboard.js"></script>
+  <script src="chat.js"></script>
 </body>
 </html>
