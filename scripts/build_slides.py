@@ -148,14 +148,6 @@ def build_html(a, f):
                 <li>Um padrão que se repete todo ano: há só um ano e meio de dados.</li>
               </ul>""", kicker="Limitações",
               note="Suposições e limitações completas estão no relatório."),
-        slide("Como este trabalho foi feito",
-              """<p>Feito com o <strong>Claude Code</strong> (Anthropic), modelo Claude Opus 5.5. A IA escreveu os
-              programas que leem os dados, calculam os resultados e desenham os gráficos; todo número vem desses
-              programas, não da memória do modelo. Um segundo agente de IA, no papel de "gerente cético", revisou
-              o relatório. Antes da publicação, o aluno confere os números de controle, os gráficos, as suposições e
-              as limitações.</p>
-              <p>Relatório completo, dashboard e guia do projeto: no site do trabalho.</p>""",
-              kicker="Nota sobre o uso de IA"),
     ]
 
     return f"""<!doctype html>
@@ -182,7 +174,7 @@ def build_html(a, f):
     </div>
   </main>
   <footer class="site-footer no-print">
-    <div class="wrap">Trabalho acadêmico sobre uso de IA. Dados fictícios fornecidos pelo professor.</div>
+    <div class="wrap">Trabalho acadêmico. Dados fictícios fornecidos pelo professor.</div>
   </footer>
   <script>
   (function () {{

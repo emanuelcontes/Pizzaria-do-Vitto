@@ -14,7 +14,7 @@ seu computador  --(push)-->  GitHub  ----->  GitHub Pages  (versão demonstrativ
 
 ## Antes de começar: sua conferência
 
-A nota sobre o uso de IA, no site e no relatório, diz que você conferiu o trabalho. Antes do envio, abra o site no computador e confira, por amostragem:
+Antes do envio, abra o site no computador (endereço `http://localhost:8000`) e confira, por amostragem:
 - os números de controle do professor aparecem no relatório (ex.: faturamento R$ 4.089.300,25 e 21.350 pedidos);
 - o menu leva a todas as páginas;
 - nenhuma página mostra seu nome, foto, curso ou faculdade.

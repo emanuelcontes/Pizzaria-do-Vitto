@@ -26,8 +26,8 @@
     const link = config.finalSiteUrl
       ? `<a href="${config.finalSiteUrl}dashboard/index.html#chat">${config.finalSiteUrl}</a>`
       : "o endereço será informado aqui depois da publicação na Vercel";
-    note.innerHTML = "<strong>Modo demonstração.</strong> Nesta versão (GitHub Pages) o chat não usa IA: ele mostra "
-      + "respostas de exemplo já calculadas a partir dos dados. Para conversar com a IA de verdade, use a versão final: "
+    note.innerHTML = "<strong>Modo demonstração.</strong> Nesta versão (GitHub Pages) o chat mostra só "
+      + "respostas de exemplo já calculadas a partir dos dados. Para fazer perguntas livres, use a versão final: "
       + link + ".";
     note.classList.remove("hidden");
   } else {

@@ -102,3 +102,9 @@ Resultado: três notas "fora do livro" adicionadas pela ferramenta `adicionar_no
 ## Etapa 7: publicação (preparação)
 
 Sem prompt novo do aluno: a preparação seguiu o texto da Etapa 7 do `CLAUDE.md` (conferir `.gitignore`, procurar segredos, conferir links relativos, deixar a configuração da Vercel e o `README.md` prontos e escrever o passo a passo em `docs/publishing_steps.md`).
+
+## Ajuste: tirar do site as menções ao uso de IA
+
+> Está muito explicito no trabalho que foi feito com IA, visualmente, o site fica feio. Essa não é a proposta. O professor já sabe que foi feito com IA, não precisamos reafirmar isso no site
+
+> Não quero que você deixe "discreto", quero que você tire qualquer citação que foi feita com IA

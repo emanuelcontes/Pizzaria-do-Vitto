@@ -426,20 +426,10 @@ def build_html(a, f, checks):
     dia. Para os próximos meses, a previsão é de um nível parecido, em torno de {brl(rev['forecast_mean'])} por dia,
     com margem de mais ou menos {brl(band80)}. Tudo isso vale para os dias com registro no arquivo.</p>
 
-    <h2 id="uso-de-ia">Nota sobre o uso de IA e a conferência dos números</h2>
-    <div class="note">
-      <p><strong>Ferramenta usada:</strong> Claude Code (Anthropic), modelo Claude Opus 5.5.</p>
-      <p><strong>O que a IA fez:</strong> escreveu os programas em Python que leem o arquivo, conferem os números,
-      calculam os resultados, desenham os gráficos e montam este relatório. Nenhum número foi digitado de memória:
-      todos vêm dos arquivos de resultado em <code>outputs/</code>, gerados pelos programas da pasta
-      <code>scripts/</code>. Depois de pronto, um segundo agente de IA, no papel de "gerente cético", revisou o
-      relatório em busca de afirmações sem evidência, conclusões de causa e itens faltando. Os pontos válidos
-      foram corrigidos.</p>
-      <p><strong>O que o aluno confere antes da publicação:</strong> os números de controle do professor contra a
-      conferência automática (tabela abaixo), a leitura de cada gráfico, as suposições e as limitações.</p>
-      <p><strong>Conferência automática:</strong> {checks_ok} de {len(checks)} itens batem com os valores de
-      referência.</p>
-    </div>
+    <h2 id="conferencia">Conferência dos números</h2>
+    <p>Todos os números deste relatório vêm dos arquivos de resultado em <code>outputs/</code>, gerados pelos
+    programas em Python da pasta <code>scripts/</code> a partir do arquivo de vendas. Na conferência automática,
+    {checks_ok} de {len(checks)} itens batem com os valores de referência do professor (Apêndice B).</p>
 
     <h2 class="newpage" id="apendice">Apêndice A: os 32 sabores</h2>
     {table(['Sabor', 'Categoria', 'Tamanhos', 'Pizzas', 'Posição (pizzas)', 'Faturamento', 'Posição (faturamento)', 'Preço médio'], flavor_rows, numeric_from=3)}
@@ -451,7 +441,7 @@ def build_html(a, f, checks):
     livro "Storytelling com Dados", de Cole Nussbaumer Knaflic.</p>
   </main>
   <footer class="site-footer">
-    <div class="wrap">Trabalho acadêmico sobre uso de IA. Dados fictícios fornecidos pelo professor.</div>
+    <div class="wrap">Trabalho acadêmico. Dados fictícios fornecidos pelo professor.</div>
   </footer>
 </body>
 </html>

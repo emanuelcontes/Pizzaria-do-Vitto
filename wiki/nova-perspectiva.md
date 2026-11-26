@@ -9,7 +9,7 @@
 Quem fez a análise conhece tanto o assunto que já não consegue ver o material com os olhos de quem chega agora. O olhar de outra pessoa revela problemas de clareza, de fluxo e de interpretação antes que o público os encontre.
 
 ## Exemplo prático
-Neste trabalho, um segundo agente de IA, no papel de "gerente cético", leu o relatório de vendas e listou afirmações sem evidência, frases que sugeriam causa e itens faltando. Vários pontos foram corrigidos, como um grupo de "cinco líderes" em que o quinto e o sexto estavam praticamente empatados.
+Neste trabalho, um revisor no papel de "gerente cético" leu o relatório de vendas e listou afirmações sem evidência, frases que sugeriam causa e itens faltando. Vários pontos foram corrigidos, como um grupo de "cinco líderes" em que o quinto e o sexto estavam praticamente empatados.
 
 ## Como aplicar
 - Peça para a pessoa narrar o que vê, sem que você explique antes.
