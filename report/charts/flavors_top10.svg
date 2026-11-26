@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="567.93869pt" height="259.475867pt" viewBox="0 0 567.93869 259.475867" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-26T12:22:37.474280</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 259.475867 
+L 567.93869 259.475867 
+L 567.93869 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 109.632813 208.976273 
+L 324.248197 208.976273 
+L 324.248197 20.480273 
+L 109.632813 20.480273 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 109.632813 41.414459 
+L 277.301082 41.414459 
+L 277.301082 29.048273 
+L 109.632813 29.048273 
+z
+" clip-path="url(#p6046d197f4)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 109.632813 59.080438 
+L 275.865683 59.080438 
+L 275.865683 46.714253 
+L 109.632813 46.714253 
+z
+" clip-path="url(#p6046d197f4)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 109.632813 76.746418 
+L 275.182159 76.746418 
+L 275.182159 64.380232 
+L 109.632813 64.380232 
+z
+" clip-path="url(#p6046d197f4)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 109.632813 94.412397 
+L 274.90875 94.412397 
+L 274.90875 82.046212 
+L 109.632813 82.046212 
+z
+" clip-path="url(#p6046d197f4)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 109.632813 112.078377 
+L 271.696191 112.078377 
+L 271.696191 99.712191 
+L 109.632813 99.712191 
+z
+" clip-path="url(#p6046d197f4)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 109.632813 129.744356 
+L 271.627838 129.744356 
+L 271.627838 117.37817 
+L 109.632813 117.37817 
+z
+" clip-path="url(#p6046d197f4)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 109.632813 147.410335 
+L 242.099631 147.410335 
+L 242.099631 135.04415 
+L 109.632813 135.04415 
+z
+" clip-path="url(#p6046d197f4)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 109.632813 165.076315 
+L 241.142698 165.076315 
+L 241.142698 152.710129 
+L 109.632813 152.710129 
+z
+" clip-path="url(#p6046d197f4)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 109.632813 182.742294 
+L 240.664232 182.742294 
+L 240.664232 170.376108 
+L 109.632813 170.376108 
+z
+" clip-path="url(#p6046d197f4)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 109.632813 200.408273 
+L 240.459175 200.408273 
+L 240.459175 188.042088 
+L 109.632813 188.042088 
+z
+" clip-path="url(#p6046d197f4)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="106.132813" y="38.871503" transform="rotate(-0 106.132813 38.871503)">Especial da Casa</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="106.132813" y="56.537482" transform="rotate(-0 106.132813 56.537482)">Frango com Barbecue</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="106.132813" y="74.203462" transform="rotate(-0 106.132813 74.203462)">Tropical</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="106.132813" y="91.869441" transform="rotate(-0 106.132813 91.869441)">Pepperoni</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="106.132813" y="109.53542" transform="rotate(-0 106.132813 109.53542)">Frango Tailandesa</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="106.132813" y="127.2014" transform="rotate(-0 106.132813 127.2014)">Frango Califórnia</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="106.132813" y="144.867379" transform="rotate(-0 106.132813 144.867379)">Siciliana</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="106.132813" y="162.533359" transform="rotate(-0 106.132813 162.533359)">Italiana Picante</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="106.132813" y="180.199338" transform="rotate(-0 106.132813 180.199338)">Frango do Sul</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="106.132813" y="197.865317" transform="rotate(-0 106.132813 197.865317)">Mega Carne (só P)</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="279.816106" y="37.431073" transform="rotate(-0 279.816106 37.431073)">2.453</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="278.380707" y="55.097053" transform="rotate(-0 278.380707 55.097053)">2.432</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="277.697183" y="72.763032" transform="rotate(-0 277.697183 72.763032)">2.422</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="277.423774" y="90.429011" transform="rotate(-0 277.423774 90.429011)">2.418</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="274.211215" y="108.094991" transform="rotate(-0 274.211215 108.094991)">2.371</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="274.142862" y="125.76097" transform="rotate(-0 274.142862 125.76097)">2.370</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="244.614655" y="143.42695" transform="rotate(-0 244.614655 143.42695)">1.938</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="243.657722" y="161.092929" transform="rotate(-0 243.657722 161.092929)">1.924</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="243.179256" y="178.758908" transform="rotate(-0 243.179256 178.758908)">1.917</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="242.974199" y="196.424888" transform="rotate(-0 242.974199 196.424888)">1.914</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #555555" x="109.632813" y="14.480273" transform="rotate(-0 109.632813 14.480273)">Pizzas vendidas</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_13">
+    <path d="M 341.417428 208.976273 
+L 556.032812 208.976273 
+L 556.032812 20.480273 
+L 341.417428 20.480273 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 341.417428 41.414459 
+L 488.804763 41.414459 
+L 488.804763 29.048273 
+L 341.417428 29.048273 
+z
+" clip-path="url(#p3818ea7044)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 341.417428 59.080438 
+L 506.513787 59.080438 
+L 506.513787 46.714253 
+L 341.417428 46.714253 
+z
+" clip-path="url(#p3818ea7044)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 341.417428 76.746418 
+L 466.001137 76.746418 
+L 466.001137 64.380232 
+L 341.417428 64.380232 
+z
+" clip-path="url(#p3818ea7044)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 341.417428 94.412397 
+L 457.850161 94.412397 
+L 457.850161 82.046212 
+L 341.417428 82.046212 
+z
+" clip-path="url(#p3818ea7044)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 341.417428 112.078377 
+L 509.085697 112.078377 
+L 509.085697 99.712191 
+L 341.417428 99.712191 
+z
+" clip-path="url(#p3818ea7044)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 341.417428 129.744356 
+L 501.2696 129.744356 
+L 501.2696 117.37817 
+L 341.417428 117.37817 
+z
+" clip-path="url(#p3818ea7044)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 341.417428 147.410335 
+L 460.856352 147.410335 
+L 460.856352 135.04415 
+L 341.417428 135.04415 
+z
+" clip-path="url(#p3818ea7044)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 341.417428 165.076315 
+L 475.875728 165.076315 
+L 475.875728 152.710129 
+L 341.417428 152.710129 
+z
+" clip-path="url(#p3818ea7044)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 341.417428 182.742294 
+L 475.391263 182.742294 
+L 475.391263 170.376108 
+L 341.417428 170.376108 
+z
+" clip-path="url(#p3818ea7044)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 341.417428 200.408273 
+L 430.080287 200.408273 
+L 430.080287 188.042088 
+L 341.417428 188.042088 
+z
+" clip-path="url(#p3818ea7044)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_11">
+     <g id="line2d_11"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_12"/>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_13"/>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_14"/>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_15"/>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_16"/>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_17"/>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_18"/>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_19"/>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_20"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="491.319787" y="37.624066" transform="rotate(-0 491.319787 37.624066)">R$ 190,9 mil</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="509.028811" y="55.290046" transform="rotate(-0 509.028811 55.290046)">R$ 213,8 mil</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="468.516161" y="72.99122" transform="rotate(-0 468.516161 72.99122)">R$ 161,4 mil</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="460.365185" y="90.6572" transform="rotate(-0 460.365185 90.6572)">R$ 150,8 mil</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="511.600721" y="108.287984" transform="rotate(-0 511.600721 108.287984)">R$ 217,2 mil</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="503.784624" y="125.953963" transform="rotate(-0 503.784624 125.953963)">R$ 207,0 mil</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="463.371376" y="143.655138" transform="rotate(-0 463.371376 143.655138)">R$ 154,7 mil</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="478.390752" y="161.285922" transform="rotate(-0 478.390752 161.285922)">R$ 174,2 mil</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="477.906287" y="178.987097" transform="rotate(-0 477.906287 178.987097)">R$ 173,5 mil</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="432.595311" y="196.653076" transform="rotate(-0 432.595311 196.653076)">R$ 114,8 mil</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #555555" x="341.417428" y="14.480273" transform="rotate(-0 341.417428 14.480273)">Faturamento</text>
+   </g>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="37.632813" y="250.592273" transform="rotate(-0 37.632813 250.592273)">Os 10 sabores mais vendidos em quantidade. Em azul: os 6 líderes em quantidade e os 5 maiores em faturamento.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6046d197f4">
+   <rect x="109.632813" y="20.480273" width="214.615385" height="188.496"/>
+  </clipPath>
+  <clipPath id="p3818ea7044">
+   <rect x="341.417428" y="20.480273" width="214.615385" height="188.496"/>
+  </clipPath>
+ </defs>
+</svg>

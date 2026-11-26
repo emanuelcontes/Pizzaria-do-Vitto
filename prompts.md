@@ -31,3 +31,11 @@ Instrução seguida (do `CLAUDE.md`, Etapa 1):
 
 Instrução seguida (do `CLAUDE.md`, Etapa 2):
 > Script que lê o CSV inteiro e confere os números de controle. Pronto quando: tudo bate, ou cada diferença está explicada (armadilha 3).
+
+## Etapa 3: Relatório estatístico
+
+Instrução seguida (do `CLAUDE.md`, Etapa 3), em resumo:
+> Antes de começar, leia o livro `source_books/livroklein.pdf` (Storytelling com Dados), capítulo a capítulo, e escreva `docs/design_principles.md` [...]. Em seguida, faça scripts que geram os resultados em `outputs/` e depois o relatório (página no site e arquivo PDF para baixar). [...] Depois de pronto, use um subagente separado no papel de "gerente cético", que só lista (sem corrigir) [...].
+
+**Prompt enviado ao subagente "gerente cético"** (trechos principais; o texto completo pedia a leitura do relatório, dos JSON de `outputs/`, do CLAUDE.md e dos princípios):
+> Você é um "gerente cético" revisando um relatório estatístico de uma pizzaria fictícia (trabalho acadêmico). Seu papel é SÓ LISTAR problemas. NÃO edite, crie ou corrija nenhum arquivo. [...] Liste: 1. Afirmações sem evidência nos dados [...] 2. Conclusões de causa disfarçadas [...] 3. Itens do "pronto quando" da Etapa 3 e das "Perguntas de negócio" não cumpridos [...] 4. Opcional: desvios claros dos princípios de docs/design_principles.md. [...] Seja rigoroso mas justo: não aponte como problema algo que está correto e sustentado pelos JSON.

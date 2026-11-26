@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="546.017187pt" height="241.332023pt" viewBox="0 0 546.017187 241.332023" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-26T12:22:37.711041</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 241.332023 
+L 546.017187 241.332023 
+L 546.017187 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 92.417188 197.888273 
+L 304.988616 197.888273 
+L 304.988616 20.480273 
+L 92.417188 20.480273 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 92.417188 45.394423 
+L 229.654446 45.394423 
+L 229.654446 28.544273 
+L 92.417188 28.544273 
+z
+" clip-path="url(#p8e10e49720)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 92.417188 69.466064 
+L 258.488616 69.466064 
+L 258.488616 52.615915 
+L 92.417188 52.615915 
+z
+" clip-path="url(#p8e10e49720)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 92.417188 93.537706 
+L 250.263944 93.537706 
+L 250.263944 76.687557 
+L 92.417188 76.687557 
+z
+" clip-path="url(#p8e10e49720)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 92.417188 117.609348 
+L 238.787658 117.609348 
+L 238.787658 100.759199 
+L 92.417188 100.759199 
+z
+" clip-path="url(#p8e10e49720)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 92.417188 141.68099 
+L 236.253311 141.68099 
+L 236.253311 124.830841 
+L 92.417188 124.830841 
+z
+" clip-path="url(#p8e10e49720)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 92.417188 165.752632 
+L 228.984996 165.752632 
+L 228.984996 148.902482 
+L 92.417188 148.902482 
+z
+" clip-path="url(#p8e10e49720)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 92.417188 189.824273 
+L 225.398657 189.824273 
+L 225.398657 172.974124 
+L 92.417188 172.974124 
+z
+" clip-path="url(#p8e10e49720)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="88.917188" y="40.609485" transform="rotate(-0 88.917188 40.609485)">Domingo (49 dias)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="88.917188" y="64.681127" transform="rotate(-0 88.917188 64.681127)">Segunda (57 dias)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="88.917188" y="88.752768" transform="rotate(-0 88.917188 88.752768)">Terça (56 dias)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="88.917188" y="112.827242" transform="rotate(-0 88.917188 112.827242)">Quarta (50 dias)</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="88.917188" y="136.898884" transform="rotate(-0 88.917188 136.898884)">Quinta (50 dias)</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="88.917188" y="160.967694" transform="rotate(-0 88.917188 160.967694)">Sexta (48 dias)</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="88.917188" y="185.039336" transform="rotate(-0 88.917188 185.039336)">Sábado (48 dias)</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="232.145518" y="39.169055" transform="rotate(-0 232.145518 39.169055)">2.870</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="260.979687" y="63.240697" transform="rotate(-0 260.979687 63.240697)">3.473</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="252.755016" y="87.312339" transform="rotate(-0 252.755016 87.312339)">3.301</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="241.278729" y="111.38398" transform="rotate(-0 241.278729 111.38398)">3.061</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="238.744382" y="135.455622" transform="rotate(-0 238.744382 135.455622)">3.008</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="231.476068" y="159.527264" transform="rotate(-0 231.476068 159.527264)">2.856</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="227.889728" y="183.598906" transform="rotate(-0 227.889728 183.598906)">2.781</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #555555" x="92.417188" y="14.480273" transform="rotate(-0 92.417188 14.480273)">Total de pedidos no período</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 326.245759 197.888273 
+L 538.817187 197.888273 
+L 538.817187 20.480273 
+L 326.245759 20.480273 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 326.245759 45.394423 
+L 485.132333 45.394423 
+L 485.132333 28.544273 
+L 326.245759 28.544273 
+z
+" clip-path="url(#p9138c9c29b)" style="fill: #555555"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 326.245759 69.466064 
+L 491.529962 69.466064 
+L 491.529962 52.615915 
+L 326.245759 52.615915 
+z
+" clip-path="url(#p9138c9c29b)" style="fill: #555555"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 326.245759 93.537706 
+L 486.149595 93.537706 
+L 486.149595 76.687557 
+L 326.245759 76.687557 
+z
+" clip-path="url(#p9138c9c29b)" style="fill: #555555"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 326.245759 117.609348 
+L 492.317187 117.609348 
+L 492.317187 100.759199 
+L 326.245759 100.759199 
+z
+" clip-path="url(#p9138c9c29b)" style="fill: #555555"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 326.245759 141.68099 
+L 489.441727 141.68099 
+L 489.441727 124.830841 
+L 326.245759 124.830841 
+z
+" clip-path="url(#p9138c9c29b)" style="fill: #555555"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 326.245759 165.752632 
+L 487.651345 165.752632 
+L 487.651345 148.902482 
+L 326.245759 148.902482 
+z
+" clip-path="url(#p9138c9c29b)" style="fill: #555555"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 326.245759 189.824273 
+L 483.412753 189.824273 
+L 483.412753 172.974124 
+L 326.245759 172.974124 
+z
+" clip-path="url(#p9138c9c29b)" style="fill: #555555"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_8">
+     <g id="line2d_8"/>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_9"/>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_10"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_11"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_12"/>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_13"/>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_14"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="487.623405" y="39.169055" transform="rotate(-0 487.623405 39.169055)">58,6</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="494.021034" y="63.240697" transform="rotate(-0 494.021034 63.240697)">60,9</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="488.640667" y="87.312339" transform="rotate(-0 488.640667 87.312339)">58,9</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="494.808259" y="111.38398" transform="rotate(-0 494.808259 111.38398)">61,2</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="491.932798" y="135.455622" transform="rotate(-0 491.932798 135.455622)">60,2</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="490.142417" y="159.527264" transform="rotate(-0 490.142417 159.527264)">59,5</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="485.903825" y="183.598906" transform="rotate(-0 485.903825 183.598906)">57,9</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #555555" x="326.245759" y="14.480273" transform="rotate(-0 326.245759 14.480273)">Média de pedidos por dia com registro</text>
+   </g>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="20.417188" y="232.448273" transform="rotate(-0 20.417188 232.448273)">Entre parênteses: quantos dias daquele dia da semana têm vendas registradas no arquivo.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8e10e49720">
+   <rect x="92.417188" y="20.480273" width="212.571429" height="177.408"/>
+  </clipPath>
+  <clipPath id="p9138c9c29b">
+   <rect x="326.245759" y="20.480273" width="212.571429" height="177.408"/>
+  </clipPath>
+ </defs>
+</svg>

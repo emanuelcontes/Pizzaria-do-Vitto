@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="532.8pt" height="228.05175pt" viewBox="0 0 532.8 228.05175" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-26T12:22:37.887032</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 228.05175 
+L 532.8 228.05175 
+L 532.8 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 79.2 184.608 
+L 525.6 184.608 
+L 525.6 7.2 
+L 79.2 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p5fe9fba192)">
+    <image xlink:href="data:image/png;base64,
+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" id="image727a47aad6" transform="scale(1 -1) translate(0 -177.84)" x="79.2" y="-7.01175" width="446.4" height="177.84"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="97.8" y="195.388273" transform="rotate(-0 97.8 195.388273)">11h</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="135" y="195.388273" transform="rotate(-0 135 195.388273)">12h</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="172.2" y="195.388273" transform="rotate(-0 172.2 195.388273)">13h</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="209.4" y="195.388273" transform="rotate(-0 209.4 195.388273)">14h</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="246.6" y="195.388273" transform="rotate(-0 246.6 195.388273)">15h</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="283.8" y="195.388273" transform="rotate(-0 283.8 195.388273)">16h</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="321" y="195.388273" transform="rotate(-0 321 195.388273)">17h</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="358.2" y="195.388273" transform="rotate(-0 358.2 195.388273)">18h</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="395.4" y="195.388273" transform="rotate(-0 395.4 195.388273)">19h</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="432.6" y="195.388273" transform="rotate(-0 432.6 195.388273)">20h</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="469.8" y="195.388273" transform="rotate(-0 469.8 195.388273)">21h</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="507" y="195.388273" transform="rotate(-0 507 195.388273)">22h</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="75.7" y="23.512137" transform="rotate(-0 75.7 23.512137)">Domingo</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="75.7" y="48.856137" transform="rotate(-0 75.7 48.856137)">Segunda</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="75.7" y="74.200137" transform="rotate(-0 75.7 74.200137)">Terça</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16"/>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="75.7" y="99.546969" transform="rotate(-0 75.7 99.546969)">Quarta</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17"/>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="75.7" y="124.890969" transform="rotate(-0 75.7 124.890969)">Quinta</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18"/>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="75.7" y="150.232137" transform="rotate(-0 75.7 150.232137)">Sexta</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19"/>
+     <g id="text_19">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="75.7" y="175.576137" transform="rotate(-0 75.7 175.576137)">Sábado</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="97.8" y="21.812918" transform="rotate(-0 97.8 21.812918)">3,4</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="135" y="21.812918" transform="rotate(-0 135 21.812918)">6,8</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="172.2" y="21.812918" transform="rotate(-0 172.2 21.812918)">6,6</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="209.4" y="21.812918" transform="rotate(-0 209.4 21.812918)">4,2</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="246.6" y="21.812918" transform="rotate(-0 246.6 21.812918)">4,1</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="283.8" y="21.812918" transform="rotate(-0 283.8 21.812918)">5,4</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="321" y="21.812918" transform="rotate(-0 321 21.812918)">6,5</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="358.2" y="21.812918" transform="rotate(-0 358.2 21.812918)">6,7</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="395.4" y="21.812918" transform="rotate(-0 395.4 21.812918)">5,1</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="432.6" y="21.812918" transform="rotate(-0 432.6 21.812918)">4,1</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="469.8" y="21.812918" transform="rotate(-0 469.8 21.812918)">3,3</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="507" y="21.812918" transform="rotate(-0 507 21.812918)">2,3</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="97.8" y="47.156918" transform="rotate(-0 97.8 47.156918)">3,4</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="135" y="47.156918" transform="rotate(-0 135 47.156918)">6,9</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="172.2" y="47.156918" transform="rotate(-0 172.2 47.156918)">6,5</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="209.4" y="47.156918" transform="rotate(-0 209.4 47.156918)">3,9</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="246.6" y="47.156918" transform="rotate(-0 246.6 47.156918)">4,2</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="283.8" y="47.156918" transform="rotate(-0 283.8 47.156918)">5,6</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="321" y="47.156918" transform="rotate(-0 321 47.156918)">6,6</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="358.2" y="47.156918" transform="rotate(-0 358.2 47.156918)">6,8</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="395.4" y="47.156918" transform="rotate(-0 395.4 47.156918)">6,1</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="432.6" y="47.156918" transform="rotate(-0 432.6 47.156918)">5,0</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="469.8" y="47.156918" transform="rotate(-0 469.8 47.156918)">3,6</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="507" y="47.156918" transform="rotate(-0 507 47.156918)">2,1</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="97.8" y="72.500918" transform="rotate(-0 97.8 72.500918)">3,4</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="135" y="72.500918" transform="rotate(-0 135 72.500918)">7,3</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="172.2" y="72.500918" transform="rotate(-0 172.2 72.500918)">6,5</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="209.4" y="72.500918" transform="rotate(-0 209.4 72.500918)">4,4</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="246.6" y="72.500918" transform="rotate(-0 246.6 72.500918)">3,9</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="283.8" y="72.500918" transform="rotate(-0 283.8 72.500918)">5,4</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="321" y="72.500918" transform="rotate(-0 321 72.500918)">5,8</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="358.2" y="72.500918" transform="rotate(-0 358.2 72.500918)">6,9</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="395.4" y="72.500918" transform="rotate(-0 395.4 72.500918)">5,4</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="432.6" y="72.500918" transform="rotate(-0 432.6 72.500918)">4,8</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="469.8" y="72.500918" transform="rotate(-0 469.8 72.500918)">3,4</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="507" y="72.500918" transform="rotate(-0 507 72.500918)">1,7</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="97.8" y="97.844918" transform="rotate(-0 97.8 97.844918)">3,6</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="135" y="97.844918" transform="rotate(-0 135 97.844918)">7,0</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="172.2" y="97.844918" transform="rotate(-0 172.2 97.844918)">7,5</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="209.4" y="97.844918" transform="rotate(-0 209.4 97.844918)">4,1</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="246.6" y="97.844918" transform="rotate(-0 246.6 97.844918)">4,4</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="283.8" y="97.844918" transform="rotate(-0 283.8 97.844918)">4,9</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="321" y="97.844918" transform="rotate(-0 321 97.844918)">7,0</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="358.2" y="97.844918" transform="rotate(-0 358.2 97.844918)">6,8</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="395.4" y="97.844918" transform="rotate(-0 395.4 97.844918)">5,9</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="432.6" y="97.844918" transform="rotate(-0 432.6 97.844918)">5,0</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="469.8" y="97.844918" transform="rotate(-0 469.8 97.844918)">3,3</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="507" y="97.844918" transform="rotate(-0 507 97.844918)">1,7</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="97.8" y="123.188918" transform="rotate(-0 97.8 123.188918)">3,5</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="135" y="123.188918" transform="rotate(-0 135 123.188918)">7,1</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="172.2" y="123.188918" transform="rotate(-0 172.2 123.188918)">7,5</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="209.4" y="123.188918" transform="rotate(-0 209.4 123.188918)">4,1</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="246.6" y="123.188918" transform="rotate(-0 246.6 123.188918)">3,5</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="283.8" y="123.188918" transform="rotate(-0 283.8 123.188918)">5,4</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="321" y="123.188918" transform="rotate(-0 321 123.188918)">6,2</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="358.2" y="123.188918" transform="rotate(-0 358.2 123.188918)">7,3</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="395.4" y="123.188918" transform="rotate(-0 395.4 123.188918)">5,6</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="432.6" y="123.188918" transform="rotate(-0 432.6 123.188918)">4,6</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="469.8" y="123.188918" transform="rotate(-0 469.8 123.188918)">3,5</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="507" y="123.188918" transform="rotate(-0 507 123.188918)">1,8</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="97.8" y="148.532918" transform="rotate(-0 97.8 148.532918)">3,6</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="135" y="148.532918" transform="rotate(-0 135 148.532918)">7,7</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="172.2" y="148.532918" transform="rotate(-0 172.2 148.532918)">7,1</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="209.4" y="148.532918" transform="rotate(-0 209.4 148.532918)">3,5</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="246.6" y="148.532918" transform="rotate(-0 246.6 148.532918)">4,4</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="283.8" y="148.532918" transform="rotate(-0 283.8 148.532918)">5,4</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="321" y="148.532918" transform="rotate(-0 321 148.532918)">6,7</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="358.2" y="148.532918" transform="rotate(-0 358.2 148.532918)">6,4</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="395.4" y="148.532918" transform="rotate(-0 395.4 148.532918)">5,5</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="432.6" y="148.532918" transform="rotate(-0 432.6 148.532918)">4,3</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="469.8" y="148.532918" transform="rotate(-0 469.8 148.532918)">3,2</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="507" y="148.532918" transform="rotate(-0 507 148.532918)">1,6</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="97.8" y="173.876918" transform="rotate(-0 97.8 173.876918)">3,2</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="135" y="173.876918" transform="rotate(-0 135 173.876918)">6,5</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="172.2" y="173.876918" transform="rotate(-0 172.2 173.876918)">6,5</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="209.4" y="173.876918" transform="rotate(-0 209.4 173.876918)">4,7</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="246.6" y="173.876918" transform="rotate(-0 246.6 173.876918)">4,2</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="283.8" y="173.876918" transform="rotate(-0 283.8 173.876918)">5,2</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="321" y="173.876918" transform="rotate(-0 321 173.876918)">6,9</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="358.2" y="173.876918" transform="rotate(-0 358.2 173.876918)">5,9</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="395.4" y="173.876918" transform="rotate(-0 395.4 173.876918)">5,7</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="432.6" y="173.876918" transform="rotate(-0 432.6 173.876918)">4,3</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="469.8" y="173.876918" transform="rotate(-0 469.8 173.876918)">3,0</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="507" y="173.876918" transform="rotate(-0 507 173.876918)">1,8</text>
+   </g>
+  </g>
+  <g id="text_104">
+   <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="7.2" y="219.168" transform="rotate(-0 7.2 219.168)">Média de pedidos por dia com registro, em cada dia da semana e hora. Quanto mais escuro, mais pedidos.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5fe9fba192">
+   <rect x="79.2" y="7.2" width="446.4" height="177.408"/>
+  </clipPath>
+ </defs>
+</svg>

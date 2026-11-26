@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="524.164709pt" height="165.171473pt" viewBox="0 0 524.164709 165.171473" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-26T12:22:37.559549</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 165.171473 
+L 524.164709 165.171473 
+L 524.164709 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 64.075 157.971473 
+L 199.347727 157.971473 
+L 199.347727 20.480273 
+L 64.075 20.480273 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 64.075 50.377009 
+L 169.756818 50.377009 
+L 169.756818 26.729873 
+L 64.075 26.729873 
+z
+" clip-path="url(#pc6fed7d58a)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 64.075 84.15863 
+L 149.164067 84.15863 
+L 149.164067 60.511495 
+L 64.075 60.511495 
+z
+" clip-path="url(#pc6fed7d58a)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 64.075 117.940252 
+L 146.764823 117.940252 
+L 146.764823 94.293117 
+L 64.075 94.293117 
+z
+" clip-path="url(#pc6fed7d58a)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 64.075 151.721873 
+L 142.512833 151.721873 
+L 142.512833 128.074738 
+L 64.075 128.074738 
+z
+" clip-path="url(#pc6fed7d58a)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="60.575" y="42.193578" transform="rotate(-0 60.575 42.193578)">Clássica</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="60.575" y="75.975199" transform="rotate(-0 60.575 75.975199)">Especial</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="60.575" y="109.756821" transform="rotate(-0 60.575 109.756821)">Vegetariana</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="60.575" y="143.538443" transform="rotate(-0 60.575 143.538443)">Frango</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="171.342045" y="40.753148" transform="rotate(-0 171.342045 40.753148)">30,0%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="150.749295" y="74.53477" transform="rotate(-0 150.749295 74.53477)">24,2%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="148.35005" y="108.316391" transform="rotate(-0 148.35005 108.316391)">23,5%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="144.09806" y="142.098013" transform="rotate(-0 144.09806 142.098013)">22,3%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #555555" x="64.075" y="14.480273" transform="rotate(-0 64.075 14.480273)">% das pizzas</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 219.638636 157.971473 
+L 354.911364 157.971473 
+L 354.911364 20.480273 
+L 219.638636 20.480273 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 219.638636 50.377009 
+L 325.320455 50.377009 
+L 325.320455 26.729873 
+L 219.638636 26.729873 
+z
+" clip-path="url(#p9aa8eed8f5)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 219.638636 84.15863 
+L 319.6263 84.15863 
+L 319.6263 60.511495 
+L 219.638636 60.511495 
+z
+" clip-path="url(#p9aa8eed8f5)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 219.638636 117.940252 
+L 312.659532 117.940252 
+L 312.659532 94.293117 
+L 219.638636 94.293117 
+z
+" clip-path="url(#p9aa8eed8f5)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 219.638636 151.721873 
+L 313.729862 151.721873 
+L 313.729862 128.074738 
+L 219.638636 128.074738 
+z
+" clip-path="url(#p9aa8eed8f5)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6"/>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_7"/>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_8"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="326.905682" y="40.753148" transform="rotate(-0 326.905682 40.753148)">26,9%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="321.211527" y="74.53477" transform="rotate(-0 321.211527 74.53477)">25,5%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="314.24476" y="108.316391" transform="rotate(-0 314.24476 108.316391)">23,7%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="315.315089" y="142.098013" transform="rotate(-0 315.315089 142.098013)">24,0%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #555555" x="219.638636" y="14.480273" transform="rotate(-0 219.638636 14.480273)">% do faturamento</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_12">
+    <path d="M 375.202273 157.971473 
+L 510.475 157.971473 
+L 510.475 20.480273 
+L 375.202273 20.480273 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 375.202273 50.377009 
+L 463.302204 50.377009 
+L 463.302204 26.729873 
+L 375.202273 26.729873 
+z
+" clip-path="url(#p87b20a4199)" style="fill: #1f5f9e"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 375.202273 84.15863 
+L 478.728049 84.15863 
+L 478.728049 60.511495 
+L 375.202273 60.511495 
+z
+" clip-path="url(#p87b20a4199)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 375.202273 117.940252 
+L 474.309272 117.940252 
+L 474.309272 94.293117 
+L 375.202273 94.293117 
+z
+" clip-path="url(#p87b20a4199)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 375.202273 151.721873 
+L 480.884091 151.721873 
+L 480.884091 128.074738 
+L 375.202273 128.074738 
+z
+" clip-path="url(#p87b20a4199)" style="fill: #b0b0b0"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_9">
+     <g id="line2d_9"/>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_10"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_11"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_12"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1f5f9e" x="464.887432" y="40.946141" transform="rotate(-0 464.887432 40.946141)">R$ 73,90</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="480.313276" y="74.762958" transform="rotate(-0 480.313276 74.762958)">R$ 86,84</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="475.894499" y="108.54458" transform="rotate(-0 475.894499 108.54458)">R$ 83,14</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="482.469318" y="142.326201" transform="rotate(-0 482.469318 142.326201)">R$ 88,65</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #555555" x="375.202273" y="14.480273" transform="rotate(-0 375.202273 14.480273)">Preço médio por pizza</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc6fed7d58a">
+   <rect x="64.075" y="20.480273" width="135.272727" height="137.4912"/>
+  </clipPath>
+  <clipPath id="p9aa8eed8f5">
+   <rect x="219.638636" y="20.480273" width="135.272727" height="137.4912"/>
+  </clipPath>
+  <clipPath id="p87b20a4199">
+   <rect x="375.202273" y="20.480273" width="135.272727" height="137.4912"/>
+  </clipPath>
+ </defs>
+</svg>

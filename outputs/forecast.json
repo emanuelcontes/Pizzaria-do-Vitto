@@ -1,0 +1,638 @@
+{
+ "series_start": "jan/2025",
+ "series_end": "jul/2026",
+ "excluded": "ago/2026 (só os dias 01 e 03)",
+ "test_months": 4,
+ "horizon": 6,
+ "approach": "média por dia com registro",
+ "assumed_days_per_month": 19,
+ "assumed_days_note": "mediana dos dias com registro nos 19 meses completos (mínimo 16, máximo 20)",
+ "revenue_per_day": {
+  "metric": "faturamento por dia com registro (R$)",
+  "chosen_model": "combined",
+  "chosen_label": "Combinação: média + mesmo mês do ano anterior",
+  "chosen_description": "Metade da média de todos os meses e metade do valor do mesmo mês um ano antes.",
+  "lowest_test_error": "Mesmo mês do ano anterior",
+  "test_months": [
+   "abr/2026",
+   "mai/2026",
+   "jun/2026",
+   "jul/2026"
+  ],
+  "test_actual": [
+   12093.3125,
+   11265.7125,
+   12253.8421,
+   10341.2778
+  ],
+  "comparison": [
+   {
+    "model": "seasonal_naive",
+    "label": "Mesmo mês do ano anterior",
+    "description": "Repete o valor do mesmo mês um ano antes.",
+    "test_predictions": [
+     11747.75,
+     11340.2105,
+     11715.9868,
+     11243.775
+    ],
+    "mae": 465.1032,
+    "mape": 4.1588,
+    "rmse": 554.2456,
+    "rolling_mape": 3.6934,
+    "rolling_rmse": 508.0563
+   },
+   {
+    "model": "combined",
+    "label": "Combinação: média + mesmo mês do ano anterior",
+    "description": "Metade da média de todos os meses e metade do valor do mesmo mês um ano antes.",
+    "test_predictions": [
+     11581.1366,
+     11377.3668,
+     11565.255,
+     11329.1491
+    ],
+    "mae": 575.0722,
+    "mape": 5.0996,
+    "rmse": 656.6644,
+    "rolling_mape": 4.2036,
+    "rolling_rmse": 577.1573
+   },
+   {
+    "model": "linear_trend",
+    "label": "Tendência linear",
+    "description": "Traça uma reta pelos meses e a prolonga.",
+    "test_predictions": [
+     11320.0137,
+     11308.2001,
+     11296.3864,
+     11284.5727
+    ],
+    "mae": 679.1342,
+    "mape": 5.9267,
+    "rmse": 775.6164,
+    "rolling_mape": 5.4225,
+    "rolling_rmse": 717.3054
+   },
+   {
+    "model": "historical_mean",
+    "label": "Média de todos os meses",
+    "description": "Repete a média de todos os meses anteriores.",
+    "test_predictions": [
+     11414.5231,
+     11414.5231,
+     11414.5231,
+     11414.5231
+    ],
+    "mae": 685.0411,
+    "mape": 6.0404,
+    "rmse": 764.7241,
+    "rolling_mape": 4.7137,
+    "rolling_rmse": 656.8534
+   },
+   {
+    "model": "simple_exp_smoothing",
+    "label": "Suavização exponencial simples",
+    "description": "Média ponderada em que os meses recentes pesam mais; o peso é escolhido pelos dados.",
+    "test_predictions": [
+     11414.5229,
+     11414.5229,
+     11414.5229,
+     11414.5229
+    ],
+    "mae": 685.0411,
+    "mape": 6.0404,
+    "rmse": 764.7241,
+    "rolling_mape": 4.7137,
+    "rolling_rmse": 656.8538
+   },
+   {
+    "model": "naive",
+    "label": "Último mês",
+    "description": "Repete o valor do último mês conhecido.",
+    "test_predictions": [
+     11433.1176,
+     11433.1176,
+     11433.1176,
+     11433.1176
+    ],
+    "mae": 685.0411,
+    "mape": 6.0502,
+    "rmse": 763.1488,
+    "rolling_mape": 7.5379,
+    "rolling_rmse": 983.6487
+   },
+   {
+    "model": "moving_average_3",
+    "label": "Média dos últimos 3 meses",
+    "description": "Repete a média dos 3 meses mais recentes.",
+    "test_predictions": [
+     11226.9303,
+     11226.9303,
+     11226.9303,
+     11226.9303
+    ],
+    "mae": 704.4322,
+    "mape": 6.1132,
+    "rmse": 804.837,
+    "rolling_mape": 6.2377,
+    "rolling_rmse": 803.8688
+   }
+  ],
+  "uncertainty": {
+   "method": "raiz do erro quadrático médio de previsões de 1 mês feitas de jan/2026 a jul/2026",
+   "rolling_errors": [
+    721.6406,
+    -71.2043,
+    -143.3425,
+    -512.1759,
+    132.8665,
+    -672.9995,
+    1025.9073
+   ],
+   "rmse": 577.1573
+  },
+  "history": [
+   {
+    "month": "2025-01",
+    "label": "jan/2025",
+    "value": 11440.9125
+   },
+   {
+    "month": "2025-02",
+    "label": "fev/2025",
+    "value": 11488.7639
+   },
+   {
+    "month": "2025-03",
+    "label": "mar/2025",
+    "value": 11166.3553
+   },
+   {
+    "month": "2025-04",
+    "label": "abr/2025",
+    "value": 11747.75
+   },
+   {
+    "month": "2025-05",
+    "label": "mai/2025",
+    "value": 11340.2105
+   },
+   {
+    "month": "2025-06",
+    "label": "jun/2025",
+    "value": 11715.9868
+   },
+   {
+    "month": "2025-07",
+    "label": "jul/2025",
+    "value": 11243.775
+   },
+   {
+    "month": "2025-08",
+    "label": "ago/2025",
+    "value": 11637.3158
+   },
+   {
+    "month": "2025-09",
+    "label": "set/2025",
+    "value": 11160.8289
+   },
+   {
+    "month": "2025-10",
+    "label": "out/2025",
+    "value": 11857.3375
+   },
+   {
+    "month": "2025-11",
+    "label": "nov/2025",
+    "value": 11384.8194
+   },
+   {
+    "month": "2025-12",
+    "label": "dez/2025",
+    "value": 11353.0
+   },
+   {
+    "month": "2026-01",
+    "label": "jan/2026",
+    "value": 10729.5263
+   },
+   {
+    "month": "2026-02",
+    "label": "fev/2026",
+    "value": 11518.1471
+   },
+   {
+    "month": "2026-03",
+    "label": "mar/2026",
+    "value": 11433.1176
+   },
+   {
+    "month": "2026-04",
+    "label": "abr/2026",
+    "value": 12093.3125
+   },
+   {
+    "month": "2026-05",
+    "label": "mai/2026",
+    "value": 11265.7125
+   },
+   {
+    "month": "2026-06",
+    "label": "jun/2026",
+    "value": 12253.8421
+   },
+   {
+    "month": "2026-07",
+    "label": "jul/2026",
+    "value": 10341.2778
+   }
+  ],
+  "forecast": [
+   {
+    "month": "2026-08",
+    "label": "ago/2026",
+    "value": 11533.7103,
+    "low80": 10794.0255,
+    "high80": 12273.3952,
+    "low95": 10402.4819,
+    "high95": 12664.9387,
+    "month_total_if_assumed_days": 219140.4957,
+    "month_total_low80": 205086.4845,
+    "month_total_high80": 233194.5088
+   },
+   {
+    "month": "2026-09",
+    "label": "set/2026",
+    "value": 11295.4669,
+    "low80": 10555.782,
+    "high80": 12035.1517,
+    "low95": 10164.2385,
+    "high95": 12426.6952,
+    "month_total_if_assumed_days": 214613.8711,
+    "month_total_low80": 200559.858,
+    "month_total_high80": 228667.8823
+   },
+   {
+    "month": "2026-10",
+    "label": "out/2026",
+    "value": 11643.7212,
+    "low80": 10904.0363,
+    "high80": 12383.406,
+    "low95": 10512.4928,
+    "high95": 12774.9495,
+    "month_total_if_assumed_days": 221230.7028,
+    "month_total_low80": 207176.6897,
+    "month_total_high80": 235284.714
+   },
+   {
+    "month": "2026-11",
+    "label": "nov/2026",
+    "value": 11407.4621,
+    "low80": 10667.7773,
+    "high80": 12147.147,
+    "low95": 10276.2337,
+    "high95": 12538.6905,
+    "month_total_if_assumed_days": 216741.7799,
+    "month_total_low80": 202687.7687,
+    "month_total_high80": 230795.793
+   },
+   {
+    "month": "2026-12",
+    "label": "dez/2026",
+    "value": 11391.5524,
+    "low80": 10651.8676,
+    "high80": 12131.2373,
+    "low95": 10260.324,
+    "high95": 12522.7808,
+    "month_total_if_assumed_days": 216439.4956,
+    "month_total_low80": 202385.4844,
+    "month_total_high80": 230493.5087
+   },
+   {
+    "month": "2027-01",
+    "label": "jan/2027",
+    "value": 11079.8156,
+    "low80": 10340.1307,
+    "high80": 11819.5004,
+    "low95": 9948.5872,
+    "high95": 12211.0439,
+    "month_total_if_assumed_days": 210516.4964,
+    "month_total_low80": 196462.4833,
+    "month_total_high80": 224570.5076
+   }
+  ],
+  "forecast_mean": 11391.9547,
+  "forecast_min": 11079.8156,
+  "forecast_max": 11643.7212,
+  "band80_half_width": 739.6849,
+  "band95_half_width": 1131.2284,
+  "rolling_errors_count": 7
+ },
+ "orders_per_day": {
+  "metric": "pedidos por dia com registro",
+  "chosen_model": "combined",
+  "chosen_label": "Combinação: média + mesmo mês do ano anterior",
+  "chosen_description": "Metade da média de todos os meses e metade do valor do mesmo mês um ano antes.",
+  "lowest_test_error": "Mesmo mês do ano anterior",
+  "test_months": [
+   "abr/2026",
+   "mai/2026",
+   "jun/2026",
+   "jul/2026"
+  ],
+  "test_actual": [
+   62.125,
+   57.15,
+   62.8421,
+   54.1667
+  ],
+  "comparison": [
+   {
+    "model": "seasonal_naive",
+    "label": "Mesmo mês do ano anterior",
+    "description": "Repete o valor do mesmo mês um ano antes.",
+    "test_predictions": [
+     60.0,
+     59.9474,
+     60.0526,
+     59.7
+    ],
+    "mae": 3.3113,
+    "mape": 5.7424,
+    "rmse": 3.5616,
+    "rolling_mape": 4.4631,
+    "rolling_rmse": 2.9895
+   },
+   {
+    "model": "moving_average_3",
+    "label": "Média dos últimos 3 meses",
+    "description": "Repete a média dos 3 meses mais recentes.",
+    "test_predictions": [
+     58.6945,
+     58.6945,
+     58.6945,
+     58.6945
+    ],
+    "mae": 3.4126,
+    "mape": 5.7959,
+    "rmse": 3.6006,
+    "rolling_mape": 5.7698,
+    "rolling_rmse": 3.7857
+   },
+   {
+    "model": "naive",
+    "label": "Último mês",
+    "description": "Repete o valor do último mês conhecido.",
+    "test_predictions": [
+     58.7647,
+     58.7647,
+     58.7647,
+     58.7647
+    ],
+    "mae": 3.4126,
+    "mape": 5.8028,
+    "rmse": 3.5939,
+    "rolling_mape": 8.1829,
+    "rolling_rmse": 5.1605
+   },
+   {
+    "model": "combined",
+    "label": "Combinação: média + mesmo mês do ano anterior",
+    "description": "Metade da média de todos os meses e metade do valor do mesmo mês um ano antes.",
+    "test_predictions": [
+     59.9198,
+     59.8935,
+     59.9461,
+     59.7698
+    ],
+    "mae": 3.362,
+    "mape": 5.8257,
+    "rmse": 3.6115,
+    "rolling_mape": 4.2354,
+    "rolling_rmse": 3.0319
+   },
+   {
+    "model": "linear_trend",
+    "label": "Tendência linear",
+    "description": "Traça uma reta pelos meses e a prolonga.",
+    "test_predictions": [
+     59.6305,
+     59.6043,
+     59.5782,
+     59.5521
+    ],
+    "mae": 3.3995,
+    "mape": 5.8615,
+    "rmse": 3.6021,
+    "rolling_mape": 5.1977,
+    "rolling_rmse": 3.4267
+   },
+   {
+    "model": "historical_mean",
+    "label": "Média de todos os meses",
+    "description": "Repete a média de todos os meses anteriores.",
+    "test_predictions": [
+     59.8395,
+     59.8395,
+     59.8395,
+     59.8395
+    ],
+    "mae": 3.4126,
+    "mape": 5.9089,
+    "rmse": 3.6624,
+    "rolling_mape": 4.7308,
+    "rolling_rmse": 3.1427
+   },
+   {
+    "model": "simple_exp_smoothing",
+    "label": "Suavização exponencial simples",
+    "description": "Média ponderada em que os meses recentes pesam mais; o peso é escolhido pelos dados.",
+    "test_predictions": [
+     59.8395,
+     59.8395,
+     59.8395,
+     59.8395
+    ],
+    "mae": 3.4126,
+    "mape": 5.9089,
+    "rmse": 3.6624,
+    "rolling_mape": 4.7308,
+    "rolling_rmse": 3.1427
+   }
+  ],
+  "uncertainty": {
+   "method": "raiz do erro quadrático médio de previsões de 1 mês feitas de jan/2026 a jul/2026",
+   "rolling_errors": [
+    3.2984,
+    -0.0393,
+    0.1145,
+    -2.2052,
+    2.8149,
+    -2.9079,
+    5.6752
+   ],
+   "rmse": 3.0319
+  },
+  "history": [
+   {
+    "month": "2025-01",
+    "label": "jan/2025",
+    "value": 60.05
+   },
+   {
+    "month": "2025-02",
+    "label": "fev/2025",
+    "value": 61.1111
+   },
+   {
+    "month": "2025-03",
+    "label": "mar/2025",
+    "value": 57.8421
+   },
+   {
+    "month": "2025-04",
+    "label": "abr/2025",
+    "value": 60.0
+   },
+   {
+    "month": "2025-05",
+    "label": "mai/2025",
+    "value": 59.9474
+   },
+   {
+    "month": "2025-06",
+    "label": "jun/2025",
+    "value": 60.0526
+   },
+   {
+    "month": "2025-07",
+    "label": "jul/2025",
+    "value": 59.7
+   },
+   {
+    "month": "2025-08",
+    "label": "ago/2025",
+    "value": 59.9474
+   },
+   {
+    "month": "2025-09",
+    "label": "set/2025",
+    "value": 58.9474
+   },
+   {
+    "month": "2025-10",
+    "label": "out/2025",
+    "value": 62.45
+   },
+   {
+    "month": "2025-11",
+    "label": "nov/2025",
+    "value": 59.6111
+   },
+   {
+    "month": "2025-12",
+    "label": "dez/2025",
+    "value": 61.85
+   },
+   {
+    "month": "2026-01",
+    "label": "jan/2026",
+    "value": 56.7895
+   },
+   {
+    "month": "2026-02",
+    "label": "fev/2026",
+    "value": 60.5294
+   },
+   {
+    "month": "2026-03",
+    "label": "mar/2026",
+    "value": 58.7647
+   },
+   {
+    "month": "2026-04",
+    "label": "abr/2026",
+    "value": 62.125
+   },
+   {
+    "month": "2026-05",
+    "label": "mai/2026",
+    "value": 57.15
+   },
+   {
+    "month": "2026-06",
+    "label": "jun/2026",
+    "value": 62.8421
+   },
+   {
+    "month": "2026-07",
+    "label": "jul/2026",
+    "value": 54.1667
+   }
+  ],
+  "forecast": [
+   {
+    "month": "2026-08",
+    "label": "ago/2026",
+    "value": 59.8126,
+    "low80": 55.9269,
+    "high80": 63.6982,
+    "low95": 53.8701,
+    "high95": 65.755
+   },
+   {
+    "month": "2026-09",
+    "label": "set/2026",
+    "value": 59.3126,
+    "low80": 55.4269,
+    "high80": 63.1982,
+    "low95": 53.3701,
+    "high95": 65.255
+   },
+   {
+    "month": "2026-10",
+    "label": "out/2026",
+    "value": 61.0639,
+    "low80": 57.1782,
+    "high80": 64.9495,
+    "low95": 55.1214,
+    "high95": 67.0063
+   },
+   {
+    "month": "2026-11",
+    "label": "nov/2026",
+    "value": 59.6444,
+    "low80": 55.7588,
+    "high80": 63.53,
+    "low95": 53.702,
+    "high95": 65.5868
+   },
+   {
+    "month": "2026-12",
+    "label": "dez/2026",
+    "value": 60.7639,
+    "low80": 56.8782,
+    "high80": 64.6495,
+    "low95": 54.8214,
+    "high95": 66.7063
+   },
+   {
+    "month": "2027-01",
+    "label": "jan/2027",
+    "value": 58.2336,
+    "low80": 54.348,
+    "high80": 62.1192,
+    "low95": 52.2912,
+    "high95": 64.176
+   }
+  ],
+  "forecast_mean": 59.8052,
+  "forecast_min": 58.2336,
+  "forecast_max": 61.0639,
+  "band80_half_width": 3.8856,
+  "band95_half_width": 5.9424,
+  "rolling_errors_count": 7
+ }
+}

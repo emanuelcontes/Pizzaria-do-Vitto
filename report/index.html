@@ -4,27 +4,344 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Relatório estatístico | Pizzaria do Vitto</title>
+  <meta name="description" content="Relatório estatístico das vendas da Pizzaria do Vitto: cardápio, escala, sazonalidade, ticket médio e previsão.">
   <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/report.css">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="../index.html">Pizzaria do Vitto</a>
-      <nav aria-label="Menu principal">
-        <ul class="menu">
-          <li><a href="../index.html">Início</a></li>
-          <li><a href="../report/index.html" aria-current="page">Relatório</a></li>
-          <li><a href="../slides/index.html">Slides</a></li>
-          <li><a href="../dashboard/index.html">Dashboard</a></li>
-          <li><a href="../wiki/index.html">Wiki</a></li>
-          <li><a href="../index.html#guia">Guia do projeto</a></li>
-        </ul>
-      </nav>
+      <nav aria-label="Menu principal"><ul class="menu"><li><a href="../index.html">Início</a></li><li><a href="../report/index.html" aria-current="page">Relatório</a></li><li><a href="../slides/index.html">Slides</a></li><li><a href="../dashboard/index.html">Dashboard</a></li><li><a href="../wiki/index.html">Wiki</a></li><li><a href="../index.html#guia">Guia do projeto</a></li></ul></nav>
     </div>
   </header>
-  <main class="wrap">
-    <h1>Relatório estatístico</h1>
-    <p class="muted">Esta seção está em construção.</p>
+  <main class="wrap report">
+    <p class="eyebrow">Relatório estatístico</p>
+    <h1>Vendas da Pizzaria do Vitto: o que os dados mostram para o cardápio e a escala do próximo ano</h1>
+    <p class="muted">Período analisado: 01/01/2025 a 03/08/2026. Fonte: arquivo de vendas fornecido pelo professor
+    (<code>dados_do_vitto.csv</code>, 48.620 linhas). A Pizzaria do Vitto é fictícia.</p>
+    <p class="no-print"><a class="btn" href="relatorio_pizzaria_vitto.pdf" download>Baixar o relatório em PDF</a></p>
+
+    <section class="summary">
+      <h2>Resumo: a conclusão primeiro</h2>
+      <p class="big-idea">As vendas registradas foram estáveis: cerca de 60 pedidos e
+      R$ 11.422,63 por dia com registro. O movimento varia mais de uma hora para outra do que
+      de um dia da semana para outro. No cardápio, 6 sabores lideram em quantidade e um grupo de
+      9 sabores vende pouco em quantidade. A previsão para os próximos seis meses é de um nível parecido
+      com o atual.</p>
+      <ul>
+        <li><strong>Cardápio:</strong> a mais vendida em quantidade é a Especial da Casa
+        (2.453 pizzas). A de maior faturamento é a Frango Tailandesa
+        (R$ 217.171,25). O tamanho G tem 38,2% das
+        pizzas e 45,9% do faturamento.</li>
+        <li><strong>Escala:</strong> 12h e 13h concentram 23,3% dos pedidos; 17h e 18h,
+        22,2%. Na média por dia com registro, os dias da semana vão de
+        57,9 pedidos (sábado) a
+        61,2 (quarta), uma diferença de
+        5,7%.</li>
+        <li><strong>Sazonalidade:</strong> o faturamento por dia com registro ficou entre
+        R$ 10.341,28 (jul/2026) e
+        R$ 12.253,84 (jun/2026). Os totais
+        mensais acompanham o número de dias com registro. Agosto/2026 está incompleto e ficou de fora.</li>
+        <li><strong>Ticket e pedidos:</strong> ticket médio de R$ 191,54 e mediana de
+        R$ 162,50. 66,8% dos pedidos têm 1 ou 2 pizzas.</li>
+        <li><strong>Previsão (ago/2026 a jan/2027):</strong> em torno de R$ 11.391,95 por dia com
+        registro, com margem de mais ou menos R$ 739,68. Essa é a faixa em que o valor real deve cair em 8 de
+        cada 10 meses, se o padrão atual continuar. As diferenças entre os meses previstos são menores que essa
+        margem.</li>
+      </ul>
+    </section>
+
+    <div class="warning">
+      <h2 class="h-inline">Antes de ler: quatro cuidados com estes dados</h2>
+      <ol>
+        <li><strong>Cada linha do arquivo é um item vendido (um sabor em um tamanho, que pode ter mais de uma
+        pizza), não um pedido.</strong> Um pedido pode ter várias linhas. Por isso, pedidos são contados pelo código
+        do pedido, e o ticket médio é o faturamento dividido pelo número de pedidos (21.350), e não pelo
+        número de linhas (48.620).</li>
+        <li><strong>Faltam muitos dias.</strong> Só 358 dos 580 dias entre
+        01/01/2025 e 03/08/2026 têm vendas registradas, de 16 a
+        20 em cada mês completo. O arquivo não diz se a pizzaria estava fechada ou se
+        os registros não existem. Por isso, as comparações usam a <strong>média por dia com registro</strong>.</li>
+        <li><strong>Agosto/2026 está incompleto:</strong> só tem os dias 01 e 03 (R$ 21.269,00). Esse mês
+        não é comparado com os outros, não é tratado como queda e ficou fora da previsão.</li>
+        <li><strong>Uma quantidade está vazia</strong> (linha 5, pedido 2). Como
+        o preço total dessa linha é igual ao preço unitário, ela foi contada como 1 pizza. Com esse ajuste, o total é
+        49.574 pizzas. Ignorando a linha, são 49.573, o valor de
+        referência do professor. A diferença é de 1 pizza e não muda nenhum ranking.</li>
+      </ol>
+    </div>
+
+    <div class="kpis"><div class="kpi"><span class="kpi-label">Faturamento</span><span class="kpi-value">R$ 4.089.300,25</span><span class="kpi-note">01/01/2025 a 03/08/2026</span></div><div class="kpi"><span class="kpi-label">Pedidos</span><span class="kpi-value">21.350</span><span class="kpi-note">59,6 por dia com registro</span></div><div class="kpi"><span class="kpi-label">Ticket médio</span><span class="kpi-value">R$ 191,54</span><span class="kpi-note">mediana: R$ 162,50</span></div><div class="kpi"><span class="kpi-label">Pizzas vendidas</span><span class="kpi-value">49.574</span><span class="kpi-note">49.573 sem a linha de quantidade vazia</span></div><div class="kpi"><span class="kpi-label">Dias com registro</span><span class="kpi-value">358 de 580</span><span class="kpi-note">dias do período com vendas no arquivo</span></div></div>
+
+    <h2 class="newpage" id="cardapio">1. Cardápio: o que mais vende e o que vende pouco</h2>
+    <p class="muted">"Mais vendida" depende da medida. Abaixo, sempre indicamos se é por <strong>quantidade</strong>
+    (número de pizzas) ou por <strong>faturamento</strong> (valor em reais).</p>
+
+    <h3>Em quantidade, 6 sabores lideram quase empatados; em faturamento, a ordem muda</h3>
+    <figure><img src="charts/flavors.svg" alt="Gráfico de barras com os 32 sabores, em pizzas vendidas e em faturamento" loading="lazy"></figure>
+    <p class="reading"><strong>Leitura:</strong> em quantidade, Especial da Casa, Frango com Barbecue, Tropical, Pepperoni, Frango Tailandesa e Frango Califórnia vendem de
+    2.370 a 2.453 pizzas cada e somam
+    29,2% das pizzas. O sabor seguinte, Siciliana,
+    vende 1.938. Em faturamento, os cinco primeiros são
+    Frango Tailandesa, Frango com Barbecue, Frango Califórnia, Especial da Casa e Italiana Picante, com 24,5% do faturamento. Faturamento é quantidade vezes
+    preço. Por isso, o Pepperoni é o 4º em quantidade, mas o 11º em
+    faturamento: o preço médio dele é R$ 62,37 por pizza.</p>
+    <p class="number"><strong>Número:</strong> Especial da Casa, 2.453
+    pizzas (maior quantidade). Frango Tailandesa, R$ 217.171,25 (maior
+    faturamento).</p>
+
+    <h3>Em quantidade e em faturamento, o último é o Brie Carre, que só existe no tamanho P; entre os demais, nove sabores vendem pouco</h3>
+    <p class="reading"><strong>Leitura:</strong> o Brie Carre é o último em quantidade (490
+    pizzas) e em faturamento (R$ 57.942,50). Ele só é vendido no tamanho P e tem o maior preço médio do
+    cardápio (R$ 118,25), então a comparação com sabores vendidos em três tamanhos não é justa. Os
+    dados não permitem saber o que pesa na venda dele. Entre os sabores vendidos em P, M e G, um grupo de
+    9 vende de 934 a 997 pizzas cada (até
+    2,0% do total cada um): Mediterrânea, Calabresa, Suprema de Espinafre, Soppressata, Espinafre com Pesto, Frango com Pesto, Vegetais Italianos, Frango ao Molho Branco e Jardim Verde. O sabor seguinte,
+    Pepperoni com Champignon e Pimentão, vende 1.359. Em faturamento, os
+    cinco últimos são Espinafre com Pesto, Mediterrânea, Suprema de Espinafre, Jardim Verde e Brie Carre.</p>
+    <p class="number"><strong>Número:</strong> Brie Carre, 490 pizzas
+    (1,0% do total). Grupo de baixa venda em quantidade: de
+    934 a 997 pizzas por sabor.</p>
+    <p class="note-small">Sobre o nome: no arquivo, o nome simplificado deste sabor veio cortado
+    ("ie Carre Pizza"). O nome completo é "The Brie Carre Pizza". Neste
+    relatório ele aparece como "Brie Carre". O arquivo original não foi alterado.</p>
+
+    <h3>Em quantidade, a categoria Clássica lidera; em faturamento, as quatro categorias ficam próximas</h3>
+    <figure><img src="charts/categories.svg" alt="Participação de cada categoria em pizzas, faturamento e preço médio" loading="lazy"></figure>
+    <p class="reading"><strong>Leitura:</strong> a Clássica tem 30,0% das
+    pizzas e o menor preço médio (R$ 73,90). No faturamento, as quatro categorias ficam
+    entre 23,7% e
+    26,9%. As categorias têm números diferentes de sabores:
+    Clássica 8, Especial 9, Frango
+    6 e Vegetariana 9.</p>
+    <p class="number"><strong>Número:</strong> Clássica, 14.888 pizzas e
+    R$ 1.100.265,50.</p>
+
+    <h3>O tamanho G lidera em quantidade e em faturamento, com quase metade do faturamento</h3>
+    <figure><img src="charts/sizes.svg" alt="Participação de cada tamanho em pizzas, faturamento e preço médio" loading="lazy"></figure>
+    <p class="reading"><strong>Leitura:</strong> o G é o tamanho mais vendido (38,2%
+    das pizzas) e o que mais fatura (45,9%). O GG só existe para o sabor Grega
+    e tem 1,2% das pizzas.</p>
+    <p class="number"><strong>Número:</strong> G, 18.956 pizzas e
+    R$ 1.876.593,50.</p>
+
+    <h2 class="newpage" id="escala">2. Escala: movimento por dia da semana e por hora</h2>
+
+    <h3>Por dia com registro, o movimento é parecido em todos os dias da semana</h3>
+    <figure><img src="charts/weekday.svg" alt="Total de pedidos e média por dia com registro, para cada dia da semana" loading="lazy"></figure>
+    <p class="reading"><strong>Leitura:</strong> no total, a segunda tem mais pedidos
+    (3.473) e o sábado tem menos (2.781). Mas o arquivo tem
+    57 segundas com registro contra 48 sábados,
+    e o total depende de quantos dias entraram na conta. Na média por dia com registro, a quarta fica
+    ligeiramente à frente (61,2 pedidos), seguida da segunda
+    (60,9), e o sábado é o menor (57,9).
+    A diferença entre o maior e o menor é de 3,3 pedidos por dia
+    (5,7%), pequena.</p>
+    <p class="number"><strong>Número:</strong> de 57,9 a
+    61,2 pedidos por dia com registro.</p>
+    <div class="table-scroll"><table><thead><tr><th>Dia</th><th class="num">Dias com registro</th><th class="num">Pedidos (total)</th><th class="num">Pedidos por dia</th><th class="num">Faturamento por dia</th></tr></thead><tbody><tr><td>Domingo</td><td class="num">49</td><td class="num">2.870</td><td class="num">58,6</td><td class="num">R$ 11.404,97</td></tr><tr><td>Segunda</td><td class="num">57</td><td class="num">3.473</td><td class="num">60,9</td><td class="num">R$ 11.628,19</td></tr><tr><td>Terça</td><td class="num">56</td><td class="num">3.301</td><td class="num">58,9</td><td class="num">R$ 11.358,64</td></tr><tr><td>Quarta</td><td class="num">50</td><td class="num">3.061</td><td class="num">61,2</td><td class="num">R$ 11.755,92</td></tr><tr><td>Quinta</td><td class="num">50</td><td class="num">3.008</td><td class="num">60,2</td><td class="num">R$ 11.408,63</td></tr><tr><td>Sexta</td><td class="num">48</td><td class="num">2.856</td><td class="num">59,5</td><td class="num">R$ 11.268,24</td></tr><tr><td>Sábado</td><td class="num">48</td><td class="num">2.781</td><td class="num">57,9</td><td class="num">R$ 11.092,98</td></tr></tbody></table></div>
+
+    <h3>Dois picos por dia: almoço (12h e 13h) e fim de tarde (17h e 18h)</h3>
+    <figure><img src="charts/hourly.svg" alt="Média de pedidos por dia com registro em cada hora" loading="lazy"></figure>
+    <p class="reading"><strong>Leitura:</strong> o movimento começa às 11h,
+    sobe no almoço, cai às 14h e 15h, volta a subir no fim da tarde e cai depois das 18h (de
+    6,7 pedidos às 18h para 5,6 às 19h, na
+    média por dia). As 12h são a hora mais movimentada. Os pedidos registrados às 9h, 10h e 23h são raros
+    (9h: 1, 10h: 8, 23h: 28 no período inteiro).</p>
+    <p class="number"><strong>Número:</strong> 12h e 13h somam 23,3% dos pedidos; 17h e 18h,
+    22,2%. Juntas, essas quatro horas têm 45,5% dos
+    pedidos.</p>
+
+    <h3>O mesmo padrão de horário aparece em todos os dias da semana</h3>
+    <figure><img src="charts/weekday_hour.svg" alt="Mapa de calor com a média de pedidos por dia da semana e hora" loading="lazy"></figure>
+    <p class="reading"><strong>Leitura:</strong> em todos os sete dias da semana, as quatro horas mais movimentadas
+    são 12h, 13h, 17h e 18h. Nos dados, a diferença entre horas é maior que a diferença entre dias da semana.</p>
+    <p class="number"><strong>Número:</strong> nessas quatro horas, de 5,8
+    a 7,7 pedidos por hora, na média dos dias com registro.</p>
+
+    <h2 class="newpage" id="sazonalidade">3. Sazonalidade: evolução mês a mês</h2>
+    <h3>O faturamento por dia com registro variou pouco; os totais mensais acompanham os dias registrados</h3>
+    <figure><img src="charts/monthly.svg" alt="Faturamento total do mês, faturamento por dia com registro e dias com registro" loading="lazy"></figure>
+    <p class="reading"><strong>Leitura:</strong> o total do mês variou de R$ 186.143,00
+    (jul/2026) a R$ 237.146,75 (out/2025),
+    mas cada mês tem de 16 a 20 dias com registro.
+    O total do mês e o número de dias andam juntos: a correlação é de 0,84, e 1
+    seria andar exatamente juntos. Por dia com registro, a média dos 19 meses completos é
+    R$ 11.430,10, com variação típica de 3,8%
+    para mais ou para menos. O mês mais fraco por dia foi jul/2026
+    (R$ 10.341,28) e o mais forte, jun/2026
+    (R$ 12.253,84). O arquivo não traz informações que expliquem essas
+    variações. Como só há um ano e meio de dados, cada mês do ano aparece no máximo duas vezes, e não dá para
+    afirmar que existe um padrão sazonal.</p>
+    <p class="number"><strong>Número:</strong> R$ 11.430,10 por dia com registro, na
+    média dos 19 meses completos.</p>
+    <div class="warning small"><strong>Agosto/2026 está incompleto:</strong> só tem os dias
+    01 e 03, com 105 pedidos e
+    R$ 21.269,00. O valor baixo do mês não indica queda nas vendas, porque o mês só tem esses dois dias
+    registrados.</div>
+    <div class="table-scroll"><table><thead><tr><th>Mês</th><th class="num">Dias com registro</th><th class="num">Pedidos</th><th class="num">Faturamento</th><th class="num">Pedidos por dia</th><th class="num">Faturamento por dia</th></tr></thead><tbody><tr><td>jan/2025</td><td class="num">20</td><td class="num">1.201</td><td class="num">R$ 228.818,25</td><td class="num">60,1</td><td class="num">R$ 11.440,91</td></tr><tr><td>fev/2025</td><td class="num">18</td><td class="num">1.100</td><td class="num">R$ 206.797,75</td><td class="num">61,1</td><td class="num">R$ 11.488,76</td></tr><tr><td>mar/2025</td><td class="num">19</td><td class="num">1.099</td><td class="num">R$ 212.160,75</td><td class="num">57,8</td><td class="num">R$ 11.166,36</td></tr><tr><td>abr/2025</td><td class="num">19</td><td class="num">1.140</td><td class="num">R$ 223.207,25</td><td class="num">60,0</td><td class="num">R$ 11.747,75</td></tr><tr><td>mai/2025</td><td class="num">19</td><td class="num">1.139</td><td class="num">R$ 215.464,00</td><td class="num">59,9</td><td class="num">R$ 11.340,21</td></tr><tr><td>jun/2025</td><td class="num">19</td><td class="num">1.141</td><td class="num">R$ 222.603,75</td><td class="num">60,1</td><td class="num">R$ 11.715,99</td></tr><tr><td>jul/2025</td><td class="num">20</td><td class="num">1.194</td><td class="num">R$ 224.875,50</td><td class="num">59,7</td><td class="num">R$ 11.243,78</td></tr><tr><td>ago/2025</td><td class="num">19</td><td class="num">1.139</td><td class="num">R$ 221.109,00</td><td class="num">59,9</td><td class="num">R$ 11.637,32</td></tr><tr><td>set/2025</td><td class="num">19</td><td class="num">1.120</td><td class="num">R$ 212.055,75</td><td class="num">58,9</td><td class="num">R$ 11.160,83</td></tr><tr><td>out/2025</td><td class="num">20</td><td class="num">1.249</td><td class="num">R$ 237.146,75</td><td class="num">62,5</td><td class="num">R$ 11.857,34</td></tr><tr><td>nov/2025</td><td class="num">18</td><td class="num">1.073</td><td class="num">R$ 204.926,75</td><td class="num">59,6</td><td class="num">R$ 11.384,82</td></tr><tr><td>dez/2025</td><td class="num">20</td><td class="num">1.237</td><td class="num">R$ 227.060,00</td><td class="num">61,9</td><td class="num">R$ 11.353,00</td></tr><tr><td>jan/2026</td><td class="num">19</td><td class="num">1.079</td><td class="num">R$ 203.861,00</td><td class="num">56,8</td><td class="num">R$ 10.729,53</td></tr><tr><td>fev/2026</td><td class="num">17</td><td class="num">1.029</td><td class="num">R$ 195.808,50</td><td class="num">60,5</td><td class="num">R$ 11.518,15</td></tr><tr><td>mar/2026</td><td class="num">17</td><td class="num">999</td><td class="num">R$ 194.363,00</td><td class="num">58,8</td><td class="num">R$ 11.433,12</td></tr><tr><td>abr/2026</td><td class="num">16</td><td class="num">994</td><td class="num">R$ 193.493,00</td><td class="num">62,1</td><td class="num">R$ 12.093,31</td></tr><tr><td>mai/2026</td><td class="num">20</td><td class="num">1.143</td><td class="num">R$ 225.314,25</td><td class="num">57,2</td><td class="num">R$ 11.265,71</td></tr><tr><td>jun/2026</td><td class="num">19</td><td class="num">1.194</td><td class="num">R$ 232.823,00</td><td class="num">62,8</td><td class="num">R$ 12.253,84</td></tr><tr><td>jul/2026</td><td class="num">18</td><td class="num">975</td><td class="num">R$ 186.143,00</td><td class="num">54,2</td><td class="num">R$ 10.341,28</td></tr><tr class="flag"><td>ago/2026 (incompleto)</td><td class="num">2</td><td class="num">105</td><td class="num">R$ 21.269,00</td><td class="num">52,5</td><td class="num">R$ 10.634,50</td></tr></tbody></table></div>
+
+    <h2 class="newpage" id="ticket">4. Ticket médio e composição dos pedidos</h2>
+    <h3>Dois em cada três pedidos têm 1 ou 2 pizzas; o ticket médio fica acima da mediana</h3>
+    <figure><img src="charts/composition.svg" alt="Distribuição de pizzas por pedido e do valor dos pedidos" loading="lazy"></figure>
+    <p class="reading"><strong>Leitura:</strong> 38,0% dos pedidos têm uma pizza e
+    66,8% têm até duas. A mediana (R$ 162,50) é o valor do meio:
+    metade dos pedidos fica abaixo dela e metade acima. O ticket médio (R$ 191,54) é maior porque a
+    média é sensível aos pedidos de valor alto, que vão até R$ 2.221,00. Por exemplo, os pedidos com 5
+    pizzas ou mais são 3,6% dos pedidos e somam 14,2% do
+    faturamento. O maior pedido teve 28 pizzas. Em média, um pedido tem
+    2,32 pizzas, e 10.719 pedidos
+    (50,2%) misturam tamanhos.</p>
+    <p class="number"><strong>Número:</strong> ticket médio R$ 191,54; mediana R$ 162,50;
+    metade dos pedidos entre R$ 89,75 e R$ 247,50.</p>
+
+    <h2 class="newpage" id="previsao">5. Previsão dos próximos meses</h2>
+    <h3>A previsão indica um nível parecido com o atual, em torno de R$ 11.391,95 por dia com registro</h3>
+    <p><strong>O que foi previsto.</strong> Como cada mês tem um número diferente de dias com registro, o total do
+    mês não serve para comparar meses. A previsão é feita para o <strong>faturamento médio por dia com
+    registro</strong> e para os <strong>pedidos médios por dia com registro</strong>. Os dias sem registro não foram
+    preenchidos com zero. A série vai de jan/2025 a jul/2026 (19 meses);
+    agosto/2026 ficou fora por estar incompleto.</p>
+    <p><strong>O que é uma série temporal.</strong> É uma sequência de valores medidos ao longo do tempo, aqui um
+    valor por mês. Um modelo de série temporal usa os meses passados para estimar os próximos.</p>
+    <p><strong>Como o modelo foi escolhido.</strong> Foram testados 7 modelos simples:</p>
+    <ul class="small"><li><strong>Mesmo mês do ano anterior:</strong> Repete o valor do mesmo mês um ano antes.</li><li><strong>Combinação: média + mesmo mês do ano anterior:</strong> Metade da média de todos os meses e metade do valor do mesmo mês um ano antes.</li><li><strong>Tendência linear:</strong> Traça uma reta pelos meses e a prolonga.</li><li><strong>Média de todos os meses:</strong> Repete a média de todos os meses anteriores.</li><li><strong>Suavização exponencial simples:</strong> Média ponderada em que os meses recentes pesam mais; o peso é escolhido pelos dados.</li><li><strong>Último mês:</strong> Repete o valor do último mês conhecido.</li><li><strong>Média dos últimos 3 meses:</strong> Repete a média dos 3 meses mais recentes.</li></ul>
+    <p>Foram feitos dois testes. No primeiro, cada modelo aprendeu com os meses até mar/2026 e "previu"
+    abr/2026, mai/2026, jun/2026, jul/2026, meses que ele não tinha visto. Depois, a previsão foi comparada com o que
+    aconteceu. No segundo, o "teste mês a mês", cada mês de jan/2026 a jul/2026 foi previsto usando só os meses
+    anteriores a ele. O erro é medido em porcentagem (erro percentual médio): 5% quer dizer que, em média, a
+    previsão errou 5% para mais ou para menos.</p>
+    <div class="table-scroll"><table><thead><tr><th>Modelo</th><th class="num">Erro no teste abr-jul/2026</th><th class="num">Erro médio em R$ por dia</th><th class="num">Erro no teste mês a mês</th></tr></thead><tbody><tr><td>Mesmo mês do ano anterior</td><td class="num">4,2%</td><td class="num">R$ 465,10</td><td class="num">3,7%</td></tr><tr class="flag"><td>Combinação: média + mesmo mês do ano anterior (escolhido)</td><td class="num">5,1%</td><td class="num">R$ 575,07</td><td class="num">4,2%</td></tr><tr><td>Tendência linear</td><td class="num">5,9%</td><td class="num">R$ 679,13</td><td class="num">5,4%</td></tr><tr><td>Média de todos os meses</td><td class="num">6,0%</td><td class="num">R$ 685,04</td><td class="num">4,7%</td></tr><tr><td>Suavização exponencial simples</td><td class="num">6,0%</td><td class="num">R$ 685,04</td><td class="num">4,7%</td></tr><tr><td>Último mês</td><td class="num">6,1%</td><td class="num">R$ 685,04</td><td class="num">7,5%</td></tr><tr><td>Média dos últimos 3 meses</td><td class="num">6,1%</td><td class="num">R$ 704,43</td><td class="num">6,2%</td></tr></tbody></table></div>
+    <p class="reading"><strong>Modelo escolhido: Combinação: média + mesmo mês do ano anterior.</strong> O modelo "Mesmo mês do ano anterior" teve o
+    menor erro nos testes (4,2%), mas usa um único ano de histórico: cada mês do ano foi observado
+    uma só vez. A combinação fica com boa parte desse ganho (5,1%, contra
+    6,0% da média simples) e depende menos de um único ano. Por segurança, ela foi a escolhida.
+    A suavização exponencial deu o mesmo resultado da média de todos os meses. Com só 15
+    meses de treino, isso é um indício, e não uma prova, de que a série não mudou de nível no período.</p>
+    <figure class="narrow"><img src="charts/forecast_validation.svg" alt="Teste do modelo: valores reais e previstos de abril a julho de 2026" loading="lazy"></figure>
+    <p class="muted small">Teste do modelo escolhido: o que ele previu para abr a jul/2026 (tracejado) e o que
+    aconteceu (linha cheia).</p>
+    <figure><img src="charts/forecast.svg" alt="Faturamento por dia com registro: real e previsão com faixa de incerteza" loading="lazy"></figure>
+    <p class="reading"><strong>Leitura:</strong> para ago/2026 a jan/2027, a previsão fica em torno de
+    R$ 11.391,95 por dia com registro, variando de R$ 11.079,82 a
+    R$ 11.643,72 conforme o mês. Essas diferenças entre meses vêm da parte do modelo que repete o mesmo
+    mês do ano anterior, observado uma única vez, e são menores que a margem de erro. Por isso, não devem ser lidas
+    como um padrão sazonal. <strong>Margem de erro:</strong> com base nos erros do teste mês a mês, em 8 de cada 10
+    meses o valor real deve cair dentro da faixa de mais ou menos R$ 739,68 em torno da previsão, e em 95 de cada
+    100 meses, dentro da faixa mais larga, de mais ou menos R$ 1.131,23. Para pedidos, a previsão
+    fica em torno de 59,8 por dia com registro, com margem de mais ou menos
+    3,9 pedidos (faixa de 80%).</p>
+    <div class="table-scroll"><table><thead><tr><th>Mês</th><th class="num">Faturamento por dia (previsão)</th><th class="num">Faixa de 80%</th><th class="num">Faixa de 95%</th><th class="num">Pedidos por dia (previsão)</th><th class="num">Faixa de 80% (pedidos)</th></tr></thead><tbody><tr><td>ago/2026</td><td class="num">R$ 11.533,71</td><td class="num">R$ 10.794,03 a R$ 12.273,40</td><td class="num">R$ 10.402,48 a R$ 12.664,94</td><td class="num">59,8</td><td class="num">55,9 a 63,7</td></tr><tr><td>set/2026</td><td class="num">R$ 11.295,47</td><td class="num">R$ 10.555,78 a R$ 12.035,15</td><td class="num">R$ 10.164,24 a R$ 12.426,70</td><td class="num">59,3</td><td class="num">55,4 a 63,2</td></tr><tr><td>out/2026</td><td class="num">R$ 11.643,72</td><td class="num">R$ 10.904,04 a R$ 12.383,41</td><td class="num">R$ 10.512,49 a R$ 12.774,95</td><td class="num">61,1</td><td class="num">57,2 a 64,9</td></tr><tr><td>nov/2026</td><td class="num">R$ 11.407,46</td><td class="num">R$ 10.667,78 a R$ 12.147,15</td><td class="num">R$ 10.276,23 a R$ 12.538,69</td><td class="num">59,6</td><td class="num">55,8 a 63,5</td></tr><tr><td>dez/2026</td><td class="num">R$ 11.391,55</td><td class="num">R$ 10.651,87 a R$ 12.131,24</td><td class="num">R$ 10.260,32 a R$ 12.522,78</td><td class="num">60,8</td><td class="num">56,9 a 64,6</td></tr><tr><td>jan/2027</td><td class="num">R$ 11.079,82</td><td class="num">R$ 10.340,13 a R$ 11.819,50</td><td class="num">R$ 9.948,59 a R$ 12.211,04</td><td class="num">58,2</td><td class="num">54,3 a 62,1</td></tr></tbody></table></div>
+    <p><strong>E o total do mês?</strong> Ele depende de quantos dias o mês vai ter com registro, e isso o arquivo
+    não permite prever. Como referência, se o mês tiver 19 dias com registro, que é a
+    mediana dos meses completos (mínimo de 16 e máximo de
+    20 dias), o total seria:</p>
+    <div class="table-scroll"><table><thead><tr><th>Mês</th><th class="num">Total se houver 19 dias com registro</th><th class="num">Faixa de 80%</th></tr></thead><tbody><tr><td>ago/2026</td><td class="num">R$ 219.140,50</td><td class="num">R$ 205.086,48 a R$ 233.194,51</td></tr><tr><td>set/2026</td><td class="num">R$ 214.613,87</td><td class="num">R$ 200.559,86 a R$ 228.667,88</td></tr><tr><td>out/2026</td><td class="num">R$ 221.230,70</td><td class="num">R$ 207.176,69 a R$ 235.284,71</td></tr><tr><td>nov/2026</td><td class="num">R$ 216.741,78</td><td class="num">R$ 202.687,77 a R$ 230.795,79</td></tr><tr><td>dez/2026</td><td class="num">R$ 216.439,50</td><td class="num">R$ 202.385,48 a R$ 230.493,51</td></tr><tr><td>jan/2027</td><td class="num">R$ 210.516,50</td><td class="num">R$ 196.462,48 a R$ 224.570,51</td></tr></tbody></table></div>
+    <p class="number"><strong>Número:</strong> previsão média de R$ 11.391,95 por dia com registro,
+    com margem de mais ou menos R$ 739,68 (faixa de 80%); erro do modelo escolhido no teste de abr a jul/2026:
+    5,1%.</p>
+
+    <h2 class="newpage" id="decisao">6. Pontos para a decisão do Vitto</h2>
+    <p>Os dados mostram padrões de venda, mas não mostram as causas. Cada ponto abaixo vem junto com o limite do
+    que os dados permitem afirmar.</p>
+    <ul class="decisions">
+      <li><strong>Manter os líderes do cardápio.</strong> Os 6 líderes em quantidade somam
+      29,2% das pizzas, e os cinco maiores em faturamento somam
+      24,5% do faturamento. <em>Limite:</em> o arquivo não tem custos, então não é possível
+      saber quais sabores dão mais lucro.</li>
+      <li><strong>Revisar com cuidado os sabores de menor venda em quantidade.</strong> O grupo de 9 sabores
+      com 934 a 997 pizzas cada e o Brie Carre, que só existe
+      em P. <em>Limite:</em> vender pouco não quer dizer dar prejuízo, e o arquivo não tem custos nem mostra se um
+      sabor influencia a compra de outros.</li>
+      <li><strong>Reforçar a equipe nos horários de pico</strong> (12h e 13h, 17h e 18h), que se repetem em todos os
+      dias da semana. <em>Limite:</em> o arquivo não informa a escala atual nem quantos pedidos a equipe consegue
+      atender por hora, então não dá para saber se já há gente suficiente. A hora registrada é a do pedido, não a do
+      preparo, da entrega ou do atendimento no salão.</li>
+      <li><strong>Escala parecida entre os dias da semana.</strong> Na média por dia com registro, a diferença entre
+      os dias é pequena (5,7%). <em>Limite:</em> como faltam muitos dias no arquivo e não
+      se sabe se a pizzaria estava fechada neles, não dá para concluir em quais dias ela abre.</li>
+      <li><strong>Planejar com base na média por dia com registro</strong>, em torno de R$ 11.391,95,
+      usando a faixa de incerteza. <em>Limite:</em> a previsão supõe que o padrão dos últimos meses continua.
+      Mudanças de preço, cardápio ou concorrência não estão no modelo.</li>
+    </ul>
+
+    <h2 id="suposicoes">Suposições feitas</h2>
+    <ol>
+      <li>A linha com quantidade vazia (linha 5) vale 1 pizza, porque o preço total é igual ao
+      unitário. O total de referência do professor (49.573) também é informado.</li>
+      <li>Dias sem nenhuma venda no arquivo foram tratados como "sem informação", e não como dias de venda zero. As
+      médias por dia usam só os dias com registro.</li>
+      <li>Agosto/2026 foi tratado como mês incompleto e ficou fora das comparações e da previsão.</li>
+      <li>O sabor "ie Carre Pizza" foi chamado de "Brie Carre", a partir do nome completo do
+      arquivo.</li>
+      <li>A Grega GG aparece com dois preços (R$ 127,50 em 544 linhas e R$ 179,75 em 28 linhas),
+      sem um padrão de mudança no tempo. Os valores foram usados como estão no arquivo.</li>
+      <li>Os preços do arquivo são os valores efetivamente cobrados. O arquivo não traz descontos, taxas de entrega
+      nem cancelamentos.</li>
+      <li>Os grupos de "líderes" e de "baixa venda" foram definidos pelo maior salto de quantidade entre um sabor e
+      o seguinte, para não separar sabores quase empatados.</li>
+      <li>A previsão supõe que o comportamento dos meses analisados continua. A margem de erro foi calculada com
+      apenas 7 erros do teste mês a mês, supõe que os erros se distribuem de forma
+      simétrica (distribuição normal) e usa a mesma largura para os 6 meses. Para os meses mais distantes, a
+      incerteza real deve ser maior. O total mensal da previsão supõe 19 dias com
+      registro, apenas como referência.</li>
+    </ol>
+
+    <h2 id="limitacoes">Limitações: o que os dados não permitem concluir</h2>
+    <ul>
+      <li><strong>Por que faltam dias.</strong> Não é possível saber se nos 222
+      dias sem registro a pizzaria estava fechada ou se os registros se perderam. Por isso, não se pode calcular o
+      faturamento real do ano nem dizer em que dias ela abre.</li>
+      <li><strong>Causas.</strong> O arquivo não tem clima, promoções, feriados, preços de concorrentes, canal de
+      venda (salão ou entrega) nem dados de clientes. Os padrões mostrados, como os picos de horário ou o mês mais
+      fraco, não têm explicação nos dados, e correlação não é causa.</li>
+      <li><strong>Lucro.</strong> Sem custos de ingredientes e de pessoal, faturamento não indica lucro. Um sabor que
+      vende pouco pode ser lucrativo, e um que vende muito pode ter margem baixa.</li>
+      <li><strong>Sazonalidade anual.</strong> Com um ano e meio de dados, cada mês do ano aparece no máximo duas
+      vezes. Não dá para afirmar que existe um padrão que se repete todo ano.</li>
+      <li><strong>Previsão.</strong> A previsão é uma estimativa com margem de erro, e não uma garantia. A margem
+      vem de poucos testes (7 meses) e a previsão não diz quantos dias cada mês terá com
+      registro.</li>
+      <li><strong>Equipe.</strong> O arquivo não informa a escala atual nem a capacidade de atendimento. Ele mostra
+      quando há mais pedidos, mas não quantas pessoas são necessárias.</li>
+      <li><strong>Comparações entre sabores.</strong> Sabores vendidos em menos tamanhos (Brie Carre, Mega Carne,
+      Cinco Queijos, Quatro Queijos) não podem ser comparados de forma justa com os vendidos em três tamanhos.</li>
+      <li><strong>Hora.</strong> A hora é a do registro do pedido, que pode ser diferente da hora de preparo ou de
+      entrega.</li>
+    </ul>
+
+    <h2>Recapitulando</h2>
+    <p>As vendas foram estáveis: no período todo, a média foi de 60 pedidos e
+    R$ 11.422,63 por dia com registro. No cardápio, a Especial da Casa lidera em quantidade e
+    a Frango Tailandesa em faturamento, e o tamanho G tem quase metade do faturamento. Para a escala, os picos são
+    12h e 13h e 17h e 18h, em todos os dias da semana, e os dias da semana se parecem quando se usa a média por
+    dia. Para os próximos meses, a previsão é de um nível parecido, em torno de R$ 11.391,95 por dia,
+    com margem de mais ou menos R$ 739,68. Tudo isso vale para os dias com registro no arquivo.</p>
+
+    <h2 id="uso-de-ia">Nota sobre o uso de IA e a conferência dos números</h2>
+    <div class="note">
+      <p><strong>Ferramenta usada:</strong> Claude Code (Anthropic), modelo Claude Opus 5.5.</p>
+      <p><strong>O que a IA fez:</strong> escreveu os programas em Python que leem o arquivo, conferem os números,
+      calculam os resultados, desenham os gráficos e montam este relatório. Nenhum número foi digitado de memória:
+      todos vêm dos arquivos de resultado em <code>outputs/</code>, gerados pelos programas da pasta
+      <code>scripts/</code>. Depois de pronto, um segundo agente de IA, no papel de "gerente cético", revisou o
+      relatório em busca de afirmações sem evidência, conclusões de causa e itens faltando. Os pontos válidos
+      foram corrigidos.</p>
+      <p><strong>O que o aluno confere antes da publicação:</strong> os números de controle do professor contra a
+      conferência automática (tabela abaixo), a leitura de cada gráfico, as suposições e as limitações.</p>
+      <p><strong>Conferência automática:</strong> 21 de 21 itens batem com os valores de
+      referência.</p>
+    </div>
+
+    <h2 class="newpage" id="apendice">Apêndice A: os 32 sabores</h2>
+    <div class="table-scroll"><table><thead><tr><th>Sabor</th><th>Categoria</th><th>Tamanhos</th><th class="num">Pizzas</th><th class="num">Posição (pizzas)</th><th class="num">Faturamento</th><th class="num">Posição (faturamento)</th><th class="num">Preço médio</th></tr></thead><tbody><tr><td>Especial da Casa</td><td>Clássica</td><td>P, M, G</td><td class="num">2.453</td><td class="num">1</td><td class="num">R$ 190.902,50</td><td class="num">4</td><td class="num">R$ 77,82</td></tr><tr><td>Frango com Barbecue</td><td>Frango</td><td>P, M, G</td><td class="num">2.432</td><td class="num">2</td><td class="num">R$ 213.840,00</td><td class="num">2</td><td class="num">R$ 87,93</td></tr><tr><td>Tropical</td><td>Clássica</td><td>P, M, G</td><td class="num">2.422</td><td class="num">3</td><td class="num">R$ 161.366,25</td><td class="num">8</td><td class="num">R$ 66,63</td></tr><tr><td>Pepperoni</td><td>Clássica</td><td>P, M, G</td><td class="num">2.418</td><td class="num">4</td><td class="num">R$ 150.808,75</td><td class="num">11</td><td class="num">R$ 62,37</td></tr><tr><td>Frango Tailandesa</td><td>Frango</td><td>P, M, G</td><td class="num">2.371</td><td class="num">5</td><td class="num">R$ 217.171,25</td><td class="num">1</td><td class="num">R$ 91,59</td></tr><tr><td>Frango Califórnia</td><td>Frango</td><td>P, M, G</td><td class="num">2.370</td><td class="num">6</td><td class="num">R$ 207.047,50</td><td class="num">3</td><td class="num">R$ 87,36</td></tr><tr><td>Siciliana</td><td>Especial</td><td>P, M, G</td><td class="num">1.938</td><td class="num">7</td><td class="num">R$ 154.702,50</td><td class="num">10</td><td class="num">R$ 79,83</td></tr><tr><td>Italiana Picante</td><td>Especial</td><td>P, M, G</td><td class="num">1.924</td><td class="num">8</td><td class="num">R$ 174.156,25</td><td class="num">5</td><td class="num">R$ 90,52</td></tr><tr><td>Frango do Sul</td><td>Frango</td><td>P, M, G</td><td class="num">1.917</td><td class="num">9</td><td class="num">R$ 173.528,75</td><td class="num">6</td><td class="num">R$ 90,52</td></tr><tr><td>Mega Carne</td><td>Clássica</td><td>P</td><td class="num">1.914</td><td class="num">10</td><td class="num">R$ 114.840,00</td><td class="num">21</td><td class="num">R$ 60,00</td></tr><tr><td>Quatro Queijos</td><td>Vegetariana</td><td>M, G</td><td class="num">1.902</td><td class="num">11</td><td class="num">R$ 161.328,50</td><td class="num">9</td><td class="num">R$ 84,82</td></tr><tr><td>Suprema Italiana</td><td>Especial</td><td>P, M, G</td><td class="num">1.884</td><td class="num">12</td><td class="num">R$ 167.383,75</td><td class="num">7</td><td class="num">R$ 88,84</td></tr><tr><td>Super Vegetariana</td><td>Vegetariana</td><td>P, M, G</td><td class="num">1.526</td><td class="num">13</td><td class="num">R$ 121.873,75</td><td class="num">17</td><td class="num">R$ 79,86</td></tr><tr><td>Mexicana</td><td>Vegetariana</td><td>P, M, G</td><td class="num">1.484</td><td class="num">14</td><td class="num">R$ 133.903,75</td><td class="num">13</td><td class="num">R$ 90,23</td></tr><tr><td>Napolitana</td><td>Clássica</td><td>P, M, G</td><td class="num">1.464</td><td class="num">15</td><td class="num">R$ 120.435,00</td><td class="num">19</td><td class="num">R$ 82,26</td></tr><tr><td>Presunto Parma com Rúcula</td><td>Especial</td><td>P, M, G</td><td class="num">1.457</td><td class="num">16</td><td class="num">R$ 120.966,25</td><td class="num">18</td><td class="num">R$ 83,02</td></tr><tr><td>Salame com Pimenta</td><td>Especial</td><td>P, M, G</td><td class="num">1.446</td><td class="num">17</td><td class="num">R$ 127.645,00</td><td class="num">15</td><td class="num">R$ 88,27</td></tr><tr><td>Espinafre com Feta</td><td>Vegetariana</td><td>P, M, G</td><td class="num">1.446</td><td class="num">17</td><td class="num">R$ 116.356,25</td><td class="num">20</td><td class="num">R$ 80,47</td></tr><tr><td>Capocollo</td><td>Clássica</td><td>P, M, G</td><td class="num">1.438</td><td class="num">19</td><td class="num">R$ 125.470,00</td><td class="num">16</td><td class="num">R$ 87,25</td></tr><tr><td>Grega</td><td>Clássica</td><td>P, M, G, GG</td><td class="num">1.420</td><td class="num">20</td><td class="num">R$ 142.270,50</td><td class="num">12</td><td class="num">R$ 100,19</td></tr><tr><td>Cinco Queijos</td><td>Vegetariana</td><td>G</td><td class="num">1.409</td><td class="num">21</td><td class="num">R$ 130.332,50</td><td class="num">14</td><td class="num">R$ 92,50</td></tr><tr><td>Pepperoni com Champignon e Pimentão</td><td>Clássica</td><td>P, M, G</td><td class="num">1.359</td><td class="num">22</td><td class="num">R$ 94.172,50</td><td class="num">22</td><td class="num">R$ 69,30</td></tr><tr><td>Jardim Verde</td><td>Vegetariana</td><td>P, M, G</td><td class="num">997</td><td class="num">23</td><td class="num">R$ 69.778,75</td><td class="num">31</td><td class="num">R$ 69,99</td></tr><tr><td>Frango ao Molho Branco</td><td>Frango</td><td>P, M, G</td><td class="num">987</td><td class="num">24</td><td class="num">R$ 84.501,25</td><td class="num">23</td><td class="num">R$ 85,61</td></tr><tr><td>Vegetais Italianos</td><td>Vegetariana</td><td>P, M, G</td><td class="num">981</td><td class="num">25</td><td class="num">R$ 80.096,25</td><td class="num">26</td><td class="num">R$ 81,65</td></tr><tr><td>Frango com Pesto</td><td>Frango</td><td>P, M, G</td><td class="num">973</td><td class="num">26</td><td class="num">R$ 83.508,75</td><td class="num">24</td><td class="num">R$ 85,83</td></tr><tr><td>Espinafre com Pesto</td><td>Vegetariana</td><td>P, M, G</td><td class="num">970</td><td class="num">27</td><td class="num">R$ 77.980,00</td><td class="num">28</td><td class="num">R$ 80,39</td></tr><tr><td>Soppressata</td><td>Especial</td><td>P, M, G</td><td class="num">961</td><td class="num">28</td><td class="num">R$ 82.128,75</td><td class="num">25</td><td class="num">R$ 85,46</td></tr><tr><td>Suprema de Espinafre</td><td>Especial</td><td>P, M, G</td><td class="num">950</td><td class="num">29</td><td class="num">R$ 76.388,75</td><td class="num">30</td><td class="num">R$ 80,41</td></tr><tr><td>Calabresa</td><td>Especial</td><td>P, M, G</td><td class="num">937</td><td class="num">30</td><td class="num">R$ 79.671,25</td><td class="num">27</td><td class="num">R$ 85,03</td></tr><tr><td>Mediterrânea</td><td>Vegetariana</td><td>P, M, G</td><td class="num">934</td><td class="num">31</td><td class="num">R$ 76.802,50</td><td class="num">29</td><td class="num">R$ 82,23</td></tr><tr><td>Brie Carre</td><td>Especial</td><td>P</td><td class="num">490</td><td class="num">32</td><td class="num">R$ 57.942,50</td><td class="num">32</td><td class="num">R$ 118,25</td></tr></tbody></table></div>
+
+    <h2>Apêndice B: conferência dos números de controle</h2>
+    <div class="table-scroll"><table><thead><tr><th>Item</th><th class="num">Calculado</th><th class="num">Esperado</th><th class="num">Bate</th></tr></thead><tbody><tr><td>Linhas</td><td class="num">48.620</td><td class="num">48.620</td><td class="num">sim</td></tr><tr><td>Colunas</td><td class="num">16</td><td class="num">16</td><td class="num">sim</td></tr><tr><td>Pedidos (id_pedido distintos)</td><td class="num">21.350</td><td class="num">21.350</td><td class="num">sim</td></tr><tr><td>Período</td><td class="num">01/01/2025 a 03/08/2026</td><td class="num">01/01/2025 a 03/08/2026</td><td class="num">sim</td></tr><tr><td>Faturamento total</td><td class="num">R$ 4.089.300,25</td><td class="num">R$ 4.089.300,25</td><td class="num">sim</td></tr><tr><td>Ticket médio por pedido</td><td class="num">R$ 191,54</td><td class="num">R$ 191,54</td><td class="num">sim</td></tr><tr><td>Ticket mediano por pedido</td><td class="num">R$ 162,50</td><td class="num">R$ 162,50</td><td class="num">sim</td></tr><tr><td>Pizzas vendidas (ignorando a quantidade vazia)</td><td class="num">49.573</td><td class="num">49.573</td><td class="num">sim</td></tr><tr><td>Pizzas vendidas (quantidade vazia = 1)</td><td class="num">49.574</td><td class="num">49.574 (armadilha 3)</td><td class="num">sim</td></tr><tr><td>Mais vendida em quantidade</td><td class="num">Especial da Casa (2.453)</td><td class="num">Especial da Casa (2.453)</td><td class="num">sim</td></tr><tr><td>Maior faturamento</td><td class="num">Frango Tailandesa (R$ 217.171,25)</td><td class="num">Frango Tailandesa (R$ 217 mil)</td><td class="num">sim</td></tr><tr><td>Sabores distintos</td><td class="num">32</td><td class="num">32</td><td class="num">sim</td></tr><tr><td>Códigos sabor_pizza distintos</td><td class="num">90</td><td class="num">90</td><td class="num">sim</td></tr><tr><td>Pedidos na segunda</td><td class="num">3.473</td><td class="num">3.473</td><td class="num">sim</td></tr><tr><td>Pedidos no sábado</td><td class="num">2.781</td><td class="num">2.781</td><td class="num">sim</td></tr><tr><td>dia_semana_num confere com a data</td><td class="num">sim</td><td class="num">1 = Domingo ... 7 = Sábado</td><td class="num">sim</td></tr><tr><td>preco_total = preco_unitario x quantidade</td><td class="num">sim</td><td class="num">sim</td><td class="num">sim</td></tr><tr><td>Dias com registro</td><td class="num">358 de 580</td><td class="num">358 de 580</td><td class="num">sim</td></tr><tr><td>Agosto/2026</td><td class="num">dias 01, 03; R$ 21.269,00</td><td class="num">dias 01 e 03; R$ 21 mil</td><td class="num">sim</td></tr><tr><td>Dias com registro: segunda / sexta / sábado</td><td class="num">57 / 48 / 48</td><td class="num">57 / 48 / 48</td><td class="num">sim</td></tr><tr><td>Média de pedidos por dia: quarta / segunda / sábado</td><td class="num">61,2 / 60,9 / 57,9</td><td class="num">61,2 / 60,9 / 57,9</td><td class="num">sim</td></tr></tbody></table></div>
+
+    <p class="muted small">Princípios de visualização seguidos: ver <code>docs/design_principles.md</code>, baseado no
+    livro "Storytelling com Dados", de Cole Nussbaumer Knaflic.</p>
   </main>
   <footer class="site-footer">
     <div class="wrap">Trabalho acadêmico sobre uso de IA. Dados fictícios fornecidos pelo professor.</div>

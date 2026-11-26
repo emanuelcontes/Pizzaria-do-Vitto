@@ -6,6 +6,7 @@ Regras aplicadas aqui (ver CLAUDE.md, seção Dados e Armadilhas):
   (vazia = NaN) e a coluna nova 'quantity_fixed' recebe 1 quando o preço total é
   igual ao unitário, o que mostra que foi vendida uma pizza.
 """
+from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
 import pandas as pd
@@ -42,15 +43,16 @@ def load_sales() -> pd.DataFrame:
     return df
 
 
+def num(value: float, decimals: int = 0) -> str:
+    """Formata número no padrão brasileiro (1.234 ou 61,2), arredondando 'meio para cima' (60,05 -> 60,1).
+    Os valores chegam aqui com 4 casas guardadas nos JSON, para o arredondamento acontecer uma vez só."""
+    rounded = Decimal(repr(float(value))).quantize(Decimal(1).scaleb(-decimals), rounding=ROUND_HALF_UP)
+    return f"{rounded:,.{decimals}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
 def brl(value: float, decimals: int = 2) -> str:
     """Formata dinheiro no padrão brasileiro: R$ 1.234,56."""
-    text = f"{value:,.{decimals}f}".replace(",", "X").replace(".", ",").replace("X", ".")
-    return f"R$ {text}"
-
-
-def num(value: float, decimals: int = 0) -> str:
-    """Formata número no padrão brasileiro: 1.234 ou 61,2."""
-    return f"{value:,.{decimals}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+    return f"R$ {num(value, decimals)}"
 
 
 def date_br(ts) -> str:
