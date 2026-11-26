@@ -1,0 +1,149 @@
+[
+  {
+    "item": "Linhas",
+    "calculado": "48.620",
+    "esperado": "48.620",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "Colunas",
+    "calculado": "16",
+    "esperado": "16",
+    "bate": true,
+    "nota": "3 colunas auxiliares criadas na leitura não contam"
+  },
+  {
+    "item": "Pedidos (id_pedido distintos)",
+    "calculado": "21.350",
+    "esperado": "21.350",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "Período",
+    "calculado": "01/01/2025 a 03/08/2026",
+    "esperado": "01/01/2025 a 03/08/2026",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "Faturamento total",
+    "calculado": "R$ 4.089.300,25",
+    "esperado": "R$ 4.089.300,25",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "Ticket médio por pedido",
+    "calculado": "R$ 191,54",
+    "esperado": "R$ 191,54",
+    "bate": true,
+    "nota": "faturamento dividido por pedidos (não por linhas)"
+  },
+  {
+    "item": "Ticket mediano por pedido",
+    "calculado": "R$ 162,50",
+    "esperado": "R$ 162,50",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "Pizzas vendidas (ignorando a quantidade vazia)",
+    "calculado": "49.573",
+    "esperado": "49.573",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "Pizzas vendidas (quantidade vazia = 1)",
+    "calculado": "49.574",
+    "esperado": "49.574 (armadilha 3)",
+    "bate": true,
+    "nota": "1 pizza a mais que o valor do professor: id_venda 5 (pedido 2) tem quantidade vazia e preço total igual ao unitário"
+  },
+  {
+    "item": "Mais vendida em quantidade",
+    "calculado": "Especial da Casa (2.453)",
+    "esperado": "Especial da Casa (2.453)",
+    "bate": true,
+    "nota": "mesmo valor com ou sem o ajuste da quantidade vazia (a linha ajustada é de Mexicana)"
+  },
+  {
+    "item": "Maior faturamento",
+    "calculado": "Frango Tailandesa (R$ 217.171,25)",
+    "esperado": "Frango Tailandesa (R$ 217 mil)",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "Sabores distintos",
+    "calculado": "32",
+    "esperado": "32",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "Códigos sabor_pizza distintos",
+    "calculado": "90",
+    "esperado": "90",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "Pedidos na segunda",
+    "calculado": "3.473",
+    "esperado": "3.473",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "Pedidos no sábado",
+    "calculado": "2.781",
+    "esperado": "2.781",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "dia_semana_num confere com a data",
+    "calculado": "sim",
+    "esperado": "1 = Domingo ... 7 = Sábado",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "preco_total = preco_unitario x quantidade",
+    "calculado": "sim",
+    "esperado": "sim",
+    "bate": true,
+    "nota": ""
+  },
+  {
+    "item": "Dias com registro",
+    "calculado": "358 de 580",
+    "esperado": "358 de 580",
+    "bate": true,
+    "nota": "armadilha 4"
+  },
+  {
+    "item": "Agosto/2026",
+    "calculado": "dias 01, 03; R$ 21.269,00",
+    "esperado": "dias 01 e 03; R$ 21 mil",
+    "bate": true,
+    "nota": "armadilha 2"
+  },
+  {
+    "item": "Dias com registro: segunda / sexta / sábado",
+    "calculado": "57 / 48 / 48",
+    "esperado": "57 / 48 / 48",
+    "bate": true,
+    "nota": "armadilha 4"
+  },
+  {
+    "item": "Média de pedidos por dia: quarta / segunda / sábado",
+    "calculado": "61,2 / 60,9 / 57,9",
+    "esperado": "61,2 / 60,9 / 57,9",
+    "bate": true,
+    "nota": "armadilha 4"
+  }
+]

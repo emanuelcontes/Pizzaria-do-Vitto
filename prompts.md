@@ -26,3 +26,8 @@ A IA resumiu o plano e fez as perguntas que só o aluno sabe responder.
 
 Instrução seguida (do `CLAUDE.md`, Etapa 1):
 > Página inicial que apresenta o trabalho (título, resumo do que foi feito e nota sobre o uso de IA), com menu para as seções das entregas. Sem dados pessoais. Estilo sóbrio, fundo claro e um tom de destaque, funcionando bem no celular. Caminhos relativos.
+
+## Etapa 2: Conferência dos dados
+
+Instrução seguida (do `CLAUDE.md`, Etapa 2):
+> Script que lê o CSV inteiro e confere os números de controle. Pronto quando: tudo bate, ou cada diferença está explicada (armadilha 3).
