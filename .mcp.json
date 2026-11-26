@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "wiki": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["wiki_mcp/server.py"],
+      "env": {}
+    }
+  }
+}
