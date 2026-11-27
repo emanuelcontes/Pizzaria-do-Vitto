@@ -118,3 +118,11 @@ Sem prompt novo do aluno: a preparação seguiu o texto da Etapa 7 do `CLAUDE.md
 ## Ajuste: tirar o "Guia do projeto" do site
 
 > Retirar tanto no nav quanto no index o "Guia do projeto"
+
+## Etapa 7: repositório no GitHub
+
+> Conferi.
+> Nome do repositório: Pizzaria-do-Vitto
+> Usuário do Github: emanoelcontes
+>
+> Já dei git remote add origin.
