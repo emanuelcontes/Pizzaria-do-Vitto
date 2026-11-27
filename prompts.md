@@ -126,3 +126,7 @@ Sem prompt novo do aluno: a preparação seguiu o texto da Etapa 7 do `CLAUDE.md
 > Usuário do Github: emanoelcontes
 >
 > Já dei git remote add origin.
+
+## Etapa 7: commits sem menção ao Claude
+
+> Faça os commits sem menção à Claude e sem autoria. Me mande os commits para mim analisar. Eu farei o push manualmente
