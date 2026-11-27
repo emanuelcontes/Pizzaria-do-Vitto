@@ -153,3 +153,9 @@ Sem prompt novo do aluno: a preparação seguiu o texto da Etapa 7 do `CLAUDE.md
 > Creio que dê para estilizar mais também
 
 (com duas capturas: o rótulo "R$ 10,3 mil" cortado pela linha do gráfico mensal, e os valores das horas 12h/13h e 17h/18h sobrepostos)
+
+## Etapa 8: PDF didático
+
+> Só no computador
+
+(resposta à pergunta se o guia ia para o GitHub ou ficava só no computador do aluno)
