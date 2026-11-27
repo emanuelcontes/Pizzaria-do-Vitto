@@ -36,6 +36,11 @@
     const box = $(id);
     box.replaceChildren(el);
   }
+  // Texto de valor com contorno branco, para continuar legível se passar por cima de uma linha ou grade.
+  function valueText(parent, attrs, text) {
+    return add(parent, "text", { "font-size": 11, "font-weight": 700, fill: COLORS.accent, stroke: "#fff",
+      "stroke-width": 3, "stroke-linejoin": "round", "paint-order": "stroke", ...attrs }, text);
+  }
 
   // Barras horizontais: rótulo à esquerda, valor escrito ao lado da barra (sem eixo nem legenda).
   function hbar(id, rows, fmt, label) {
@@ -46,7 +51,7 @@
       const y = i * rowH + 3;
       const w = ((W - labelW - valueW) * r.value) / max;
       add(el, "text", { x: labelW - 8, y: y + 15, "text-anchor": "end", "font-size": 13, fill: COLORS.dark }, r.label);
-      add(el, "rect", { x: labelW, y: y + 3, width: Math.max(w, 1), height: rowH - 8, fill: r.color || COLORS.context });
+      add(el, "rect", { x: labelW, y: y + 3, width: Math.max(w, 1), height: rowH - 8, rx: 3, fill: r.color || COLORS.context });
       add(el, "text", { x: labelW + w + 6, y: y + 15, "font-size": 12,
         fill: r.color === COLORS.accent ? COLORS.accent : COLORS.muted,
         "font-weight": r.color === COLORS.accent ? 700 : 400 }, fmt(r.value));
@@ -54,9 +59,10 @@
     mount(id, el);
   }
 
-  // Barras verticais (horas).
+  // Barras verticais (horas). O valor aparece só nas barras em destaque, em formato curto (a unidade vai
+  // no subtítulo), para caber sobre a própria barra mesmo quando duas barras em destaque são vizinhas.
   function vbar(id, rows, fmt, label) {
-    const H = 220, top = 22, bottom = 26;
+    const H = 330, top = 24, bottom = 26;
     const el = svg(H, label);
     const max = Math.max(...rows.map((r) => r.value), 1);
     const step = W / rows.length;
@@ -64,10 +70,9 @@
       const h = ((H - top - bottom) * r.value) / max;
       const x = i * step + step * 0.15;
       const y = H - bottom - h;
-      add(el, "rect", { x, y, width: step * 0.7, height: Math.max(h, 1), fill: r.color || COLORS.context });
-      if (r.color === COLORS.accent) { // valor escrito só nas barras em destaque, para não poluir
-        add(el, "text", { x: x + step * 0.35, y: y - 5, "text-anchor": "middle", "font-size": 11,
-          fill: COLORS.accent, "font-weight": 700 }, fmt(r.value));
+      add(el, "rect", { x, y, width: step * 0.7, height: Math.max(h, 1), rx: 3, fill: r.color || COLORS.context });
+      if (r.color === COLORS.accent) {
+        valueText(el, { x: x + step * 0.35, y: y - 6, "text-anchor": "middle", "font-size": 12 }, fmt(r.value));
       }
       add(el, "text", { x: x + step * 0.35, y: H - 8, "text-anchor": "middle", "font-size": 11, fill: COLORS.muted }, r.label);
     });
@@ -103,24 +108,32 @@
       add(el, "line", { x1: left, x2: W - right, y1: y(v), y2: y(v), stroke: "#eeeeee" });
     }
     const real = series.map((p, i) => [i, p]).filter(([, p]) => !p.forecast && !p.flag);
-    add(el, "polyline", { points: real.map(([i, p]) => `${x(i)},${y(p.value)}`).join(" "), fill: "none", stroke: opts.color || COLORS.accent, "stroke-width": 2.5 });
+    add(el, "polyline", { points: real.map(([i, p]) => `${x(i)},${y(p.value)}`).join(" "), fill: "none", stroke: opts.color || COLORS.accent, "stroke-width": 2.5, "stroke-linejoin": "round", "stroke-linecap": "round" });
     if (firstFc > 0) {
       const fc = series.map((p, i) => [i, p]).filter(([i, p]) => p.forecast || i === firstFc - 1);
       add(el, "polyline", { points: fc.map(([i, p]) => `${x(i)},${y(p.value)}`).join(" "), fill: "none", stroke: COLORS.accent, "stroke-width": 2, "stroke-dasharray": "6 4" });
     }
+    // Pontos marcados: o maior leva o valor acima; o menor, abaixo (a linha chega a ele por cima).
+    // Nas pontas do gráfico, o texto se alinha para dentro, para não sair da área.
     series.forEach((p, i) => {
       if (p.flag) {
-        add(el, "circle", { cx: x(i), cy: y(p.value), r: 5, fill: COLORS.warn });
-        add(el, "text", { x: x(i) - 8, y: y(p.value) - 10, "text-anchor": "end", "font-size": 11, fill: COLORS.warn }, "incompleto");
+        add(el, "circle", { cx: x(i), cy: y(p.value), r: 5, fill: COLORS.warn, stroke: "#fff", "stroke-width": 1.5 });
+        valueText(el, { x: x(i) - 8, y: y(p.value) - 10, "text-anchor": "end", "font-weight": 400, fill: COLORS.warn }, "incompleto");
       }
       if (p.mark) {
-        add(el, "circle", { cx: x(i), cy: y(p.value), r: 3.5, fill: COLORS.accent });
-        add(el, "text", { x: x(i), y: y(p.value) - 9, "text-anchor": "middle", "font-size": 11, fill: COLORS.accent, "font-weight": 700 }, opts.fmt(p.value, true));
+        const last = i === series.length - 1;
+        const anchor = last ? "end" : i === 0 ? "start" : "middle";
+        const dx = last ? 4 : i === 0 ? -4 : 0;
+        const ty = p.mark === "low" ? y(p.value) + 19 : y(p.value) - 10;
+        add(el, "circle", { cx: x(i), cy: y(p.value), r: 4, fill: COLORS.accent, stroke: "#fff", "stroke-width": 1.5 });
+        valueText(el, { x: x(i) + dx, y: ty, "text-anchor": anchor }, opts.fmt(p.value, true));
       }
     });
+    // Nomes dos meses no eixo: um a cada "every" meses e sempre o último; pula o que ficaria colado no último.
     const every = Math.ceil(series.length / 8);
+    const lastI = series.length - 1;
     series.forEach((p, i) => {
-      if (i % every === 0 || i === series.length - 1) {
+      if ((i % every === 0 && lastI - i >= Math.ceil(every / 2)) || i === lastI) {
         add(el, "text", { x: x(i), y: H - 8, "text-anchor": "middle", "font-size": 11, fill: COLORS.muted }, p.label);
       }
     });
@@ -184,7 +197,8 @@
     if (complete.length) {
       const lo = complete.reduce((a, b) => (b.value < a.value ? b : a));
       const hi = complete.reduce((a, b) => (b.value > a.value ? b : a));
-      lo.mark = hi.mark = true;
+      lo.mark = "low";
+      hi.mark = "high";
       $("t-month").textContent = `Por dia com registro, de ${fmtMetric(s.metric, lo.value, true)} (${lo.full}) a ${fmtMetric(s.metric, hi.value, true)} (${hi.full})`;
     } else {
       $("t-month").textContent = "Período só com mês incompleto";
@@ -213,7 +227,9 @@
     const top4 = hourRows.slice().sort((a, b) => b.value - a.value).slice(0, 4);
     hourRows.forEach((r) => { r.color = top4.includes(r) ? COLORS.accent : COLORS.context; });
     $("t-hour").textContent = `Horas mais movimentadas: ${top4.map((r) => r.label).sort((a, b) => parseInt(a) - parseInt(b)).join(", ")}`;
-    vbar("c-hour", hourRows, (v) => fmtMetric(s.metric, v, true), "Média por dia com registro, por hora");
+    const hourUnit = { r: "em R$ mil", o: "em pedidos", p: "em pizzas" }[s.metric];
+    $("s-hour").textContent = `Média por dia com registro, ${hourUnit}, pela hora em que o pedido foi registrado.`;
+    vbar("c-hour", hourRows, (v) => fmtNum(s.metric === "r" ? v / 1000 : v, 1), "Média por dia com registro, por hora");
 
     // Sabores: pizzas ou faturamento (não há pedidos por sabor nas tabelas resumidas)
     const fm = s.metric === "r" ? "r" : "p";

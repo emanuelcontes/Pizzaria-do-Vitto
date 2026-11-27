@@ -144,3 +144,12 @@ Sem prompt novo do aluno: a preparação seguiu o texto da Etapa 7 do `CLAUDE.md
 > https://emanuelcontes.github.io/Pizzaria-do-Vitto/
 
 > https://pizzaria-do-vitto.vercel.app/
+
+## Ajuste do dashboard
+
+> Algumas coisas para corrigir:
+> 1. A linha está em cima do número
+> 2. Aqui tem um número em cima do outro.
+> Creio que dê para estilizar mais também
+
+(com duas capturas: o rótulo "R$ 10,3 mil" cortado pela linha do gráfico mensal, e os valores das horas 12h/13h e 17h/18h sobrepostos)
