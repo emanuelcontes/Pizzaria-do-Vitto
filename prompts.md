@@ -114,3 +114,7 @@ Sem prompt novo do aluno: a preparação seguiu o texto da Etapa 7 do `CLAUDE.md
 > Precisa corrigir esse slide. Verifique se há outros com algum erro.
 
 (com uma captura do gráfico "Valor do pedido em R$", em que o rótulo da mediana era cortado pela linha da média)
+
+## Ajuste: tirar o "Guia do projeto" do site
+
+> Retirar tanto no nav quanto no index o "Guia do projeto"

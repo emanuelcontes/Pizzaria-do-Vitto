@@ -17,7 +17,7 @@ PDF_NAME = "relatorio_pizzaria_vitto.pdf"
 EDGE_PATHS = [Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
               Path(r"C:\Program Files\Microsoft\Edge\Application\msedge.exe")]
 NAV_ITEMS = [("index.html", "Início"), ("report/index.html", "Relatório"), ("slides/index.html", "Slides"),
-             ("dashboard/index.html", "Dashboard"), ("wiki/index.html", "Wiki"), ("index.html#guia", "Guia do projeto")]
+             ("dashboard/index.html", "Dashboard"), ("wiki/index.html", "Wiki")]
 
 
 def nav_html(current: str) -> str:
