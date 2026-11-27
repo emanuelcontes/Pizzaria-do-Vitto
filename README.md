@@ -16,7 +16,7 @@ As duas saem deste mesmo repositório.
 | Chave da IA | não existe | só no painel da Vercel, na variável de ambiente `GEMINI_API_KEY` |
 
 - Endereço no GitHub Pages: https://emanuelcontes.github.io/Pizzaria-do-Vitto/
-- Endereço na Vercel: (preencher depois da publicação)
+- Endereço na Vercel: https://pizzaria-do-vitto.vercel.app/
 
 O chat decide o modo pelo endereço da página (veja `assets/site_config.js`): só nos endereços `.vercel.app` ele chama a IA.
 

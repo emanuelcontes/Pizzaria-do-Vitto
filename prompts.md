@@ -138,3 +138,9 @@ Sem prompt novo do aluno: a preparação seguiu o texto da Etapa 7 do `CLAUDE.md
 > Sim, tirar
 
 (resposta à pergunta se a pasta de configuração local também saía do repositório)
+
+## Etapa 7: endereços das duas versões
+
+> https://emanuelcontes.github.io/Pizzaria-do-Vitto/
+
+> https://pizzaria-do-vitto.vercel.app/
