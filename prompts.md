@@ -134,3 +134,7 @@ Sem prompt novo do aluno: a preparação seguiu o texto da Etapa 7 do `CLAUDE.md
 ## Etapa 7: diário e instruções fora do repositório
 
 > Retire o diário e o CLAUDE.md
+
+> Sim, tirar
+
+(resposta à pergunta se a pasta de configuração local também saía do repositório)
