@@ -1,6 +1,6 @@
 # Prompts usados no trabalho
 
-Registro dos prompts principais (os pedidos feitos à IA), em ordem. A maior parte das instruções detalhadas está no arquivo `CLAUDE.md`, que a IA lê no início de cada sessão. Os prompts abaixo são as mensagens enviadas no chat.
+Registro dos prompts principais (os pedidos feitos à IA), em ordem. A maior parte das instruções detalhadas está no arquivo `CLAUDE.md`, que a IA lê no início de cada sessão. Esse arquivo e o diário do trabalho ficam só no computador do aluno e não vão para o GitHub. Os prompts abaixo são as mensagens enviadas no chat.
 
 ## Preparação
 
@@ -77,7 +77,7 @@ Pergunta complementar ao mesmo subagente:
 **Prompt 3** (texto do professor, com os colchetes preenchidos por "carga cognitiva" e "princípios da Gestalt", ambos do capítulo 3):
 > Usando a ferramenta MCP da minha wiki que acabamos de criar, consulta o índice, navega pelas páginas conectadas e me explica carga cognitiva e como isso se relaciona com princípios da Gestalt. Me mostra quais páginas da wiki você consultou para me dar essa resposta.
 
-Páginas consultadas pelas ferramentas MCP: `indice.md`, `carga-cognitiva`, `principios-da-gestalt`, `saturacao`, `rotulos-diretos`, `como-vemos-e-memoria`, `previsao-em-graficos` e a busca "gestalt". A resposta completa está no diário (`docs/work_log.md`).
+Páginas consultadas pelas ferramentas MCP: `indice.md`, `carga-cognitiva`, `principios-da-gestalt`, `saturacao`, `rotulos-diretos`, `como-vemos-e-memoria`, `previsao-em-graficos` e a busca "gestalt". A resposta completa está no diário do trabalho (que fica só no computador do aluno) e vai para o PDF didático.
 
 **Prompt 4** (texto do professor):
 > Agora faça uma auditoria completa na pasta wiki para melhorar a estrutura e as conexões do conhecimento:
@@ -130,3 +130,7 @@ Sem prompt novo do aluno: a preparação seguiu o texto da Etapa 7 do `CLAUDE.md
 ## Etapa 7: commits sem menção ao Claude
 
 > Faça os commits sem menção à Claude e sem autoria. Me mande os commits para mim analisar. Eu farei o push manualmente
+
+## Etapa 7: diário e instruções fora do repositório
+
+> Retire o diário e o CLAUDE.md

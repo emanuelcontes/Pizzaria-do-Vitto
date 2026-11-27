@@ -1,6 +1,6 @@
 """Leitura única do CSV do professor, usada por todos os scripts.
 
-Regras aplicadas aqui (ver CLAUDE.md, seção Dados e Armadilhas):
+Regras aplicadas aqui (armadilhas dos dados):
 - separador ';' e decimal com vírgula: tudo é lido como texto e convertido;
 - quantidade vazia (armadilha 3): a coluna original 'quantidade' fica como está
   (vazia = NaN) e a coluna nova 'quantity_fixed' recebe 1 quando o preço total é

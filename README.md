@@ -27,7 +27,7 @@ O chat decide o modo pelo endereço da página (veja `assets/site_config.js`): s
 
 ## Como refazer os números
 
-Os números de todas as entregas vêm de scripts Python em `scripts/`, que leem `data/dados_do_vitto.csv` e gravam os resultados em `outputs/`. Relatório, slides, dashboard e chat leem os mesmos arquivos de `outputs/`. O diário completo está em `docs/work_log.md`, e os prompts usados, em `prompts.md`.
+Os números de todas as entregas vêm de scripts Python em `scripts/`, que leem `data/dados_do_vitto.csv` e gravam os resultados em `outputs/`. Relatório, slides, dashboard e chat leem os mesmos arquivos de `outputs/`. Os prompts usados estão em `prompts.md`.
 
 Testes do chat (com uma IA simulada, sem chave): `npm run test:chat`.
 
